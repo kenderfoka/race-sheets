@@ -10,7 +10,7 @@
   "dates": "2022-08-31/2022-09-04",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-11-25T21:37:25Z",
+  "generated_at_utc": "2026-11-28T17:12:19Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Digicorp (Prawn) results book prints the scheduled race start to the minute (written HH:MM:00); Digicorp hub dead, no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule). OQ/para races in the same book are kept (one key).",
@@ -24027,11 +24027,21 @@
       "results_row": 303,
       "seat": "ICF_ID2",
       "source_printed_name": "Aukai MANSON",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)",
+      "action": "corrected",
+      "source": "name file (RU346, RU355); ICF athlete list (bence)",
       "team": "USA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)"
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling): race-desk legacy/paddletagger/names.json @ f523c8f maps keyword 'manson aukai' to 69364 (RU355) and lists MANSON Aukai as the ICF's former name of 69364 MANSON Colbert (USA, M, born 1999-04-29; ICF athlete list fetched 2026-11-28T17:11:28Z, 28912 records; the only other MANSON is 83398 Bevan, RSA); results book (sha256 11cc8198) Race 41 K4 Men 500m U23 Heat II, 13:41 31/08/2022: rank 7, lane 3, USA, seat 2 'Aukai MANSON' with Sean TALBERT, Cole JONES, Philip MAJUMDAR, 1:28.31 +8.26 = RESULTS row 303; history check finding on PR #173 comment 7242792348",
+      "new_id": "69364",
+      "name_bound_profile": "kept: profile https://paddleworldwide.com/athlete/69364 (fetched 2026-11-28) lists 2022 ICF JUNIOR AND U23 CANOE SPRINT WORLD CHAMPIONSHIPS / K4 Men 500m Heats 7",
+      "icf_list": "bence 2026-11-28T17:11:28Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)",
+        "source": "pww+bence",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ f523c8f, keyword manson aukai, RU355)",
+        "superseded_at_utc": "2026-11-28T17:12:19Z"
+      }
     },
     {
       "results_row": 303,
@@ -28870,11 +28880,21 @@
       "results_row": 532,
       "seat": "ICF_ID2",
       "source_printed_name": "Aukai MANSON",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)",
+      "action": "corrected",
+      "source": "name file (RU346, RU355); ICF athlete list (bence)",
       "team": "USA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)"
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling): race-desk legacy/paddletagger/names.json @ f523c8f maps keyword 'manson aukai' to 69364 (RU355) and lists MANSON Aukai as the ICF's former name of 69364 MANSON Colbert (USA, M, born 1999-04-29; ICF athlete list fetched 2026-11-28T17:11:28Z, 28912 records; the only other MANSON is 83398 Bevan, RSA); results book Race 68 K4 Men 500m U23 Semifinal 1: rank 9, lane 9, USA, seat 2 'Aukai MANSON' with Sean TALBERT, Cole JONES, Philip MAJUMDAR, 1:27.05 +6.58 = RESULTS row 532; history check finding on PR #173 comment 7242792348",
+      "new_id": "69364",
+      "name_bound_profile": "kept: profile https://paddleworldwide.com/athlete/69364 (fetched 2026-11-28) lists 2022 ICF JUNIOR AND U23 CANOE SPRINT WORLD CHAMPIONSHIPS / K4 Men 500m Heats 7",
+      "icf_list": "bence 2026-11-28T17:11:28Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Aukai MANSON (USA, M)",
+        "source": "pww+bence",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ f523c8f, keyword manson aukai, RU355)",
+        "superseded_at_utc": "2026-11-28T17:12:19Z"
+      }
     },
     {
       "results_row": 532,
@@ -58936,12 +58956,12 @@
     {
       "kind": "xlsx",
       "name": "Szeged_2022_JWCH_Results.xlsx",
-      "sha256": "88e97b3d3102dfa10f0aff303cee3456f08b85e53d11372fd2133e3d7e96ae19",
-      "bytes": 222828
+      "sha256": "15864d7072362e7d6a6de6f6a06af0e568478f2bfa17197be2c041d084a64ede",
+      "bytes": 222869
     }
   ],
   "output_xlsx": "Szeged_2022_JWCH_Results.xlsx",
-  "output_xlsx_sha256": "88e97b3d3102dfa10f0aff303cee3456f08b85e53d11372fd2133e3d7e96ae19",
+  "output_xlsx_sha256": "15864d7072362e7d6a6de6f6a06af0e568478f2bfa17197be2c041d084a64ede",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -58993,7 +59013,7 @@
       }
     }
   },
-  "updated_at": "2026-11-25T21:37:25Z",
+  "updated_at": "2026-11-28T17:12:19Z",
   "name_change_log": [
     {
       "results_row": 30,
@@ -59680,6 +59700,32 @@
         "gender": "W"
       },
       "logged_at_utc": "2026-11-03T11:38:47Z"
+    },
+    {
+      "results_row": 303,
+      "seat": "ICF_ID2",
+      "printed": "Aukai MANSON",
+      "team": "USA",
+      "category": "U23",
+      "previous_id": "",
+      "new_id": "69364",
+      "action": "corrected",
+      "rule": "RU346 name file (race-desk legacy/paddletagger/names.json @ f523c8f, keyword manson aukai, RU355); supersedes the no_icf_id answer",
+      "evidence": "results book (sha256 11cc8198) Race 41 K4 Men 500m U23 Heat II, 13:41 31/08/2022: rank 7, lane 3, USA, seat 2 'Aukai MANSON' with Sean TALBERT, Cole JONES, Philip MAJUMDAR, 1:28.31 +8.26 = RESULTS row 303; 69364 = MANSON Colbert (USA, M), ICF former name MANSON Aukai; PWW profile lists the 2022 Junior and U23 WCH K4 Men 500m",
+      "at_utc": "2026-11-28T17:12:19Z"
+    },
+    {
+      "results_row": 532,
+      "seat": "ICF_ID2",
+      "printed": "Aukai MANSON",
+      "team": "USA",
+      "category": "U23",
+      "previous_id": "",
+      "new_id": "69364",
+      "action": "corrected",
+      "rule": "RU346 name file (race-desk legacy/paddletagger/names.json @ f523c8f, keyword manson aukai, RU355); supersedes the no_icf_id answer",
+      "evidence": "results book Race 68 K4 Men 500m U23 Semifinal 1: rank 9, lane 9, USA, seat 2 'Aukai MANSON' with Sean TALBERT, Cole JONES, Philip MAJUMDAR, 1:27.05 +6.58 = RESULTS row 532; 69364 = MANSON Colbert (USA, M), ICF former name MANSON Aukai; PWW profile lists the 2022 Junior and U23 WCH K4 Men 500m",
+      "at_utc": "2026-11-28T17:12:19Z"
     }
   ],
   "log_corrections": [
