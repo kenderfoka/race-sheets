@@ -10,9 +10,11 @@
   "dates": "2009-07-31/2009-08-02",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-27T20:23:03Z",
-  "grade": "PERFECT",
-  "gaps": [],
+  "generated_at_utc": "2026-11-29T12:47:55Z",
+  "grade": "USABLE",
+  "gaps": [
+    "icf_ids_incomplete"
+  ],
   "note": "2009 ICF Canoe Sprint Junior World Championships Moscow, IMAS Timesystem results book. Subset fonts without ToUnicode in Arial glyph order: decoded as gid+29 (glyph_decode GD_SHIFT=29); non-ASCII glyphs left unreadable (none in result rows); fake-bold overprints collapsed. START_TIME = printed scheduled time. Continuation pages merged per race. Races 29, 30, 76, 94, 97 not printed (Q57).",
   "race_numbers_missing": [],
   "issues": [],
@@ -7607,11 +7609,32 @@
       "results_row": 3,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 3,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 4,
@@ -9464,17 +9487,42 @@
       "results_row": 141,
       "seat": "ICF_ID2",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired. This row (K2 men 1000 m heat 4, Fri 31 Jul 11:33, lane 4) is not in the order's list but carries the same printed 'Balazs Gabor Szabo' (HUN) and the same wrong id; the order's ground applies to it alike (Gate 4). Put on the PR as a question.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired. This row (K2 men 1000 m heat 4, Fri 31 Jul 11:33, lane 4) is not in the order's list but carries the same printed 'Balazs Gabor Szabo' (HUN) and the same wrong id; the order's ground applies to it alike (Gate 4). Put on the PR as a question.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired. This row (K2 men 1000 m heat 4, Fri 31 Jul 11:33, lane 4) is not in the order's list but carries the same printed 'Balazs Gabor Szabo' (HUN) and the same wrong id; the order's ground applies to it alike (Gate 4). Put on the PR as a question.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 141,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -10255,11 +10303,32 @@
       "results_row": 176,
       "seat": "ICF_ID1",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 176,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 176,
@@ -10726,11 +10795,32 @@
       "results_row": 186,
       "seat": "ICF_ID3",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 186,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 186,
@@ -11948,11 +12038,32 @@
       "results_row": 217,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 217,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 218,
@@ -12971,11 +13082,32 @@
       "results_row": 315,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 315,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 315,
@@ -13082,11 +13214,32 @@
       "results_row": 320,
       "seat": "ICF_ID2",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 320,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 321,
@@ -15055,11 +15208,32 @@
       "results_row": 401,
       "seat": "ICF_ID2",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 401,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 401,
@@ -15601,17 +15775,42 @@
       "results_row": 414,
       "seat": "ICF_ID3",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 414,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -17073,11 +17272,32 @@
       "results_row": 451,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 451,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 452,
@@ -18473,17 +18693,42 @@
       "results_row": 559,
       "seat": "ICF_ID2",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 559,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -19010,11 +19255,32 @@
       "results_row": 586,
       "seat": "ICF_ID1",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 586,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 586,
@@ -19367,11 +19633,32 @@
       "results_row": 594,
       "seat": "ICF_ID3",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 594,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 594,
@@ -21229,11 +21516,32 @@
       "results_row": 680,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 680,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 681,
@@ -21658,17 +21966,42 @@
       "results_row": 712,
       "seat": "ICF_ID2",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 712,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -22090,11 +22423,32 @@
       "results_row": 731,
       "seat": "ICF_ID1",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 731,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 731,
@@ -23689,11 +24043,32 @@
       "results_row": 828,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 828,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 828,
@@ -23719,11 +24094,32 @@
       "results_row": 829,
       "seat": "ICF_ID2",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 829,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 830,
@@ -24940,11 +25336,32 @@
       "results_row": 884,
       "seat": "ICF_ID2",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 884,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 884,
@@ -28103,11 +28520,32 @@
       "results_row": 1005,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: YEMELYANOV Mikhail, KAZ C1 men 500 m final (Sun 2 Aug 16:03, lane 5); he won bronze. Medium confidence. Source: caravan.kz; his profile 42562. 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: YEMELYANOV Mikhail, KAZ C1 men 500 m final (Sun 2 Aug 16:03, lane 5); he won bronze. Medium confidence. Source: caravan.kz; his profile 42562. 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1005,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 1006,
@@ -28511,21 +28949,63 @@
       "results_row": 1037,
       "seat": "ICF_ID2",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1037,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 1038,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1038,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 1038,
@@ -29317,17 +29797,42 @@
       "results_row": 1066,
       "seat": "ICF_ID3",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 1066,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -30041,7 +30546,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 138
+      "rows": 139
     }
   },
   "printed_field_counts": {
@@ -30191,12 +30696,12 @@
     {
       "kind": "xlsx",
       "name": "Moscow_2009_JWCH_Results.xlsx",
-      "sha256": "59461f707cb27b43184d44b74363709ec9eac5da175c66fbf310e855ff70e35e",
-      "bytes": 77552
+      "sha256": "c005976afedba90f4eb09d344b61a9d02c365e43f7f382a20e635ead0f52387e",
+      "bytes": 77694
     }
   ],
   "output_xlsx": "Moscow_2009_JWCH_Results.xlsx",
-  "output_xlsx_sha256": "59461f707cb27b43184d44b74363709ec9eac5da175c66fbf310e855ff70e35e",
+  "output_xlsx_sha256": "c005976afedba90f4eb09d344b61a9d02c365e43f7f382a20e635ead0f52387e",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -30263,7 +30768,7 @@
       }
     }
   },
-  "updated_at": "2026-10-27T20:23:03Z",
+  "updated_at": "2026-11-29T12:47:55Z",
   "races_not_printed": [
     {
       "race": 29,
@@ -30354,8 +30859,45 @@
     ],
     "persons_added": []
   },
-  "name_change_log": [],
-  "nation_change_log": [],
+  "name_change_log": [
+    {
+      "icf_id": "53071",
+      "printed": "Oleg Tarnovskiy",
+      "icf_name": "Oleg TARNOVSCHI",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'Oleg Tarnovskiy' (UKR) to 53071 (Oleg TARNOVSCHI, b. 1992-04-10); results rows [176, 320, 586, 731, 829, 1037]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        176,
+        320,
+        586,
+        731,
+        829,
+        1037
+      ],
+      "at_utc": "2026-11-29T12:47:55Z"
+    }
+  ],
+  "nation_change_log": [
+    {
+      "id": "53071",
+      "printed_team": "UKR",
+      "profile_noc": "MDA",
+      "kind": "maintainer_exception",
+      "rule": "RU449 (t136u)",
+      "printed": "Oleg Tarnovskiy",
+      "results_rows": [
+        176,
+        320,
+        586,
+        731,
+        829,
+        1037
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: printed TEAM UKR kept; ICF record 53071 carries nationality MDA / federation MDA. Logged as a maintainer exception (RU390 precedent).",
+      "at_utc": "2026-11-29T12:47:55Z"
+    }
+  ],
   "corrections_log": [
     {
       "results_row": 185,
@@ -31432,6 +31974,24 @@
       "previous_label": "sheets.PERSONS.rows",
       "new_label": "sheets.PERSONS.rows",
       "rule": "t71 (MAINTAINER_ANSWERS_2026-10-27): the manifest PERSONS row count was stale (121 vs 136 PERSONS data rows in the published xlsx); now the actual count 138 after 2 PERSONS rows added for the approved C3 binds; correction of the log, no seat change"
+    }
+  ],
+  "name_check_fail_log": [
+    {
+      "id": "53071",
+      "name": "Oleg Tarnovskiy",
+      "printed_team": "UKR",
+      "profile": "Oleg TARNOVSCHI (MDA, M, b. 1992-04-10)",
+      "seats": 6,
+      "results_rows": [
+        176,
+        320,
+        586,
+        731,
+        829,
+        1037
+      ],
+      "note": "Maintainer exception MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449 (this athlete only; contract and gates unchanged): the ruling binds 53071 on the printed UKR 'Oleg Tarnovskiy'; both the spelling (TARNOVSKIY/TARNOVSCHI) and the nation (UKR/MDA) differ from the ICF record, so neither the name_change nor the nation_change bypass alone covers the seat. Id kept, logged (Anna MUS t117u precedent)."
     }
   ]
 }
