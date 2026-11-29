@@ -10,7 +10,7 @@
   "dates": "2014-09-26/2014-09-28",
   "discipline": "marathon",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-27T20:21:58Z",
+  "generated_at_utc": "2026-11-29T12:48:02Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Telerik results book prints race number, date, distance and the start clock to the minute (written HH:MM:00). RESULT = printed time; DIFFERENCE not written (marathon precedent). STARTING_LANE = printed boat number; Bib are event bibs. Names printed all caps unsplit: split/closed from the single matching profile (maintainer 2026-10-17 Q19), PERSONS names from the profile.",
@@ -4249,11 +4249,32 @@
       "results_row": 203,
       "seat": "ICF_ID1",
       "source_printed_name": "HAYLEY ARTHUR",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for HAYLEY ARTHUR (RSA, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for HAYLEY ARTHUR (RSA, W)"
+      "new_id": "83390",
+      "basis": "ordered (boat from result)",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: NIXON Hayley (printed HAYLEY ARTHUR), RSA K2 women 26.25 km final (Sun 28 Sep 09:30), with Jenna Ward, 7th; 'take the boat from the result'. The result prints boat 226 HAYLEY ARTHUR / JENNA WARD, 7th, 01:58:50.965 (boat 240 is ADIE / O'DONOGHUE, 6th). Source: Oklahoma City 2014 results; her profile 83390 carries that result. 83390 = Hayley NIXON (W, b. 1983-10-11, ICF nationality RSA/federation RSA). Sex rule: W boat, W athlete. Age on race day: 30. bind_seat('HAYLEY ARTHUR', RSA, W, claimed 83390) -> keep (accepted: keep-rule: surname+NOC+gender uniquely identify claimed id); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: NIXON Hayley (printed HAYLEY ARTHUR), RSA K2 women 26.25 km final (Sun 28 Sep 09:30), with Jenna Ward, 7th; 'take the boat from the result'. The result prints boat 226 HAYLEY ARTHUR / JENNA WARD, 7th, 01:58:50.965 (boat 240 is ADIE / O'DONOGHUE, 6th). Source: Oklahoma City 2014 results; her profile 83390 carries that result. 83390 = Hayley NIXON (W, b. 1983-10-11, ICF nationality RSA/federation RSA). Sex rule: W boat, W athlete. Age on race day: 30. bind_seat('HAYLEY ARTHUR', RSA, W, claimed 83390) -> keep (accepted: keep-rule: surname+NOC+gender uniquely identify claimed id); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "keep-rule: surname+NOC+gender uniquely identify claimed id"
+      },
+      "superseded": {
+        "results_row": 203,
+        "seat": "ICF_ID1",
+        "source_printed_name": "HAYLEY ARTHUR",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for HAYLEY ARTHUR (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for HAYLEY ARTHUR (RSA, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:02Z"
+      }
     },
     {
       "results_row": 203,
@@ -5448,7 +5469,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 175
+      "rows": 176
     }
   },
   "domain": "flatwater_marathon",
@@ -5458,12 +5479,12 @@
     {
       "kind": "xlsx",
       "name": "OklahomaCity_2014_MAR_Results.xlsx",
-      "sha256": "e3438fa1dcf4e15fdd84b9dddb5088123c97fe6552233a2c2dfdc9e16b01868d",
-      "bytes": 27239
+      "sha256": "0da056ee794e0c995def9c2eb202afaa5f344facea7380ef6758d4e4caa2e691",
+      "bytes": 27276
     }
   ],
   "output_xlsx": "OklahomaCity_2014_MAR_Results.xlsx",
-  "output_xlsx_sha256": "e3438fa1dcf4e15fdd84b9dddb5088123c97fe6552233a2c2dfdc9e16b01868d",
+  "output_xlsx_sha256": "0da056ee794e0c995def9c2eb202afaa5f344facea7380ef6758d4e4caa2e691",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -5514,7 +5535,7 @@
       }
     }
   },
-  "updated_at": "2026-10-27T20:21:58Z",
+  "updated_at": "2026-11-29T12:48:02Z",
   "name_change_log": [],
   "nation_change_log": [],
   "printed_field_counts": {
