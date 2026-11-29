@@ -10,8 +10,8 @@
   "kind": "WC",
   "dates": "2012-06-01/2012-06-03",
   "discipline": "sprint",
-  "start_times": "scheduled",
-  "generated_at_utc": "2026-10-27T20:22:29Z",
+  "start_times": "mixed",
+  "generated_at_utc": "2026-11-29T12:49:04Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "IMAS race pages print the scheduled race start to the minute (written HH:MM:00); no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule).",
@@ -11407,12 +11407,12 @@
     {
       "kind": "xlsx",
       "name": "Moscow_2012_WC_Results.xlsx",
-      "sha256": "3c9792619b45aa5b5554277c4324be757a9cc24f170cd1516c9453a86f185ea7",
-      "bytes": 42100
+      "sha256": "f2724caf5cd8cb564fa452747c619c25e1418279a7a03d61ae20acaa69ed65ed",
+      "bytes": 42104
     }
   ],
   "output_xlsx": "Moscow_2012_WC_Results.xlsx",
-  "output_xlsx_sha256": "3c9792619b45aa5b5554277c4324be757a9cc24f170cd1516c9453a86f185ea7",
+  "output_xlsx_sha256": "f2724caf5cd8cb564fa452747c619c25e1418279a7a03d61ae20acaa69ed65ed",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -11451,7 +11451,7 @@
   },
   "check_diff_summaries": {
     "phases": "sheet_audit C: phase order vs race number/clock per event, one race per event/phase/unit label, on IMAS hub https://results.imas-sport.com/imas/regatta.php?competition=wettkampf_3 race result pages (vendor published results) + ICF results book (lapped notes)",
-    "start-times": "START_TIME = scheduled start printed on each race page of IMAS hub https://results.imas-sport.com/imas/regatta.php?competition=wettkampf_3 race result pages (vendor published results) + ICF results book (lapped notes); sheet_audit A/B/D: one clock per race, no clock shared by races, coverage >=90%, dates inside meeting",
+    "start-times": "START_TIME = scheduled start printed on each race page of IMAS hub https://results.imas-sport.com/imas/regatta.php?competition=wettkampf_3 race result pages (vendor published results) + ICF results book (lapped notes); sheet_audit A/B/D: one clock per race, no clock shared by races, coverage >=90%, dates inside meeting; RU447 (t136u): races 1, 2, 3, 4, 6, 7 carry the start set from the maintainer's photos (ruled_start_times); sheet_audit A/B/D",
     "crews": "crew size vs class on IMAS hub https://results.imas-sport.com/imas/regatta.php?competition=wettkampf_3 race result pages (vendor published results) + ICF results book (lapped notes)",
     "OBS": "DNS/DNF/DSQ verbatim from IMAS hub https://results.imas-sport.com/imas/regatta.php?competition=wettkampf_3 race result pages (vendor published results) + ICF results book (lapped notes); LAP only where the results book prints \"Lane N was Lapped\"",
     "RANK vs official results": "RANK = Rank column of IMAS hub https://results.imas-sport.com/imas/regatta.php?competition=wettkampf_3 race result pages (vendor published results) + ICF results book (lapped notes) (rank_oracle)",
@@ -11477,7 +11477,7 @@
       "note": "nation changed after the event; id and printed nation kept, logged (maintainer 2026-10-16 10:39)"
     }
   ],
-  "updated_at": "2026-10-27T20:22:29Z",
+  "updated_at": "2026-11-29T12:49:04Z",
   "name_change_log": [],
   "name_bound_check": {
     "completed": true,
@@ -12103,6 +12103,717 @@
       "previous_label": "sheets.PERSONS.rows",
       "new_label": "sheets.PERSONS.rows",
       "rule": "t71 (MAINTAINER_ANSWERS_2026-10-27): the manifest PERSONS row count was stale (104 vs 110 PERSONS data rows in the published xlsx); now the actual count 113 after 3 PERSONS rows added for the approved C3 binds; correction of the log, no seat change"
+    }
+  ],
+  "ruled_start_times": {
+    "rule": "RU447 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 2): \"One work order per sheet: a printed clock first, else the start set from his photos, as RU411/RU412.\"",
+    "kind": "start set from the maintainer's photo times, not a printed clock: no approved source prints an actual clock for these races (checked: IMAS race pages race_82/83/135/136/87/88 print only the scheduled 'Friday, 01.06.2012 - 9:30' etc.; hub_3.html; no other approved source for Moscow 2012)",
+    "method": "RU447 order 1 (t136u): 'Shift -118 min: the 09:30-10:18 heats ran about 2 hours before the printed time', camera clock checked. The six morning heats on the sheet (races 1, 2, 3, 4, 6, 7; race 5, K1 men 1000 m heat 3, is not on the sheet) are each moved by the maintainer's -118 min, keeping the printed spacing. Each event's first heat then starts no later than its first photo (RU412's bound): 07:32 <= 07:32:19, 07:52 <= 07:57:49, 08:13 <= 08:14:44. Per-race first-photo timing (as RU428) cannot be used for the second heats: the photos are given per event, not per heat.",
+    "races": [
+      {
+        "race": "1",
+        "START_DATE": "2012-06-01",
+        "was": "09:30:00",
+        "START_TIME": "07:32:00",
+        "rows": "RESULTS 2-7",
+        "rows_retimed": 6,
+        "event": "W SENIOR K1 500 heat 1",
+        "photos": "K1 women 500 m heats: 10 photos 07:32:19-07:37:25 (20120601-00006_Moscow.jpg .. 20120601-00020_Moscow.jpg); camera body serial 420300666 checked by the maintainer (afternoon photos sit on the 16:00-17:25 races to the minute)"
+      },
+      {
+        "race": "2",
+        "START_DATE": "2012-06-01",
+        "was": "09:35:00",
+        "START_TIME": "07:37:00",
+        "rows": "RESULTS 8-12",
+        "rows_retimed": 5,
+        "event": "W SENIOR K1 500 heat 2",
+        "photos": "K1 women 500 m heats: 10 photos 07:32:19-07:37:25 (20120601-00006_Moscow.jpg .. 20120601-00020_Moscow.jpg); camera body serial 420300666 checked by the maintainer (afternoon photos sit on the 16:00-17:25 races to the minute)"
+      },
+      {
+        "race": "3",
+        "START_DATE": "2012-06-01",
+        "was": "09:50:00",
+        "START_TIME": "07:52:00",
+        "rows": "RESULTS 13-21",
+        "rows_retimed": 9,
+        "event": "M SENIOR K1 1000 heat 1",
+        "photos": "K1 men 1000 m heats: 18 photos 07:57:49-08:02:51 (20120601-00021_Moscow.jpg .. 20120601-00040_Moscow.jpg); camera body serial 420300666 checked by the maintainer (afternoon photos sit on the 16:00-17:25 races to the minute)"
+      },
+      {
+        "race": "4",
+        "START_DATE": "2012-06-01",
+        "was": "09:57:00",
+        "START_TIME": "07:59:00",
+        "rows": "RESULTS 22-29",
+        "rows_retimed": 8,
+        "event": "M SENIOR K1 1000 heat 2",
+        "photos": "K1 men 1000 m heats: 18 photos 07:57:49-08:02:51 (20120601-00021_Moscow.jpg .. 20120601-00040_Moscow.jpg); camera body serial 420300666 checked by the maintainer (afternoon photos sit on the 16:00-17:25 races to the minute)"
+      },
+      {
+        "race": "6",
+        "START_DATE": "2012-06-01",
+        "was": "10:11:00",
+        "START_TIME": "08:13:00",
+        "rows": "RESULTS 30-36",
+        "rows_retimed": 7,
+        "event": "M SENIOR C1 1000 heat 1",
+        "photos": "C1 men 1000 m heats: 15 photos 08:14:44-08:22:19 (20120601-00042_Moscow.jpg .. 20120601-00059_Moscow.jpg); camera body serial 420300666 checked by the maintainer (afternoon photos sit on the 16:00-17:25 races to the minute)"
+      },
+      {
+        "race": "7",
+        "START_DATE": "2012-06-01",
+        "was": "10:18:00",
+        "START_TIME": "08:20:00",
+        "rows": "RESULTS 37-43",
+        "rows_retimed": 7,
+        "event": "M SENIOR C1 1000 heat 2",
+        "photos": "C1 men 1000 m heats: 15 photos 08:14:44-08:22:19 (20120601-00042_Moscow.jpg .. 20120601-00059_Moscow.jpg); camera body serial 420300666 checked by the maintainer (afternoon photos sit on the 16:00-17:25 races to the minute)"
+      }
+    ],
+    "at_utc": "2026-11-29T12:49:04Z",
+    "start_times_note": "manifest start_times is \"mixed\": every other race keeps its printed scheduled clock (scheduled_races); the races above carry RU447's photo-derived start, which is neither a printed schedule nor a printed actual clock (question on the PR, Quiberon RU428 precedent)"
+  },
+  "scheduled_races": [
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "11:00:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "10",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "11:07:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "11",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "11:25:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "12",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "11:40:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "13",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "11:54:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "15",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "12:25:00",
+      "EVENT": "C2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "17",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:00:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "18",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:05:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "19",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:10:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "20",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:15:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "21",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:20:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "22",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:40:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "24",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "16:45:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "25",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "17:15:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "28",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "17:20:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "29",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "17:25:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "30",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-01",
+      "START_TIME": "17:45:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "32",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "12:32:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "35",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "12:39:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "36",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "12:53:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "37",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "13:00:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "38",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "13:11:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "39",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "13:18:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "40",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "13:38:00",
+      "EVENT": "K4",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "41",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "13:45:00",
+      "EVENT": "K4",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "42",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "13:52:00",
+      "EVENT": "C4",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "43",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:00:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "44",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:05:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "45",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:10:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "46",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:15:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "47",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:20:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "48",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:25:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "49",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:30:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "50",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:35:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "51",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:50:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "52",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "16:55:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "53",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "17:15:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "55",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "17:20:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "56",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "17:30:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "57",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "17:35:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "58",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "17:45:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "59",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "17:50:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "60",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "18:00:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "61",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "18:10:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "62",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-02",
+      "START_TIME": "18:25:00",
+      "EVENT": "C2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "64",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "11:31:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "65",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "11:35:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "66",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "11:46:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "68",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:02:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "69",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:07:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "70",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:13:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "71",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:23:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "72",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:29:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "73",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:40:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "74",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:50:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "75",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "12:56:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "76",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "14:30:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "77",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "14:39:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "79",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "14:45:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "80",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "14:50:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "81",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "15:04:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "82",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "16:09:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "83",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "16:42:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "84",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2012-06-03",
+      "START_TIME": "17:14:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "85",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
     }
   ]
 }
