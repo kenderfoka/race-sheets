@@ -11,7 +11,7 @@
   "dates": "2012-05-25/2012-05-27",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-11-04T20:27:41Z",
+  "generated_at_utc": "2026-11-29T12:47:53Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "IMAS race pages print the scheduled race start to the minute (written HH:MM:00); no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule).",
@@ -9615,11 +9615,32 @@
       "results_row": 8,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenny Egan",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "IRL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)"
+      "new_id": "42797",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: EGAN-SIMMONS Jennifer, IRL K1 women 500 m heat (Fri 25 May 08:40, lane 2). Source: her Paddle Worldwide profile, 42797. 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: EGAN-SIMMONS Jennifer, IRL K1 women 500 m heat (Fri 25 May 08:40, lane 2). Source: her Paddle Worldwide profile, 42797. 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 8,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenny Egan",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "team": "IRL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:53Z"
+      }
     },
     {
       "results_row": 9,
@@ -12411,11 +12432,32 @@
       "results_row": 219,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenny Egan",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "IRL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)"
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 219,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenny Egan",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "team": "IRL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:53Z"
+      }
     },
     {
       "results_row": 220,
@@ -20950,11 +20992,32 @@
       "results_row": 805,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenny Egan",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "IRL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)"
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 805,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenny Egan",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "team": "IRL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:53Z"
+      }
     },
     {
       "results_row": 806,
@@ -30808,7 +30871,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 273
+      "rows": 274
     }
   },
   "oq_races": [],
@@ -31295,12 +31358,12 @@
     {
       "kind": "xlsx",
       "name": "Duisburg_2012_WC_Results.xlsx",
-      "sha256": "b4ff4545e4bca6f422b3f9f2740d0bde53792b0b86741b39dbf590a2dd0e3a9c",
-      "bytes": 101904
+      "sha256": "0b6870d54d143a9f0bf778538b78993f71aba319a9b8ae0eb843108dcdf30d51",
+      "bytes": 101943
     }
   ],
   "output_xlsx": "Duisburg_2012_WC_Results.xlsx",
-  "output_xlsx_sha256": "b4ff4545e4bca6f422b3f9f2740d0bde53792b0b86741b39dbf590a2dd0e3a9c",
+  "output_xlsx_sha256": "0b6870d54d143a9f0bf778538b78993f71aba319a9b8ae0eb843108dcdf30d51",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -31352,7 +31415,7 @@
       "note": "PERSONS name check failed (GATE1); id kept, logged (maintainer 2026-10-16 10:39)"
     }
   ],
-  "updated_at": "2026-11-04T20:27:41Z",
+  "updated_at": "2026-11-29T12:47:53Z",
   "printed_field_counts": {
     "source": "boats per race as parsed from the published source ( +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  + ); back-filled 2026-10-19 from the published RESULTS (the builder parse), race coverage cross-checked independently by GATE10b",
     "rule": "MAINTAINER_ANSWERS_2026-10-18c Fix 1: printed count decides",
@@ -31760,6 +31823,20 @@
       "rule": "maintainer_ruled_bind",
       "unconfirmed": false,
       "evidence": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 (2026-10-31 11:36 CET): \"Bind all 66 Nivalter seats on the 16 sheets to 36633 and republish them.\" Scoped to 36633 and this printed form only (GATE1/GATE3 MAINT_BIND; q27 FORMER). research /workspace/scratch/t89/36633_findings.md and /workspace/scratch/t90/nivalter_name_research.md: ICF/PWW 36633 (SANTOS DE JESUS, givenName \"Alvaro Acco Koslowski\", BRA, M, b. 1987-09-19, 1.72 m/75 kg) carries Nivalter Santos de Jesus's results row for row (2013 WC3 Poznan C1 500 heat 1; 2013 WCH C1 200 heat/SF 1, final 5; 2014 WC1 Milan C1 200 heat 1, final 5; 2014 WCH C1 200 5/5/5; 2015 WCH C1 1000 heat 7, SF 8); the given name is a record error carrying the CBCa official Alvaro Acco Koslowski's name (Olympedia 9165, b. 1971, a different person listed beside Nivalter by CBCa 2022-2025); Nivalter (Olympedia 116515, b. 1987-09-17, 173 cm/77 kg, BRA C1; legal name NIVALTER SANTOS DE JESUS in Bolsa Atleta 2007/2010) has no other ICF id"
+    },
+    {
+      "icf_id": "42797",
+      "printed": "Jenny Egan",
+      "icf_name": "Jennifer EGAN-SIMMONS",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'Jenny Egan' (IRL) to 42797 (Jennifer EGAN-SIMMONS, b. 1987-03-22); results rows [8, 219, 805]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        8,
+        219,
+        805
+      ],
+      "at_utc": "2026-11-29T12:47:53Z"
     }
   ],
   "corrections_log": [
