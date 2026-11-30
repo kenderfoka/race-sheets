@@ -13,8 +13,8 @@
     "icf_ids_incomplete"
   ],
   "reason_code": "SCHEDULE_MISSING",
-  "generated_at_utc": "2026-11-29T12:45:27Z",
-  "updated_at": "2026-11-29T12:45:27Z",
+  "generated_at_utc": "2026-11-30T20:51:19Z",
+  "updated_at": "2026-11-30T20:51:19Z",
   "files": [
     {
       "kind": "xlsx",
@@ -209,7 +209,7 @@
       "reason": "the results print one \"Start Time\" for both runs (\"HEATS - 1ST AND 2ND RUN\"); W19: no clock written for either run until a source separates them"
     }
   ],
-  "start_time_note": "Per-boat clocks of the Saturday start list for K1M, C1M and C1W heats run 1 and for K1M and C1M run 2. Finals: the unit Start Time on every boat (heat times). Heats run 2 of Friday (C2M, K1W) and C1W run 2 of Saturday: the results print one Start Time for \"HEATS - 1ST AND 2ND RUN\"; under RU407 it is run 2's start and goes on every run-2 boat (heat times). Run 1 of Friday's C2M and K1W heats stays untimed (RU407), as do K1M bib 82's two runs (not in the start list) → FAIL SCHEDULE_MISSING. Built for his days only, 14–15 June (RU407, RU335/RU350): the team sprint of 16 June is left out. RU447 (t165u): the printed 13:00:00 already written on C1W heats run 2 under RU407 fits his 8 photos 13:04:34–13:08:37; no clock was changed. The earlier C1 women photo at 10:16:13 is logged and asked.",
+  "start_time_note": "RU474–RU476 (t168u, RULINGS.md at race-desk main a327b07), 15 June only. Run 2: K1 men's and C1 men's lists start at the results' printed heat times 13:15 and 14:18, each boat keeping its place and spacing (+15 min on the Saturday start list's clocks). C1 women's run 2 stays at the printed 13:00 (RU407). Run 1: re-timed from his photos (RU412 / RU475), C1 women first (from 10:08), then K1 men (from 10:20), then C1 men (from 11:22), each list keeping its order and spacing. His photo cache was not on this Lab's box, so the ruling's approximate starts 10:08, 10:20 and 11:22 were used exactly. Photos named in the ruling (not opened here): C1 women 10:10–10:18 including 20130615-00256_Solkan.jpg at 10:16:13; K1 men 10:22–11:19; C1 men 11:24–11:43. RU476: ROZMARIC David (CRO), K1 men results bib 82, row 134 run 1 timed from 20130615-00290_Solkan.jpg (10:47:02); row 254 run 2 at the same place in the run-2 order (between BENJAK and BRENNAN; 13:15:00 + (10:47:02 − 10:20:00) = 13:42:02). Rows not moved (no race-number change). Friday 14 June unchanged. Start-list source: start lista sobota.pdf (sha256 b8bedb7e…f43d6d); results printed heat times: WCSolkan13-SIngleSprint.pdf (sha256 49a7862e…5e6bbe73).",
   "time_kind_counts": {
     "none": 57,
     "heat": 125,
@@ -5230,5 +5230,82 @@
       }
     ],
     "race_numbers_unchanged": true
+  },
+  "ru474_log": {
+    "ruling": "RU474 (RULINGS.md at race-desk main a327b07): the K1 men's and C1 men's lists start at the results' printed heat times, 13:15 and 14:18, each boat keeping its place and spacing (+15 min on the start list's clocks). C1 women's run 2 stays at 13:00.",
+    "start_order_source": "start lista sobota.pdf (Saturday start list), clocks shifted by +15 min so the first K1M boat is 13:15 and the first C1M boat is 14:18",
+    "interval": "the start list's printed spacing (1:00, with the existing 10:19/11:10 gaps kept)",
+    "units": [
+      {
+        "unit": "K1M Heats run 2",
+        "date": "2013-06-15",
+        "first": "13:15:00",
+        "last": "14:13:00",
+        "n_changed": 59
+      },
+      {
+        "unit": "C1M Heats run 2",
+        "date": "2013-06-15",
+        "first": "14:18:00",
+        "last": "14:40:00",
+        "n_changed": 23
+      },
+      {
+        "unit": "C1W Heats run 2",
+        "date": "2013-06-15",
+        "first": "13:00:00",
+        "last": "13:00:00",
+        "n_changed": 0,
+        "note": "stays at the printed 13:00"
+      }
+    ]
+  },
+  "ru475_log": {
+    "ruling": "RU475 (RULINGS.md at race-desk main a327b07): 15 June run 1 re-timed from his photos (RU412), with C1 women first (from about 10:08), then K1 men (from about 10:20), then C1 men (from about 11:22), each list keeping its order and spacing. The Lab sets the exact starts from the photos.",
+    "photo_cache": "not on this Lab's box; starts set exactly at the ruling's ~10:08 / 10:20 / 11:22",
+    "photos_named_in_the_ruling_not_opened": [
+      "C1 women 10:10–10:18, including 20130615-00256_Solkan.jpg at 10:16:13",
+      "K1 men 10:22–11:19",
+      "C1 men 11:24–11:43"
+    ],
+    "start_order_source": "start lista sobota.pdf (Saturday start list), each list's spacing kept",
+    "interval": "the start list's printed spacing (1:00, with the existing gaps kept)",
+    "units": [
+      {
+        "unit": "C1W Heats run 1",
+        "date": "2013-06-15",
+        "first": "10:08:00",
+        "last": "10:18:00",
+        "n_changed": 11
+      },
+      {
+        "unit": "K1M Heats run 1",
+        "date": "2013-06-15",
+        "first": "10:20:00",
+        "last": "11:18:00",
+        "n_changed": 59
+      },
+      {
+        "unit": "C1M Heats run 1",
+        "date": "2013-06-15",
+        "first": "11:22:00",
+        "last": "11:44:00",
+        "n_changed": 23
+      }
+    ]
+  },
+  "ru476_log": {
+    "ruling": "RU476 (RULINGS.md at race-desk main a327b07): ROZMARIC David (CRO), K1 men bib 82, rows 134 and 254: time his run 1 from his photo 20130615-00290_Solkan.jpg (10:47:02), and his run 2 at the same place in the run-2 order.",
+    "photo": "20130615-00290_Solkan.jpg (10:47:02); file not on this Lab's box; the ruling's printed time used as the run-1 start",
+    "run_1": {
+      "row": 134,
+      "clock": "10:47:02"
+    },
+    "run_2": {
+      "row": 254,
+      "clock": "13:42:02",
+      "place": "results bib 82 falls between BENJAK (results 81; start-list 13:26, now 13:41) and BRENNAN (results 83; start-list 13:27, now 13:42). Same offset from the run-2 first start as the photo from the run-1 first start: 13:15:00 + 27:02 = 13:42:02.",
+      "rows_not_moved": true
+    }
   }
 }
