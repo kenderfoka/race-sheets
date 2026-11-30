@@ -9,8 +9,8 @@
   "sheet": "Prague_2011_WC_start.xlsx",
   "grade": "PERFECT",
   "gaps": [],
-  "generated_at_utc": "2026-11-29T12:45:27Z",
-  "updated_at": "2026-11-29T12:45:27Z",
+  "generated_at_utc": "2026-11-30T20:51:19Z",
+  "updated_at": "2026-11-30T20:51:19Z",
   "files": [
     {
       "kind": "xlsx",
@@ -8411,7 +8411,7 @@
     }
   ],
   "bib_log": "forerunner bibs kept as printed (F1..Fn)",
-  "start_time_note": "Heats (and heat forerunners): printed per-boat scheduled start-list clocks (PWW zip start lists). Semifinals and finals: no approved source prints per-boat or per-unit times; every boat carries the start of its programme session block as printed (block_times; start_times_kind block; maintainer 2026-10-19c). RU447 (t165u): K1M semi-final and final of 13 August, and C2M semi-final and final of 14 August, take a start from his photos (RU412: no later than the first photo of that race, HH:MM:00). The unofficial programme prints only session blocks, which contain the photos but whose block starts did not fit them; no class start is printed. The other classes in those blocks keep the block start.",
+  "start_time_note": "Heats (and heat forerunners): printed per-boat scheduled start-list clocks (PWW zip start lists). RU481 (t168u, RULINGS.md at race-desk main a327b07) replaces the RU447 one-clock-per-class times (which had been set from late-field photos) on the K1M semi-final and final of 13 August and the C2M semi-final and final of 14 August. Each boat takes the race's first start plus (its place in the start order − 1) × the interval (2:00 in the semis, 2:30 in the finals). The races are not moved to their last starters' photos. No printed class start was found in the PWW zip; first starts are those the Lab check measured from his photos on #178: K1M semi 10:48, K1M final 13:20, C2M semi 10:35, C2M final 12:36. Start order: there is no Race Analysis page in the zip; order taken as reverse official heat rank (semis) or reverse official semi-final rank (finals) from the PWW result PDFs (sha256 of the zip 67b46288…1a68). C2M final boats bib 13 and bib 16 (tied 3rd in the semi at 104.51) left unchanged: the book does not fix places 7 and 8. Other classes in the blocks stay on the programme block starts.",
   "corrections_log": [
     {
       "row": 82,
@@ -8694,5 +8694,62 @@
     ],
     "rows_changed": 80,
     "race_numbers_unchanged": true
+  },
+  "ru481_log": {
+    "ruling": "RU481 (RULINGS.md at race-desk main a327b07): a clock per boat. Do not move a race to its last starters' photos. Each boat of the re-timed semifinals and finals takes the race's first start plus (its place in the printed start order − 1) × the interval. Prague 2:00 in the semis and 2:30 in the finals. For Prague, use the first starts the check measured from his photos on #178, or a printed clock if you find one. Take the start order from the results book (the Race Analysis pages print it).",
+    "first_starts": "no printed class clock found; used the check-measured first starts from #178: K1M SF 10:48, K1M FI 13:20, C2M SF 10:35, C2M FI 12:36",
+    "start_order_source": "PWW zip 2011_csl_results_prague.zip (sha256 67b46288…1a68): official result lists (K1M/C2M heats, semis and finals). No Race Analysis / Start Order page in the zip. Order = reverse official heat rank (semis) or reverse official semi rank (finals).",
+    "interval": "2:00 semis, 2:30 finals (RU481; also the unofficial programme interval)",
+    "units": [
+      {
+        "unit": "K1M Semifinal",
+        "date": "2011-08-13",
+        "first_start": "10:48:00",
+        "last": "12:06:00",
+        "n_changed": 40,
+        "interval": "2:00"
+      },
+      {
+        "unit": "K1M Final",
+        "date": "2011-08-13",
+        "first_start": "13:20:00",
+        "last": "13:42:30",
+        "n_changed": 10,
+        "interval": "2:30"
+      },
+      {
+        "unit": "C2M Semifinal",
+        "date": "2011-08-14",
+        "first_start": "10:35:00",
+        "last": "11:13:00",
+        "n_changed": 19,
+        "interval": "2:00"
+      },
+      {
+        "unit": "C2M Final",
+        "date": "2011-08-14",
+        "first_start": "12:36:00",
+        "last": "12:58:30",
+        "n_changed": 8,
+        "interval": "2:30",
+        "left_as_is": "bib 13 FLORENCE/HOUNSLOW and bib 16 KOPLÍK/VRZÁN, tied 3rd in the semi at 104.51 (places 7 and 8 unfixed)"
+      }
+    ],
+    "left_as_is": [
+      {
+        "label": "C2M FI",
+        "row": 704,
+        "bib": 13,
+        "name": "FLORENCE David",
+        "why": "tied start-order, left as is"
+      },
+      {
+        "label": "C2M FI",
+        "row": 706,
+        "bib": 16,
+        "name": "KOPLIK Tomas",
+        "why": "tied start-order, left as is"
+      }
+    ]
   }
 }
