@@ -10,7 +10,7 @@
   "dates": "2014-09-26/2014-09-28",
   "discipline": "marathon",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-11-29T12:48:02Z",
+  "generated_at_utc": "2026-11-30T06:17:06Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Telerik results book prints race number, date, distance and the start clock to the minute (written HH:MM:00). RESULT = printed time; DIFFERENCE not written (marathon precedent). STARTING_LANE = printed boat number; Bib are event bibs. Names printed all caps unsplit: split/closed from the single matching profile (maintainer 2026-10-17 Q19), PERSONS names from the profile.",
@@ -2258,11 +2258,20 @@
       "results_row": 55,
       "seat": "ICF_ID1",
       "source_printed_name": "JENNA WARD",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)"
+      "action": "corrected",
+      "source": "names.json former name + keyword (RU353, RU346); ICF athlete list (bence); PWW profile 48413",
+      "detail": "history wake PR #190 (Claude's review note on row 55, re-derived, RU218); same printed name, nation and bib 201 as row 203 ICF_ID2 (same-meeting bind) and the rename rule; RU353, RU346: printed 'JENNA WARD' (RSA, W) is 48413 NISBET Jenna by the former name WARD Jenna. race-desk legacy/paddletagger/names.json at main ab254ba (last changed 48668b8, built_from 43d91d5, sha256 d744219d...): former_names 48413 NISBET Jenna (RSA, W, born 1993-01-07), former WARD Jenna; keywords 'ward jenna' -> 48413 (RU353). ICF athlete list (bence) refreshed 2026-11-30T06:15:50Z (28912 records, sha256 28340cb7be69...): 48413 NISBET Jenna W 1993-01-07 nat=RSA fed=RSA; the only RSA WARD is Jason (M, 113065), no RSA W athlete named WARD Jenna, so the former name is the only candidate. official results book https://cdn.paddleworldwide.com/media/2014_world_ch_oklahoma_usa.pdf (sha256 cca2e29fc2c08ac4f60ec82fa8a157224b55c6f3af5bf32db6147004136107ab = manifest sources, re-fetched 2026-11-30) prints Race 4 K1 Women Under 23, 2014-09-26 11:50, Distance 22.5km: rank 3, boat 65, bib 201 'JENNA WARD' 1993 RSA, 1:49:13.894, +0:02.104; born 1993 = age 21 fits U23 = RESULTS row 55. PWW https://www.paddleworldwide.com/athlete/48413 ('Jenna NISBET', fetched 2026-11-30) lists 2014 ICF CANOE MARATHON WORLD CHAMPIONSHIPS / K1 Women 22500m Final 3 1:49:13.894.",
+      "new_id": "48413",
+      "name_bound_profile": "kept: profile lists 2014 ICF CANOE MARATHON WORLD CHAMPIONSHIPS / K1 Women 22500m Final 3 1:49:13.894",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)",
+        "source": "pww+bence",
+        "superseded_by": "names.json ab254ba former name WARD Jenna -> 48413 (RU353)",
+        "superseded_at_utc": "2026-11-30T06:17:06Z"
+      }
     },
     {
       "results_row": 56,
@@ -4280,11 +4289,20 @@
       "results_row": 203,
       "seat": "ICF_ID2",
       "source_printed_name": "JENNA WARD",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)"
+      "action": "corrected",
+      "source": "names.json former name + keyword (RU353, RU346); ICF athlete list (bence); PWW profile 48413",
+      "detail": "history wake PR #190 finding-98d90c2ec2 (re-derived, RU218); RU314, RU323 (crew seat); RU353, RU346: printed 'JENNA WARD' (RSA, W) is 48413 NISBET Jenna by the former name WARD Jenna. race-desk legacy/paddletagger/names.json at main ab254ba (last changed 48668b8, built_from 43d91d5, sha256 d744219d...): former_names 48413 NISBET Jenna (RSA, W, born 1993-01-07), former WARD Jenna; keywords 'ward jenna' -> 48413 (RU353). ICF athlete list (bence) refreshed 2026-11-30T06:15:50Z (28912 records, sha256 28340cb7be69...): 48413 NISBET Jenna W 1993-01-07 nat=RSA fed=RSA; the only RSA WARD is Jason (M, 113065), no RSA W athlete named WARD Jenna, so the former name is the only candidate. official results book https://cdn.paddleworldwide.com/media/2014_world_ch_oklahoma_usa.pdf (sha256 cca2e29fc2c08ac4f60ec82fa8a157224b55c6f3af5bf32db6147004136107ab = manifest sources, re-fetched 2026-11-30) prints Race 13 K2 Women Seniors, 2014-09-28 09:30, Distance 26.25km: rank 7, boat 226, bib 207 'HAYLEY ARTHUR' 1983 (= ICF_ID1 83390) printed first and bib 201 'JENNA WARD' 1993 second, RSA, 1:58:50.965, +1:11.178 = RESULTS row 203. PWW https://www.paddleworldwide.com/athlete/48413 ('Jenna NISBET', fetched 2026-11-30) lists 2014 ICF CANOE MARATHON WORLD CHAMPIONSHIPS / K2 Women 26250m Final 7 1:58:50.965.",
+      "new_id": "48413",
+      "name_bound_profile": "kept: profile lists 2014 ICF CANOE MARATHON WORLD CHAMPIONSHIPS / K2 Women 26250m Final 7 1:58:50.965",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for JENNA WARD (RSA, W)",
+        "source": "pww+bence",
+        "superseded_by": "names.json ab254ba former name WARD Jenna -> 48413 (RU353)",
+        "superseded_at_utc": "2026-11-30T06:17:06Z"
+      }
     },
     {
       "results_row": 204,
@@ -5469,7 +5487,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 176
+      "rows": 177
     }
   },
   "domain": "flatwater_marathon",
@@ -5479,12 +5497,12 @@
     {
       "kind": "xlsx",
       "name": "OklahomaCity_2014_MAR_Results.xlsx",
-      "sha256": "0da056ee794e0c995def9c2eb202afaa5f344facea7380ef6758d4e4caa2e691",
-      "bytes": 27276
+      "sha256": "bdc3b443a712874eab3c44e75971574f38fb0ff9f3533e9dc6f2a0995070ba51",
+      "bytes": 27316
     }
   ],
   "output_xlsx": "OklahomaCity_2014_MAR_Results.xlsx",
-  "output_xlsx_sha256": "0da056ee794e0c995def9c2eb202afaa5f344facea7380ef6758d4e4caa2e691",
+  "output_xlsx_sha256": "bdc3b443a712874eab3c44e75971574f38fb0ff9f3533e9dc6f2a0995070ba51",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -5535,8 +5553,37 @@
       }
     }
   },
-  "updated_at": "2026-11-29T12:48:02Z",
-  "name_change_log": [],
+  "updated_at": "2026-11-30T06:17:06Z",
+  "name_change_log": [
+    {
+      "results_row": 55,
+      "seat": "ICF_ID1",
+      "printed": "JENNA WARD",
+      "icf_id": "48413",
+      "profile_name": "Jenna NISBET",
+      "rule": "name_change",
+      "evidence": "race-desk legacy/paddletagger/names.json at main ab254ba (last changed 48668b8, built_from 43d91d5, sha256 d744219d...): former_names 48413 NISBET Jenna (RSA, W, born 1993-01-07), former WARD Jenna; keywords 'ward jenna' -> 48413 (RU353); contract Rule 5 (married/maiden surname): given name Jenna, NOC RSA and gender W match, and the PWW profile lists 2014 ICF CANOE MARATHON WORLD CHAMPIONSHIPS / K1 Women 22500m Final 3 1:49:13.894; printed YOB 1993 = ICF birth 1993-01-07",
+      "was": "no_icf_id",
+      "ruling": [
+        "RU353",
+        "RU346"
+      ]
+    },
+    {
+      "results_row": 203,
+      "seat": "ICF_ID2",
+      "printed": "JENNA WARD",
+      "icf_id": "48413",
+      "profile_name": "Jenna NISBET",
+      "rule": "name_change",
+      "evidence": "race-desk legacy/paddletagger/names.json at main ab254ba (last changed 48668b8, built_from 43d91d5, sha256 d744219d...): former_names 48413 NISBET Jenna (RSA, W, born 1993-01-07), former WARD Jenna; keywords 'ward jenna' -> 48413 (RU353); contract Rule 5 (married/maiden surname): given name Jenna, NOC RSA and gender W match, and the PWW profile lists 2014 ICF CANOE MARATHON WORLD CHAMPIONSHIPS / K2 Women 26250m Final 7 1:58:50.965; printed YOB 1993 = ICF birth 1993-01-07",
+      "was": "no_icf_id",
+      "ruling": [
+        "RU353",
+        "RU346"
+      ]
+    }
+  ],
   "nation_change_log": [],
   "printed_field_counts": {
     "source": "boats per race in OklahomaCity_2014_MAR official results",
