@@ -12,8 +12,8 @@
   "gaps": [
     "icf_ids_incomplete"
   ],
-  "generated_at_utc": "2026-11-29T12:45:27Z",
-  "updated_at": "2026-11-29T12:45:27Z",
+  "generated_at_utc": "2026-11-30T20:51:19Z",
+  "updated_at": "2026-11-30T20:51:19Z",
   "files": [
     {
       "kind": "xlsx",
@@ -37,10 +37,12 @@
     {
       "unit": "C1M-Semifinal",
       "date": "2012-07-31",
-      "heat_time": "14:01:00",
-      "source": "RU447 / RU412, from his photos (t165u); no official start clock fitted the photo window",
-      "note": "session heat time, re-timed from photos (RU412)",
-      "previous_heat_time": "13:30:00"
+      "heat_time": "13:30:00",
+      "source": "RU481 / official results book Race Analysis Start Order; printed first start",
+      "note": "RU481 per-boat: printed first start 13:30 + (Start Order − 1) × 3:00",
+      "previous_heat_time": "13:30:00",
+      "per_boat": true,
+      "interval": "3:00"
     },
     {
       "unit": "C1M-Final",
@@ -52,18 +54,22 @@
     {
       "unit": "K1M-Semifinal",
       "date": "2012-08-01",
-      "heat_time": "13:59:00",
-      "source": "RU447 / RU412, from his photos (t165u); no official start clock fitted the photo window",
-      "note": "session heat time, re-timed from photos (RU412)",
-      "previous_heat_time": "13:30:00"
+      "heat_time": "13:30:00",
+      "source": "RU481 / official results book Race Analysis Start Order; printed first start",
+      "note": "RU481 per-boat: printed first start 13:30 + (Start Order − 1) × 3:00",
+      "previous_heat_time": "13:30:00",
+      "per_boat": true,
+      "interval": "3:00"
     },
     {
       "unit": "K1M-Final",
       "date": "2012-08-01",
-      "heat_time": "15:43:00",
-      "source": "RU447 / RU412, from his photos (t165u); no official start clock fitted the photo window",
-      "note": "session heat time, re-timed from photos (RU412)",
-      "previous_heat_time": "15:15:00"
+      "heat_time": "15:15:00",
+      "source": "RU481 / official results book Race Analysis Start Order; printed first start",
+      "note": "RU481 per-boat: printed first start 15:15 + (Start Order − 1) × 3:00",
+      "previous_heat_time": "15:15:00",
+      "per_boat": true,
+      "interval": "3:00"
     },
     {
       "unit": "C2M-Semifinal",
@@ -82,10 +88,12 @@
     {
       "unit": "K1W-Semifinal",
       "date": "2012-08-02",
-      "heat_time": "14:48:00",
-      "source": "RU447 / RU412, from his photos (t165u); no official start clock fitted the photo window",
-      "note": "session heat time, re-timed from photos (RU412)",
-      "previous_heat_time": "14:12:00"
+      "heat_time": "14:12:00",
+      "source": "RU481 / official results book Race Analysis Start Order; printed first start",
+      "note": "RU481 per-boat: printed first start 14:12 + (Start Order − 1) × 3:00",
+      "previous_heat_time": "14:12:00",
+      "per_boat": true,
+      "interval": "3:00"
     },
     {
       "unit": "K1W-Final",
@@ -95,7 +103,7 @@
       "note": "session heat time"
     }
   ],
-  "start_time_note": "Heats: per-boat scheduled start clocks from Wayback london2012.com start lists (run 1 and run 2). Semi/Final: canoeslalom.net session start as heat time on every boat. RU447 (t165u): C1M semi-final of 31 July, K1M semi-final and final of 1 August, and K1W semi-final of 2 August re-timed from his photos (RU412) as session heat times; the official results book and canoeslalom.net session times were checked first and do not fit those photo windows. Race numbers unchanged. K1W final of 2 August stays at 15:57:00.",
+  "start_time_note": "Heats: per-boat scheduled start clocks from Wayback london2012.com start lists (run 1 and run 2). RU481 (t168u, RULINGS.md at race-desk main a327b07) replaces the RU447 session heat times on the C1M semi-final of 31 July, the K1M semi-final and final of 1 August, and the K1W semi-final of 2 August. Each boat takes the race's printed first start plus (its place in the printed Start Order − 1) × 3:00. The races are not moved to their last starters' photos. Printed first starts: C1M semi 31 July 13:30, K1M semi 1 August 13:30, K1M final 15:15, K1W semi 2 August 14:12. Start order: official results book CANOESLALOMRESULTSBOOKV4_Neutral.pdf (sha256 7e32279e…46d2), Race Analysis pages. Interval 3:00 as printed for the heats at this meeting (RU481). K1W Final stays 15:57:00 (not in this order). Other semis/finals stay on their session clocks.",
   "id_checks": [
     {
       "row": 2,
@@ -2973,6 +2981,44 @@
         "printed": "15:57:00",
         "photos_not_applied": "7 photos 16:50:33–16:53:47 (20120802-04547_London.jpg)",
         "reason": "The official results book created the K1W Final result at THU 2 AUG 2012 16:36, before that photo window. The photos may be the medal ceremony (RU461). The Final stays at 15:57:00."
+      }
+    ]
+  },
+  "ru481_log": {
+    "ruling": "RU481 (RULINGS.md at race-desk main a327b07): a clock per boat. Do not move a race to its last starters' photos. Each boat of the re-timed semifinals and finals takes the race's first start plus (its place in the printed start order − 1) × the interval. London 3:00. London's first starts are the printed ones.",
+    "start_order_source": "official results book CANOESLALOMRESULTSBOOKV4_Neutral.pdf (Wayback 20130511031521id_, sha256 7e32279e…46d2), Race Analysis pages (C1M semi pp. 12–13, K1M semi pp. 22–23, K1M final p. 25, K1W semi pp. 42–43)",
+    "interval": "3:00 (RU481; also the printed heat interval at this meeting)",
+    "units": [
+      {
+        "unit": "C1M Semifinal",
+        "date": "2012-07-31",
+        "first_start": "13:30:00",
+        "last_on_sheet": "14:00:00",
+        "n_changed": 10,
+        "sheet_boats": 10,
+        "book_boats": 12,
+        "note": "ELOSEGI (start 7) and MARTIKAN (start 12) are in the book only; not added"
+      },
+      {
+        "unit": "K1M Semifinal",
+        "date": "2012-08-01",
+        "first_start": "13:30:00",
+        "last_on_sheet": "14:12:00",
+        "n_changed": 15
+      },
+      {
+        "unit": "K1M Final",
+        "date": "2012-08-01",
+        "first_start": "15:15:00",
+        "last_on_sheet": "15:42:00",
+        "n_changed": 10
+      },
+      {
+        "unit": "K1W Semifinal",
+        "date": "2012-08-02",
+        "first_start": "14:12:00",
+        "last_on_sheet": "14:54:00",
+        "n_changed": 14
       }
     ]
   }
