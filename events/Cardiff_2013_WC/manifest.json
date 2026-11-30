@@ -11,8 +11,8 @@
   "gaps": [
     "icf_ids_incomplete"
   ],
-  "generated_at_utc": "2026-11-29T12:45:27Z",
-  "updated_at": "2026-11-29T12:45:27Z",
+  "generated_at_utc": "2026-11-30T20:51:19Z",
+  "updated_at": "2026-11-30T20:51:19Z",
   "files": [
     {
       "kind": "xlsx",
@@ -7912,7 +7912,7 @@
     "emptied_seats_remaining": 40,
     "unlogged_empty_seats": 0
   },
-  "start_time_note": "RU447 (t165u): C1M heats run 2 of 21 June and the C1M, C1W and K1M finals of 22 June re-timed from his photos (RU412), after the 123result start lists and result PDFs were checked and their printed clocks did not fit the photo windows. Per-boat start-list intervals kept; the day's measured shift (−59 min / +24 min) applied to each clock. The heat-2 and 22 June C1 forerunners of those sessions were shifted by the same amount so they stay immediately before the race.",
+  "start_time_note": "RU482 (t168u, RULINGS.md at race-desk main a327b07) replaces RU447's 22 June +24 shift. The forerunners and C1 men's finalists 1–7 keep the printed 123result start-list clocks; from the 8th finalist (JEZEK, printed 11:34:30) on, through the C1 women's and K1 men's finals, +33 min. 21 June's −59 min (C1M heats run 2 and that run's 6 forerunners) stands as built under RU447. Start order and printed clocks: 123result session 282 start lists C1M_FI_22 (sha256 6638d420…71f427), C1W_FI_22 (d1246cff…d76c7f), K1M_FI_22 (c3423464…8df874), FR_FI_22 (76c7bac9…3f98d).",
   "ru447_log": {
     "ruling": "RU447 (RULINGS.md at race-desk main f523c8f): one work order per sheet, a printed clock first, else the start set from his photos as RU411/RU412. Maintainer message t165u, 2026-11-28.",
     "units": [
@@ -8117,5 +8117,52 @@
     ],
     "rows_changed": 80,
     "race_numbers_unchanged": true
+  },
+  "ru482_log": {
+    "ruling": "RU482 (RULINGS.md at race-desk main a327b07): 22 June split at the break. The forerunners and C1 men's finalists 1–7 keep the printed clocks; from the 8th finalist (JEZEK) on, through the C1 women's and K1 men's finals, +33 min. 21 June's −59 min stands as built.",
+    "start_order_source": "123result CS_2013/siwidata/282 start lists (C1M_FI_22, C1W_FI_22, K1M_FI_22, FR_FI_22); C1M start order 1–10: TASIADIS, PROCTOR, BOZIC, BENZIEN, FOULON, ANTON, JANE, JEZEK, BENUS, FLORENCE",
+    "interval": "the start lists' printed 2:30 spacing, kept; not re-derived",
+    "units": [
+      {
+        "unit": "C1 forerunners Final",
+        "date": "2013-06-22",
+        "action": "reverted to printed",
+        "first": "10:45:00",
+        "last": "10:57:30",
+        "n_changed": 6
+      },
+      {
+        "unit": "C1M Final start order 1–7",
+        "date": "2013-06-22",
+        "action": "reverted to printed",
+        "first": "11:17:00",
+        "last": "11:32:00",
+        "n_changed": 7
+      },
+      {
+        "unit": "C1M Final from 8th (JEZEK)",
+        "date": "2013-06-22",
+        "action": "printed + 33 min",
+        "first": "12:07:30",
+        "last": "12:12:30",
+        "n_changed": 3
+      },
+      {
+        "unit": "C1W Final",
+        "date": "2013-06-22",
+        "action": "printed + 33 min",
+        "first": "12:20:00",
+        "last": "12:42:30",
+        "n_changed": 10
+      },
+      {
+        "unit": "K1M Final",
+        "date": "2013-06-22",
+        "action": "printed + 33 min",
+        "first": "12:50:00",
+        "last": "13:12:30",
+        "n_changed": 10
+      }
+    ]
   }
 }
