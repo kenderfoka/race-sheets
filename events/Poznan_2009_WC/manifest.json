@@ -10,7 +10,7 @@
   "dates": "2009-05-22/2009-05-24",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-31T10:42:15Z",
+  "generated_at_utc": "2026-11-29T12:48:02Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "2009 ICF Canoe Sprint World Cup Poznan, organiser results book (tools/n27/poz_old.py, word coordinates). Rank, lane and NOC cells are vertically centred in each boat's row and paired with boats in order; ranks checked against result order (all races consistent). START_TIME = printed scheduled time. Names printed in caps; split by the one matching ICF profile (rule Q19) else first token family. Name font prints Ł as '!' and Ń as '\"' (decoded, logged). Races 12, 13, 14, 36, 47, 79, 87, 118, 121 not printed (Q64).",
@@ -7130,11 +7130,32 @@
       "results_row": 4,
       "seat": "ICF_ID3",
       "source_printed_name": "LOUISA SAWERS",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "GBR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)"
+      "new_id": "36219",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" GBR K4 W 500 heat 1 and final A. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36219 = Louisa GURSKI (W, b. 1988-05-26, ICF nationality GBR/federation GBR). Sex rule: W boat, W athlete. Age on race day: 20. bind_seat('LOUISA SAWERS', GBR, W, claimed 36219) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" GBR K4 W 500 heat 1 and final A. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36219 = Louisa GURSKI (W, b. 1988-05-26, ICF nationality GBR/federation GBR). Sex rule: W boat, W athlete. Age on race day: 20. bind_seat('LOUISA SAWERS', GBR, W, claimed 36219) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 4,
+        "seat": "ICF_ID3",
+        "source_printed_name": "LOUISA SAWERS",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+        "team": "GBR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:02Z"
+      }
     },
     {
       "results_row": 4,
@@ -7420,11 +7441,22 @@
       "results_row": 11,
       "seat": "ICF_ID4",
       "source_printed_name": "FRANZISKA WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 2 K4 W 500 m heat 2, lane 7, rank 1, 1:35.484, crew 202 FISCHER FANNY / 220 WASSMUTH CONNY / 206 HOERMANN JUDITH / 221 WEBER FRANZISKA (bib 221 = seat 4) (pdftotext -layout line 100); sex check: W boat, W athlete; history check finding-6e358a7d66",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 2 K4 W 500 m heat 2, lane 7, rank 1, 1:35.484, crew 202 FISCHER FANNY / 220 WASSMUTH CONNY / 206 HOERMANN JUDITH / 221 WEBER FRANZISKA (bib 221 = seat 4) (pdftotext -layout line 100); sex check: W boat, W athlete; history check finding-6e358a7d66",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-01, titled Franziska JOHN) shows no 2009 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#191 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T04:11:57Z"
+      }
     },
     {
       "results_row": 12,
@@ -9760,11 +9792,22 @@
       "results_row": 157,
       "seat": "ICF_ID2",
       "source_printed_name": "FRANZISKA WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 24 K2 W 500 m heat 1, lane 7, rank 3, 1:45.284, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2) (pdftotext -layout line 1269); sex check: W boat, W athlete; history check finding-ed0fd9f6f4",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 24 K2 W 500 m heat 1, lane 7, rank 3, 1:45.284, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2) (pdftotext -layout line 1269); sex check: W boat, W athlete; history check finding-ed0fd9f6f4",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-01, titled Franziska JOHN) shows no 2009 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#191 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T04:11:57Z"
+      }
     },
     {
       "results_row": 158,
@@ -15905,11 +15948,22 @@
       "results_row": 522,
       "seat": "ICF_ID2",
       "source_printed_name": "FRANZISKA WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 71 K2 W 500 m semifinal 2, lane 6, rank 2, 1:45.105, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2) (pdftotext -layout line 4147); sex check: W boat, W athlete; history check finding-87c08b29b8",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 71 K2 W 500 m semifinal 2, lane 6, rank 2, 1:45.105, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2) (pdftotext -layout line 4147); sex check: W boat, W athlete; history check finding-87c08b29b8",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-01, titled Franziska JOHN) shows no 2009 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#191 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T04:11:57Z"
+      }
     },
     {
       "results_row": 523,
@@ -18437,11 +18491,22 @@
       "results_row": 681,
       "seat": "ICF_ID4",
       "source_printed_name": "FRANZISKA WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 91 K4 W 500 m final A, lane 4, rank 3, 1:35.430, crew 202 FISCHER FANNY / 220 WASSMUTH CONNY / 206 HOERMANN JUDITH / 221 WEBER FRANZISKA (bib 221 = seat 4) (pdftotext -layout line 5353); sex check: W boat, W athlete; history check finding-c339556a87",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 91 K4 W 500 m final A, lane 4, rank 3, 1:35.430, crew 202 FISCHER FANNY / 220 WASSMUTH CONNY / 206 HOERMANN JUDITH / 221 WEBER FRANZISKA (bib 221 = seat 4) (pdftotext -layout line 5353); sex check: W boat, W athlete; history check finding-c339556a87",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-01, titled Franziska JOHN) shows no 2009 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#191 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T04:11:57Z"
+      }
     },
     {
       "results_row": 682,
@@ -18508,11 +18573,32 @@
       "results_row": 683,
       "seat": "ICF_ID3",
       "source_printed_name": "LOUISA SAWERS",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "GBR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)"
+      "new_id": "36219",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" GBR K4 W 500 heat 1 and final A. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36219 = Louisa GURSKI (W, b. 1988-05-26, ICF nationality GBR/federation GBR). Sex rule: W boat, W athlete. Age on race day: 20. bind_seat('LOUISA SAWERS', GBR, W, claimed 36219) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" GBR K4 W 500 heat 1 and final A. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36219 = Louisa GURSKI (W, b. 1988-05-26, ICF nationality GBR/federation GBR). Sex rule: W boat, W athlete. Age on race day: 20. bind_seat('LOUISA SAWERS', GBR, W, claimed 36219) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 683,
+        "seat": "ICF_ID3",
+        "source_printed_name": "LOUISA SAWERS",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+        "team": "GBR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:02Z"
+      }
     },
     {
       "results_row": 683,
@@ -19392,11 +19478,22 @@
       "results_row": 734,
       "seat": "ICF_ID2",
       "source_printed_name": "FRANZISKA WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 97 K2 W 500 m final A, lane 2, rank 2, 1:44.471, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2) (pdftotext -layout line 5813); sex check: W boat, W athlete; history check finding-42393b2206",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'FRANZISKA WEBER' (GER, W boat) is, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former: 35734 JOHN Franziska, former WEBER Franziska; keyword 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 35734 JOHN Franziska GER W 1989-05-24; book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) prints this seat's crew, race 97 K2 W 500 m final A, lane 2, rank 2, 1:44.471, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2) (pdftotext -layout line 5813); sex check: W boat, W athlete; history check finding-42393b2206",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-01, titled Franziska JOHN) shows no 2009 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#191 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T04:11:57Z"
+      }
     },
     {
       "results_row": 735,
@@ -23078,11 +23175,32 @@
       "results_row": 961,
       "seat": "ICF_ID1",
       "source_printed_name": "LOUISA SAWERS",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "GBR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)"
+      "new_id": "36219",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: GURSKI Louisa (previously SAWERS), GBR K1 women 5000 m final (Sun 24 May 14:30). Source: Wikipedia, Olympedia, her ICF profile. 36219 = Louisa GURSKI (W, b. 1988-05-26, ICF nationality GBR/federation GBR). Sex rule: W boat, W athlete. Age on race day: 20. bind_seat('LOUISA SAWERS', GBR, W, claimed 36219) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: GURSKI Louisa (previously SAWERS), GBR K1 women 5000 m final (Sun 24 May 14:30). Source: Wikipedia, Olympedia, her ICF profile. 36219 = Louisa GURSKI (W, b. 1988-05-26, ICF nationality GBR/federation GBR). Sex rule: W boat, W athlete. Age on race day: 20. bind_seat('LOUISA SAWERS', GBR, W, claimed 36219) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 961,
+        "seat": "ICF_ID1",
+        "source_printed_name": "LOUISA SAWERS",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+        "team": "GBR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LOUISA SAWERS (GBR, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:02Z"
+      }
     },
     {
       "results_row": 962,
@@ -23512,7 +23630,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 129
+      "rows": 131
     }
   },
   "printed_field_counts": {
@@ -25288,7 +25406,6 @@
     "race 124: printed 'FOGED LASSE' (DEN): 0 profile(s) match; passed to bind_seat as printed",
     "race 124: printed 'CHEN LIANGJIAN' (CHN): 0 profile(s) match; passed to bind_seat as printed"
   ],
-  "reason_code": "AUDITOR_FAIL",
   "domain": "flatwater_sprint",
   "sheet": "Poznan_2009_WC_Results.xlsx",
   "format": "sprint_RESULTS_PERSONS",
@@ -25296,12 +25413,12 @@
     {
       "kind": "xlsx",
       "name": "Poznan_2009_WC_Results.xlsx",
-      "sha256": "0cd45957752644804dd455cd4dd241220c1d32c62324b7324d7dd5b9c607f17f",
-      "bytes": 70887
+      "sha256": "afeaa82b5daf75a393b3afefe161972087a9e0f812ab9acf8a2a8fe38c019647",
+      "bytes": 71005
     }
   ],
   "output_xlsx": "Poznan_2009_WC_Results.xlsx",
-  "output_xlsx_sha256": "0cd45957752644804dd455cd4dd241220c1d32c62324b7324d7dd5b9c607f17f",
+  "output_xlsx_sha256": "afeaa82b5daf75a393b3afefe161972087a9e0f812ab9acf8a2a8fe38c019647",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -25381,7 +25498,7 @@
       }
     }
   },
-  "updated_at": "2026-10-31T10:42:15Z",
+  "updated_at": "2026-12-01T04:11:57Z",
   "races_not_printed": [
     {
       "race": 12,
@@ -25765,6 +25882,37 @@
       "rule": "maintainer_ruled_bind_persons_line",
       "unconfirmed": false,
       "evidence": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 (2026-10-31 11:36 CET): \"Bind all 66 Nivalter seats on the 16 sheets to 36633 and republish them.\" PERSONS line for 36633 (printed tokens of 'DOS SANTOS JESUS NIVALTER', given name first); scoped to 36633 and this form only. research /workspace/scratch/t89/36633_findings.md and /workspace/scratch/t90/nivalter_name_research.md: ICF/PWW 36633 (SANTOS DE JESUS, givenName \"Alvaro Acco Koslowski\", BRA, M, b. 1987-09-19, 1.72 m/75 kg) carries Nivalter Santos de Jesus's results row for row (2013 WC3 Poznan C1 500 heat 1; 2013 WCH C1 200 heat/SF 1, final 5; 2014 WC1 Milan C1 200 heat 1, final 5; 2014 WCH C1 200 5/5/5; 2015 WCH C1 1000 heat 7, SF 8); the given name is a record error carrying the CBCa official Alvaro Acco Koslowski's name (Olympedia 9165, b. 1971, a different person listed beside Nivalter by CBCa 2022-2025); Nivalter (Olympedia 116515, b. 1987-09-17, 173 cm/77 kg, BRA C1; legal name NIVALTER SANTOS DE JESUS in Bolsa Atleta 2007/2010) has no other ICF id"
+    },
+    {
+      "icf_id": "36219",
+      "printed": "LOUISA SAWERS",
+      "icf_name": "Louisa GURSKI",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'LOUISA SAWERS' (GBR) to 36219 (Louisa GURSKI, b. 1988-05-26); results rows [4, 683, 961]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        4,
+        683,
+        961
+      ],
+      "at_utc": "2026-11-29T12:48:02Z"
+    },
+    {
+      "icf_id": "35734",
+      "printed": "FRANZISKA WEBER",
+      "icf_name": "Franziska JOHN",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 lists 'WEBER Franziska' as a former name of 35734 (keyword 'weber franziska', ruling field RU312); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        11,
+        157,
+        522,
+        681,
+        734
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-12-01T04:11:57Z"
     }
   ],
   "nation_change_log": [],
@@ -26321,6 +26469,76 @@
       "rule": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 (2026-10-31 11:36 CET): \"Bind all 66 Nivalter seats on the 16 sheets to 36633 and republish them.\"; maintainer-ruled bind (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
       "evidence": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 (2026-10-31 11:36 CET): \"Bind all 66 Nivalter seats on the 16 sheets to 36633 and republish them.\" research /workspace/scratch/t89/36633_findings.md and /workspace/scratch/t90/nivalter_name_research.md: ICF/PWW 36633 (SANTOS DE JESUS, givenName \"Alvaro Acco Koslowski\", BRA, M, b. 1987-09-19, 1.72 m/75 kg) carries Nivalter Santos de Jesus's results row for row (2013 WC3 Poznan C1 500 heat 1; 2013 WCH C1 200 heat/SF 1, final 5; 2014 WC1 Milan C1 200 heat 1, final 5; 2014 WCH C1 200 5/5/5; 2015 WCH C1 1000 heat 7, SF 8); the given name is a record error carrying the CBCa official Alvaro Acco Koslowski's name (Olympedia 9165, b. 1971, a different person listed beside Nivalter by CBCa 2022-2025); Nivalter (Olympedia 116515, b. 1987-09-17, 173 cm/77 kg, BRA C1; legal name NIVALTER SANTOS DE JESUS in Bolsa Atleta 2007/2010) has no other ICF id",
       "logged_at_utc": "2026-10-31T10:39:06Z"
+    },
+    {
+      "results_row": 11,
+      "seat": "ICF_ID4",
+      "printed": "FRANZISKA WEBER",
+      "team": "GER",
+      "category": "SENIOR",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "FRANZISKA WEBER",
+      "evidence": "race-sheets#191 finding-6e358a7d66 re-derived from the sources: book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) line 100, race 2 K4 W 500 m heat 2, lane 7, rank 1, 1:35.484, crew 202 FISCHER FANNY / 220 WASSMUTH CONNY / 206 HOERMANN JUDITH / 221 WEBER FRANZISKA (bib 221 = seat 4); names.json @ cedd4d6 former name WEBER Franziska -> 35734",
+      "at_utc": "2026-12-01T04:11:57Z"
+    },
+    {
+      "results_row": 157,
+      "seat": "ICF_ID2",
+      "printed": "FRANZISKA WEBER",
+      "team": "GER",
+      "category": "SENIOR",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "FRANZISKA WEBER",
+      "evidence": "race-sheets#191 finding-ed0fd9f6f4 re-derived from the sources: book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) line 1269, race 24 K2 W 500 m heat 1, lane 7, rank 3, 1:45.284, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2); names.json @ cedd4d6 former name WEBER Franziska -> 35734",
+      "at_utc": "2026-12-01T04:11:57Z"
+    },
+    {
+      "results_row": 522,
+      "seat": "ICF_ID2",
+      "printed": "FRANZISKA WEBER",
+      "team": "GER",
+      "category": "SENIOR",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "FRANZISKA WEBER",
+      "evidence": "race-sheets#191 finding-87c08b29b8 re-derived from the sources: book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) line 4147, race 71 K2 W 500 m semifinal 2, lane 6, rank 2, 1:45.105, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2); names.json @ cedd4d6 former name WEBER Franziska -> 35734",
+      "at_utc": "2026-12-01T04:11:57Z"
+    },
+    {
+      "results_row": 681,
+      "seat": "ICF_ID4",
+      "printed": "FRANZISKA WEBER",
+      "team": "GER",
+      "category": "SENIOR",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "FRANZISKA WEBER",
+      "evidence": "race-sheets#191 finding-c339556a87 re-derived from the sources: book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) line 5353, race 91 K4 W 500 m final A, lane 4, rank 3, 1:35.430, crew 202 FISCHER FANNY / 220 WASSMUTH CONNY / 206 HOERMANN JUDITH / 221 WEBER FRANZISKA (bib 221 = seat 4); names.json @ cedd4d6 former name WEBER Franziska -> 35734",
+      "at_utc": "2026-12-01T04:11:57Z"
+    },
+    {
+      "results_row": 734,
+      "seat": "ICF_ID2",
+      "printed": "FRANZISKA WEBER",
+      "team": "GER",
+      "category": "SENIOR",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "FRANZISKA WEBER",
+      "evidence": "race-sheets#191 finding-42393b2206 re-derived from the sources: book sources/n27/Poznan_2009_WC.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_world_cup_2_-_poznan_poland_-_full_results.pdf, sha256 b1c062f15de1 = manifest source) line 5813, race 97 K2 W 500 m final A, lane 2, rank 2, 1:44.471, crew 202 FISCHER FANNY / 221 WEBER FRANZISKA (bib 221 = seat 2); names.json @ cedd4d6 former name WEBER Franziska -> 35734",
+      "at_utc": "2026-12-01T04:11:57Z"
     }
   ],
   "log_corrections": [
@@ -28666,6 +28884,37 @@
       "new": 129,
       "rule": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 bind: PERSONS row added (36633 NIVALTER DOS SANTOS JESUS); previous value matched the sheet; correction of the log, no other seat change",
       "logged_at_utc": "2026-10-31T10:39:06Z"
+    },
+    {
+      "kind": "log",
+      "field": "id_checks",
+      "rows": [
+        "11/ICF_ID4",
+        "157/ICF_ID2",
+        "522/ICF_ID2",
+        "681/ICF_ID4",
+        "734/ICF_ID2"
+      ],
+      "previous": "no_icf_id: 'MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for FRANZISKA WEBER (GER, W)'",
+      "new": "corrected (names.json former name; old entries kept under superseded)",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): the '0 matching records' statement was wrong - names.json holds WEBER Franziska as the former name of exactly one GER athlete, 35734; correction of the log",
+      "logged_at_utc": "2026-12-01T04:11:57Z"
+    },
+    {
+      "kind": "log",
+      "field": "sheets.PERSONS.rows",
+      "previous": 130,
+      "new": 131,
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6) name-file bind: PERSONS row added (35734 Franziska WEBER F, name as printed); correction of the log",
+      "logged_at_utc": "2026-12-01T04:11:57Z"
+    },
+    {
+      "kind": "log",
+      "field": "reason_code",
+      "previous": "AUDITOR_FAIL",
+      "new": null,
+      "rule": "PADDLETAGGER_CONTRACT.md Grades: reason_code is present only on FAIL; grade is PERFECT and audit has 0 fails, so the field is removed (race-sheets#191 history check finding-5a929926ce); correction of the log, no seat change",
+      "logged_at_utc": "2026-12-01T04:11:57Z"
     }
   ]
 }
