@@ -10,9 +10,11 @@
   "dates": "2009-07-31/2009-08-02",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-27T20:23:03Z",
-  "grade": "PERFECT",
-  "gaps": [],
+  "generated_at_utc": "2026-11-29T12:47:55Z",
+  "grade": "USABLE",
+  "gaps": [
+    "icf_ids_incomplete"
+  ],
   "note": "2009 ICF Canoe Sprint Junior World Championships Moscow, IMAS Timesystem results book. Subset fonts without ToUnicode in Arial glyph order: decoded as gid+29 (glyph_decode GD_SHIFT=29); non-ASCII glyphs left unreadable (none in result rows); fake-bold overprints collapsed. START_TIME = printed scheduled time. Continuation pages merged per race. Races 29, 30, 76, 94, 97 not printed (Q57).",
   "race_numbers_missing": [],
   "issues": [],
@@ -7607,11 +7609,32 @@
       "results_row": 3,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 3,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 4,
@@ -9464,17 +9487,42 @@
       "results_row": 141,
       "seat": "ICF_ID2",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired. This row (K2 men 1000 m heat 4, Fri 31 Jul 11:33, lane 4) is not in the order's list but carries the same printed 'Balazs Gabor Szabo' (HUN) and the same wrong id; the order's ground applies to it alike (Gate 4). Put on the PR as a question.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired. This row (K2 men 1000 m heat 4, Fri 31 Jul 11:33, lane 4) is not in the order's list but carries the same printed 'Balazs Gabor Szabo' (HUN) and the same wrong id; the order's ground applies to it alike (Gate 4). Put on the PR as a question.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired. This row (K2 men 1000 m heat 4, Fri 31 Jul 11:33, lane 4) is not in the order's list but carries the same printed 'Balazs Gabor Szabo' (HUN) and the same wrong id; the order's ground applies to it alike (Gate 4). Put on the PR as a question.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 141,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -9661,11 +9709,22 @@
       "results_row": 151,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 19 Women K - 2 Jun - 1000 m Heat 1, 31 July 2009 11:42, lane 1, place 4, 3:52.521, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 649); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-e45f7f8632",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 19 Women K - 2 Jun - 1000 m Heat 1, 31 July 2009 11:42, lane 1, place 4, 3:52.521, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 649); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-e45f7f8632",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-01, titled Esti OLIVIER) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 151,
@@ -9791,11 +9850,22 @@
       "results_row": 157,
       "seat": "ICF_ID2",
       "source_printed_name": "Jana Jezova",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)"
+      "new_id": "42362",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 20 Women K - 2 Jun - 1000 m Heat 2, 31 July 2009 11:51, lane 5, place 1, 3:45.197, seat 2 prints '100 - Jezova - Jana' (pdftotext -layout line 684); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-e11963f8ae",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 20 Women K - 2 Jun - 1000 m Heat 2, 31 July 2009 11:51, lane 5, place 1, 3:45.197, seat 2 prints '100 - Jezova - Jana' (pdftotext -layout line 684); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-e11963f8ae",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-01, titled Jana ZETEK) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 158,
@@ -10255,11 +10325,32 @@
       "results_row": 176,
       "seat": "ICF_ID1",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 176,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 176,
@@ -10726,11 +10817,32 @@
       "results_row": 186,
       "seat": "ICF_ID3",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 186,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 186,
@@ -11948,11 +12060,32 @@
       "results_row": 217,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 217,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 218,
@@ -12971,11 +13104,32 @@
       "results_row": 315,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 315,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 315,
@@ -13082,11 +13236,32 @@
       "results_row": 320,
       "seat": "ICF_ID2",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 320,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 321,
@@ -14249,11 +14424,22 @@
       "results_row": 377,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 48 Women K - 2 Jun - 500 m Heat 2, 31 July 2009 18:27, lane 8, place 5, 1:55.248, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 1805); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-410f6c0b32",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 48 Women K - 2 Jun - 500 m Heat 2, 31 July 2009 18:27, lane 8, place 5, 1:55.248, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 1805); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-410f6c0b32",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-01, titled Esti OLIVIER) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 377,
@@ -15055,11 +15241,32 @@
       "results_row": 401,
       "seat": "ICF_ID2",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 401,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 401,
@@ -15601,17 +15808,42 @@
       "results_row": 414,
       "seat": "ICF_ID3",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 414,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -16509,11 +16741,22 @@
       "results_row": 437,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenna Ward",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)"
+      "new_id": "48413",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jenna Ward' (RSA, W boat) is, words, accents and case ignored, the former name WARD Jenna of exactly one athlete of the boat's country: 48413 NISBET Jenna (RSA, W, born 1993-01-07); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 48413 NISBET Jenna, former WARD Jenna; keyword 'ward jenna' (ruling field RU353)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 48413 NISBET Jenna RSA W 1993-01-07 and no athlete named WARD Jenna; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 55 Women K - 4 Jun - 500 m Heat 1, 31 July 2009 19:16, lane 2, place 6, 1:47.796, seat 1 prints '487 - Ward - Jenna' (pdftotext -layout line 2247); sex check: W boat, W athlete; junior: born 1993, aged 16-18 on race day; history check finding-2d2d8a8056",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jenna Ward' (RSA, W boat) is, words, accents and case ignored, the former name WARD Jenna of exactly one athlete of the boat's country: 48413 NISBET Jenna (RSA, W, born 1993-01-07); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 48413 NISBET Jenna, former WARD Jenna; keyword 'ward jenna' (ruling field RU353)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 48413 NISBET Jenna RSA W 1993-01-07 and no athlete named WARD Jenna; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 55 Women K - 4 Jun - 500 m Heat 1, 31 July 2009 19:16, lane 2, place 6, 1:47.796, seat 1 prints '487 - Ward - Jenna' (pdftotext -layout line 2247); sex check: W boat, W athlete; junior: born 1993, aged 16-18 on race day; history check finding-2d2d8a8056",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/48413 (fetched 2026-12-01, titled Jenna NISBET) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 437,
@@ -16660,11 +16903,22 @@
       "results_row": 440,
       "seat": "ICF_ID4",
       "source_printed_name": "Jana Jezova",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)"
+      "new_id": "42362",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 56 Women K - 4 Jun - 500 m Heat 2, 31 July 2009 19:23, lane 4, place 2, 1:41.257, seat 4 prints '100 - Jezova - Jana' (pdftotext -layout line 2281); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-02c70e9a80",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 56 Women K - 4 Jun - 500 m Heat 2, 31 July 2009 19:23, lane 4, place 2, 1:41.257, seat 4 prints '100 - Jezova - Jana' (pdftotext -layout line 2281); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-02c70e9a80",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-01, titled Jana ZETEK) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 441,
@@ -16730,11 +16984,22 @@
       "results_row": 442,
       "seat": "ICF_ID3",
       "source_printed_name": "Alyce Burnett",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)"
+      "new_id": "45842",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Alyce Burnett' (AUS, W boat) is, words, accents and case ignored, the former name BURNETT Alyce of exactly one athlete of the boat's country: 45842 WOOD Alyce (AUS, W, born 1992-08-11); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 45842 WOOD Alyce, former BURNETT Alyce; keyword 'burnett alyce' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 45842 WOOD Alyce AUS W 1992-08-11 and no athlete named BURNETT Alyce; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 56 Women K - 4 Jun - 500 m Heat 2, 31 July 2009 19:23, lane 3, place 4, 1:44.235, seat 3 prints '15 - Burnett - Alyce' (pdftotext -layout line 2290); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-28d9757101",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Alyce Burnett' (AUS, W boat) is, words, accents and case ignored, the former name BURNETT Alyce of exactly one athlete of the boat's country: 45842 WOOD Alyce (AUS, W, born 1992-08-11); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 45842 WOOD Alyce, former BURNETT Alyce; keyword 'burnett alyce' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 45842 WOOD Alyce AUS W 1992-08-11 and no athlete named BURNETT Alyce; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 56 Women K - 4 Jun - 500 m Heat 2, 31 July 2009 19:23, lane 3, place 4, 1:44.235, seat 3 prints '15 - Burnett - Alyce' (pdftotext -layout line 2290); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-28d9757101",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-01, titled Alyce WOOD) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 442,
@@ -17073,11 +17338,32 @@
       "results_row": 451,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 451,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 452,
@@ -18473,17 +18759,42 @@
       "results_row": 559,
       "seat": "ICF_ID2",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 559,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -18790,11 +19101,22 @@
       "results_row": 575,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 71 Women K - 2 Jun - 1000 m Semi - Final 1, 01 August 2009 10:57, lane 7, place 8, 4:00.450, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 2877); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-7405e4fb5b",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 71 Women K - 2 Jun - 1000 m Semi - Final 1, 01 August 2009 10:57, lane 7, place 8, 4:00.450, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 2877); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-7405e4fb5b",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-01, titled Esti OLIVIER) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 575,
@@ -19010,11 +19332,32 @@
       "results_row": 586,
       "seat": "ICF_ID1",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 586,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 586,
@@ -19367,11 +19710,32 @@
       "results_row": 594,
       "seat": "ICF_ID3",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 594,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 594,
@@ -20729,11 +21093,22 @@
       "results_row": 662,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 82 Women K - 2 Jun - 1000 m Final B, 01 August 2009 15:45, lane 9, place 5, 3:57.105, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 3358); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-6a4abf623f",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 82 Women K - 2 Jun - 1000 m Final B, 01 August 2009 15:45, lane 9, place 5, 3:57.105, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 3358); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-6a4abf623f",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-01, titled Esti OLIVIER) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 662,
@@ -21229,11 +21604,32 @@
       "results_row": 680,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 680,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 681,
@@ -21658,17 +22054,42 @@
       "results_row": 712,
       "seat": "ICF_ID2",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 712,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -21926,11 +22347,22 @@
       "results_row": 725,
       "seat": "ICF_ID2",
       "source_printed_name": "Jana Jezova",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)"
+      "new_id": "42362",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 89 Women K - 2 Jun - 1000 m Final A, 01 August 2009 17:20, lane 4, place 5, 3:50.474, seat 2 prints '100 - Jezova - Jana' (pdftotext -layout line 3693); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-3a151aa3d5",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 89 Women K - 2 Jun - 1000 m Final A, 01 August 2009 17:20, lane 4, place 5, 3:50.474, seat 2 prints '100 - Jezova - Jana' (pdftotext -layout line 3693); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-3a151aa3d5",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-01, titled Jana ZETEK) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 726,
@@ -22090,11 +22522,32 @@
       "results_row": 731,
       "seat": "ICF_ID1",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: TARNOVSCHI Oleg, UKR C4 men 1000 m semifinal (Sat 1 Aug 11:15, lane 5) and final (17:37, lane 8). Medium confidence: rests on his name and age (b. 1992). Source: Wikipedia; Szeged 2014 results. 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 731,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 731,
@@ -23689,11 +24142,32 @@
       "results_row": 828,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 828,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 828,
@@ -23719,11 +24193,32 @@
       "results_row": 829,
       "seat": "ICF_ID2",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 829,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 830,
@@ -24695,11 +25190,22 @@
       "results_row": 878,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 108 Women K - 2 Jun - 500 m Semi - Final 2, 02 August 2009 10:52, lane 7, place 7, 1:59.973, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 4482); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-b162ef028a",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 108 Women K - 2 Jun - 500 m Semi - Final 2, 02 August 2009 10:52, lane 7, place 7, 1:59.973, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 4482); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-b162ef028a",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-01, titled Esti OLIVIER) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 878,
@@ -24940,11 +25446,32 @@
       "results_row": 884,
       "seat": "ICF_ID2",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 884,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 884,
@@ -25992,11 +26519,22 @@
       "results_row": 910,
       "seat": "ICF_ID3",
       "source_printed_name": "Alyce Burnett",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)"
+      "new_id": "45842",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Alyce Burnett' (AUS, W boat) is, words, accents and case ignored, the former name BURNETT Alyce of exactly one athlete of the boat's country: 45842 WOOD Alyce (AUS, W, born 1992-08-11); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 45842 WOOD Alyce, former BURNETT Alyce; keyword 'burnett alyce' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 45842 WOOD Alyce AUS W 1992-08-11 and no athlete named BURNETT Alyce; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 112 Women K - 4 Jun - 500 m Semi - Final 1, 02 August 2009 11:20, lane 7, place 5, 1:47.006, seat 3 prints '15 - Burnett - Alyce' (pdftotext -layout line 4740); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-c1459f59bb",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Alyce Burnett' (AUS, W boat) is, words, accents and case ignored, the former name BURNETT Alyce of exactly one athlete of the boat's country: 45842 WOOD Alyce (AUS, W, born 1992-08-11); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 45842 WOOD Alyce, former BURNETT Alyce; keyword 'burnett alyce' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 45842 WOOD Alyce AUS W 1992-08-11 and no athlete named BURNETT Alyce; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 112 Women K - 4 Jun - 500 m Semi - Final 1, 02 August 2009 11:20, lane 7, place 5, 1:47.006, seat 3 prints '15 - Burnett - Alyce' (pdftotext -layout line 4740); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-c1459f59bb",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-01, titled Alyce WOOD) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 910,
@@ -26092,11 +26630,22 @@
       "results_row": 913,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenna Ward",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)"
+      "new_id": "48413",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jenna Ward' (RSA, W boat) is, words, accents and case ignored, the former name WARD Jenna of exactly one athlete of the boat's country: 48413 NISBET Jenna (RSA, W, born 1993-01-07); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 48413 NISBET Jenna, former WARD Jenna; keyword 'ward jenna' (ruling field RU353)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 48413 NISBET Jenna RSA W 1993-01-07 and no athlete named WARD Jenna; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 112 Women K - 4 Jun - 500 m Semi - Final 1, 02 August 2009 11:20, lane 9, place 8, 1:50.806, seat 1 prints '487 - Ward - Jenna' (pdftotext -layout line 4767); sex check: W boat, W athlete; junior: born 1993, aged 16-18 on race day; history check finding-a16ea0c42e",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jenna Ward' (RSA, W boat) is, words, accents and case ignored, the former name WARD Jenna of exactly one athlete of the boat's country: 48413 NISBET Jenna (RSA, W, born 1993-01-07); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 48413 NISBET Jenna, former WARD Jenna; keyword 'ward jenna' (ruling field RU353)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 48413 NISBET Jenna RSA W 1993-01-07 and no athlete named WARD Jenna; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 112 Women K - 4 Jun - 500 m Semi - Final 1, 02 August 2009 11:20, lane 9, place 8, 1:50.806, seat 1 prints '487 - Ward - Jenna' (pdftotext -layout line 4767); sex check: W boat, W athlete; junior: born 1993, aged 16-18 on race day; history check finding-a16ea0c42e",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/48413 (fetched 2026-12-01, titled Jenna NISBET) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 913,
@@ -26202,11 +26751,22 @@
       "results_row": 915,
       "seat": "ICF_ID4",
       "source_printed_name": "Jana Jezova",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)"
+      "new_id": "42362",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 113 Women K - 4 Jun - 500 m Semi - Final 2, 02 August 2009 11:27, lane 4, place 2, 1:42.040, seat 4 prints '100 - Jezova - Jana' (pdftotext -layout line 4824); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-a445946190",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 113 Women K - 4 Jun - 500 m Semi - Final 2, 02 August 2009 11:27, lane 4, place 2, 1:42.040, seat 4 prints '100 - Jezova - Jana' (pdftotext -layout line 4824); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-a445946190",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-01, titled Jana ZETEK) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 916,
@@ -27299,11 +27859,22 @@
       "results_row": 982,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 120 Women K - 2 Jun - 500 m Final B, 02 August 2009 15:42, lane 8, place 7, 1:55.732, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 5155); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-137f1515a5",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Esti Van Tonder' (RSA, W boat) is, words, accents and case ignored, the former name VAN TONDER Esti of exactly one athlete of the boat's country: 42517 OLIVIER Esti (RSA, W, born 1992-12-10); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42517 OLIVIER Esti, former VAN TONDER Esti; keyword 'van tonder esti' (ruling field RU155)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42517 OLIVIER Esti RSA W 1992-12-10 and no athlete named VAN TONDER Esti; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 120 Women K - 2 Jun - 500 m Final B, 02 August 2009 15:42, lane 8, place 7, 1:55.732, seat 1 prints '486 - Van Tonder - Esti' (pdftotext -layout line 5155); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-137f1515a5",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-01, titled Esti OLIVIER) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 982,
@@ -27859,11 +28430,22 @@
       "results_row": 997,
       "seat": "ICF_ID3",
       "source_printed_name": "Alyce Burnett",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)"
+      "new_id": "45842",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Alyce Burnett' (AUS, W boat) is, words, accents and case ignored, the former name BURNETT Alyce of exactly one athlete of the boat's country: 45842 WOOD Alyce (AUS, W, born 1992-08-11); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 45842 WOOD Alyce, former BURNETT Alyce; keyword 'burnett alyce' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 45842 WOOD Alyce AUS W 1992-08-11 and no athlete named BURNETT Alyce; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 122 Women K - 4 Jun - 500 m Final B, 02 August 2009 15:56, lane 3, place 4, 1:42.853, seat 3 prints '15 - Burnett - Alyce' (pdftotext -layout line 5280); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-1264429c4a",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Alyce Burnett' (AUS, W boat) is, words, accents and case ignored, the former name BURNETT Alyce of exactly one athlete of the boat's country: 45842 WOOD Alyce (AUS, W, born 1992-08-11); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 45842 WOOD Alyce, former BURNETT Alyce; keyword 'burnett alyce' (ruling field RU312)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 45842 WOOD Alyce AUS W 1992-08-11 and no athlete named BURNETT Alyce; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 122 Women K - 4 Jun - 500 m Final B, 02 August 2009 15:56, lane 3, place 4, 1:42.853, seat 3 prints '15 - Burnett - Alyce' (pdftotext -layout line 5280); sex check: W boat, W athlete; junior: born 1992, aged 16-18 on race day; history check finding-1264429c4a",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-01, titled Alyce WOOD) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce Burnett (AUS, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 997,
@@ -28039,11 +28621,22 @@
       "results_row": 1002,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenna Ward",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)"
+      "new_id": "48413",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jenna Ward' (RSA, W boat) is, words, accents and case ignored, the former name WARD Jenna of exactly one athlete of the boat's country: 48413 NISBET Jenna (RSA, W, born 1993-01-07); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 48413 NISBET Jenna, former WARD Jenna; keyword 'ward jenna' (ruling field RU353)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 48413 NISBET Jenna RSA W 1993-01-07 and no athlete named WARD Jenna; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 122 Women K - 4 Jun - 500 m Final B, 02 August 2009 15:56, lane 9, place 9, 1:48.015, seat 1 prints '487 - Ward - Jenna' (pdftotext -layout line 5317); sex check: W boat, W athlete; junior: born 1993, aged 16-18 on race day; history check finding-6ca9db557f",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jenna Ward' (RSA, W boat) is, words, accents and case ignored, the former name WARD Jenna of exactly one athlete of the boat's country: 48413 NISBET Jenna (RSA, W, born 1993-01-07); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 48413 NISBET Jenna, former WARD Jenna; keyword 'ward jenna' (ruling field RU353)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 48413 NISBET Jenna RSA W 1993-01-07 and no athlete named WARD Jenna; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 122 Women K - 4 Jun - 500 m Final B, 02 August 2009 15:56, lane 9, place 9, 1:48.015, seat 1 prints '487 - Ward - Jenna' (pdftotext -layout line 5317); sex check: W boat, W athlete; junior: born 1993, aged 16-18 on race day; history check finding-6ca9db557f",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/48413 (fetched 2026-12-01, titled Jenna NISBET) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 1002,
@@ -28103,11 +28696,32 @@
       "results_row": 1005,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: YEMELYANOV Mikhail, KAZ C1 men 500 m final (Sun 2 Aug 16:03, lane 5); he won bronze. Medium confidence. Source: caravan.kz; his profile 42562. 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: YEMELYANOV Mikhail, KAZ C1 men 500 m final (Sun 2 Aug 16:03, lane 5); he won bronze. Medium confidence. Source: caravan.kz; his profile 42562. 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1005,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 1006,
@@ -28511,21 +29125,63 @@
       "results_row": 1037,
       "seat": "ICF_ID2",
       "source_printed_name": "Oleg Tarnovskiy",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "UKR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)"
+      "new_id": "53071",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" UKR junior C4 1000 heat and C2 500 heat/semifinal/final A with the same printed 'Oleg Tarnovskiy'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 53071 = Oleg TARNOVSCHI (M, b. 1992-04-10, ICF nationality MDA/federation MDA). Sex rule: M boat, M athlete. Age on race day: 17. bind_seat('Oleg Tarnovskiy', UKR, M, claimed 53071) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1037,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Oleg Tarnovskiy",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "team": "UKR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Oleg Tarnovskiy (UKR, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 1038,
       "seat": "ICF_ID1",
       "source_printed_name": "Mikhail Emeliyanov",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "KAZ",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)"
+      "new_id": "42562",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" KAZ junior C1/C2/C4 boats with the same printed 'Mikhail Emeliyanov'. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42562 = Mikhail YEMELYANOV (M, b. 1991-04-05, ICF nationality KAZ/federation KAZ). Sex rule: M boat, M athlete. Age on race day: 18. bind_seat('Mikhail Emeliyanov', KAZ, M, claimed 42562) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1038,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Mikhail Emeliyanov",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "team": "KAZ",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Mikhail Emeliyanov (KAZ, M)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
+      }
     },
     {
       "results_row": 1038,
@@ -29317,17 +29973,42 @@
       "results_row": 1066,
       "seat": "ICF_ID3",
       "source_printed_name": "Balazs Gabor Szabo",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "emptied",
+      "source": "ruling",
+      "ruling": "RU451",
       "team": "HUN",
-      "new_id": "127254",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
-      "printed_form": "Balazs Gabor Szabo",
-      "age_conflict": {
+      "new_id": "",
+      "emptied_id": "127254",
+      "rejected_icf_id": "127254",
+      "rejected_reason": "RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "rejected_record": {
         "id": "127254",
+        "name": "Gabor SZABO",
         "birth_date": "1973-03-14",
-        "reason": "age 36 in a JUNIOR race",
-        "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        "nationality": "HUN"
+      },
+      "gate4_ruling": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU451",
+      "detail": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "evidence": "RU451 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 4): \"the two wrong sheet ids (Moscow 2009 JWCH 127254, a man born 1973 on a junior; Szeged 2011 64492, a Thomas Hall born 1995 on CAN's 1982-born Thomas Hall) sent to the Labs.\" RU451: 127254 is SZABO Gabor (HUN, M, b. 1973-03-14), 36 on race day; a man born in 1973 cannot be a 2009 junior. The junior Szabó is unidentified (no 2009 junior results published), so the seat is emptied, not repaired.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "superseded": {
+        "results_row": 1066,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Balazs Gabor Szabo",
+        "action": "bound_by_name_unconfirmed",
+        "source": "pww+bence",
+        "team": "HUN",
+        "new_id": "127254",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 127254 (Gabor SZABO), also_ids=[]",
+        "printed_form": "Balazs Gabor Szabo",
+        "age_conflict": {
+          "id": "127254",
+          "birth_date": "1973-03-14",
+          "reason": "age 36 in a JUNIOR race",
+          "rule": "MAINTAINER_ANSWERS_2026-10-24 RU166 age rule: sole candidate carrying the printed name and country is kept; conflict logged"
+        },
+        "superseded_by": "RU451 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:55Z"
       }
     },
     {
@@ -29855,11 +30536,22 @@
       "results_row": 1079,
       "seat": "ICF_ID4",
       "source_printed_name": "Jana Jezova",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)"
+      "new_id": "42362",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 131 Women K - 4 Jun - 500 m Final A, 02 August 2009 17:48, lane 2, place 5, 1:39.593, seat 4 prints '100 - Jezova - Jana' (pdftotext -layout line 5773); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-d647b90e7e",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Jana Jezova' (CZE, W boat) is, words, accents and case ignored, the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 42362 ZETEK Jana, former JEZOVA Jana; keyword 'jezova jana' (ruling field RU355)); ICF athlete list (bence, fetched 2026-12-01T01:11:27Z, sha256 28340cb7be69) holds 42362 ZETEK Jana CZE W 1991-01-22 and no athlete named JEZOVA Jana; book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) prints this seat, race 131 Women K - 4 Jun - 500 m Final A, 02 August 2009 17:48, lane 2, place 5, 1:39.593, seat 4 prints '100 - Jezova - Jana' (pdftotext -layout line 5773); sex check: W boat, W athlete; junior: born 1991, aged 16-18 on race day; history check finding-d647b90e7e",
+      "icf_list": "bence 2026-12-01T01:11:27Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-01, titled Jana ZETEK) lists results from 2013 on only, so it neither confirms nor contradicts this 2009 meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana Jezova (CZE, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#187 wake 2 findings",
+        "superseded_at_utc": "2026-12-01T01:14:01Z"
+      }
     },
     {
       "results_row": 1080,
@@ -30041,7 +30733,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 138
+      "rows": 143
     }
   },
   "printed_field_counts": {
@@ -30183,7 +30875,6 @@
     "race 111: continuation page merged (1 boats)",
     "race 113: continuation page merged (1 boats)"
   ],
-  "reason_code": "AUDITOR_FAIL",
   "domain": "flatwater_sprint",
   "sheet": "Moscow_2009_JWCH_Results.xlsx",
   "format": "sprint_RESULTS_PERSONS",
@@ -30191,12 +30882,12 @@
     {
       "kind": "xlsx",
       "name": "Moscow_2009_JWCH_Results.xlsx",
-      "sha256": "59461f707cb27b43184d44b74363709ec9eac5da175c66fbf310e855ff70e35e",
-      "bytes": 77552
+      "sha256": "25ff4af49a75e883af3d5a017662c40fb0f716a2ff265703ec876c3c1cb92b2c",
+      "bytes": 77937
     }
   ],
   "output_xlsx": "Moscow_2009_JWCH_Results.xlsx",
-  "output_xlsx_sha256": "59461f707cb27b43184d44b74363709ec9eac5da175c66fbf310e855ff70e35e",
+  "output_xlsx_sha256": "25ff4af49a75e883af3d5a017662c40fb0f716a2ff265703ec876c3c1cb92b2c",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -30263,7 +30954,7 @@
       }
     }
   },
-  "updated_at": "2026-10-27T20:23:03Z",
+  "updated_at": "2026-12-01T01:14:01Z",
   "races_not_printed": [
     {
       "race": 29,
@@ -30354,8 +31045,110 @@
     ],
     "persons_added": []
   },
-  "name_change_log": [],
-  "nation_change_log": [],
+  "name_change_log": [
+    {
+      "icf_id": "53071",
+      "printed": "Oleg Tarnovskiy",
+      "icf_name": "Oleg TARNOVSCHI",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'Oleg Tarnovskiy' (UKR) to 53071 (Oleg TARNOVSCHI, b. 1992-04-10); results rows [176, 320, 586, 731, 829, 1037]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        176,
+        320,
+        586,
+        731,
+        829,
+        1037
+      ],
+      "at_utc": "2026-11-29T12:47:55Z"
+    },
+    {
+      "icf_id": "42517",
+      "printed": "Esti Van Tonder",
+      "icf_name": "Esti OLIVIER",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'VAN TONDER Esti' as a former name of 42517 (keyword 'van tonder esti' (ruling field RU155)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        151,
+        377,
+        575,
+        662,
+        878,
+        982
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "icf_id": "42362",
+      "printed": "Jana Jezova",
+      "icf_name": "Jana ZETEK",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'JEZOVA Jana' as a former name of 42362 (keyword 'jezova jana' (ruling field RU355)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        157,
+        440,
+        725,
+        915,
+        1079
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "icf_id": "48413",
+      "printed": "Jenna Ward",
+      "icf_name": "Jenna NISBET",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'WARD Jenna' as a former name of 48413 (keyword 'ward jenna' (ruling field RU353)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        437,
+        913,
+        1002
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "icf_id": "45842",
+      "printed": "Alyce Burnett",
+      "icf_name": "Alyce WOOD",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'BURNETT Alyce' as a former name of 45842 (keyword 'burnett alyce' (ruling field RU312)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        442,
+        910,
+        997
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-12-01T01:14:01Z"
+    }
+  ],
+  "nation_change_log": [
+    {
+      "id": "53071",
+      "printed_team": "UKR",
+      "profile_noc": "MDA",
+      "kind": "maintainer_exception",
+      "rule": "RU449 (t136u)",
+      "printed": "Oleg Tarnovskiy",
+      "results_rows": [
+        176,
+        320,
+        586,
+        731,
+        829,
+        1037
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: printed TEAM UKR kept; ICF record 53071 carries nationality MDA / federation MDA. Logged as a maintainer exception (RU390 precedent).",
+      "at_utc": "2026-11-29T12:47:55Z"
+    }
+  ],
   "corrections_log": [
     {
       "results_row": 185,
@@ -30805,6 +31598,244 @@
         "federation": "ROU",
         "gender": "M"
       }
+    },
+    {
+      "results_row": 151,
+      "seat": "ICF_ID1",
+      "printed": "Esti Van Tonder",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42517",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Esti Van Tonder",
+      "evidence": "race-sheets#187 finding-e45f7f8632 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 649, race 19 Women K - 2 Jun - 1000 m Heat 1, 31 July 2009 11:42, lane 1, place 4, 3:52.521, seat 1 prints '486 - Van Tonder - Esti'; names.json @ cedd4d6 former name VAN TONDER Esti -> 42517",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 157,
+      "seat": "ICF_ID2",
+      "printed": "Jana Jezova",
+      "team": "CZE",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42362",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jana Jezova",
+      "evidence": "race-sheets#187 finding-e11963f8ae re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 684, race 20 Women K - 2 Jun - 1000 m Heat 2, 31 July 2009 11:51, lane 5, place 1, 3:45.197, seat 2 prints '100 - Jezova - Jana'; names.json @ cedd4d6 former name JEZOVA Jana -> 42362",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 377,
+      "seat": "ICF_ID1",
+      "printed": "Esti Van Tonder",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42517",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Esti Van Tonder",
+      "evidence": "race-sheets#187 finding-410f6c0b32 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 1805, race 48 Women K - 2 Jun - 500 m Heat 2, 31 July 2009 18:27, lane 8, place 5, 1:55.248, seat 1 prints '486 - Van Tonder - Esti'; names.json @ cedd4d6 former name VAN TONDER Esti -> 42517",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 437,
+      "seat": "ICF_ID1",
+      "printed": "Jenna Ward",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "48413",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jenna Ward",
+      "evidence": "race-sheets#187 finding-2d2d8a8056 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 2247, race 55 Women K - 4 Jun - 500 m Heat 1, 31 July 2009 19:16, lane 2, place 6, 1:47.796, seat 1 prints '487 - Ward - Jenna'; names.json @ cedd4d6 former name WARD Jenna -> 48413",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 440,
+      "seat": "ICF_ID4",
+      "printed": "Jana Jezova",
+      "team": "CZE",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42362",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jana Jezova",
+      "evidence": "race-sheets#187 finding-02c70e9a80 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 2281, race 56 Women K - 4 Jun - 500 m Heat 2, 31 July 2009 19:23, lane 4, place 2, 1:41.257, seat 4 prints '100 - Jezova - Jana'; names.json @ cedd4d6 former name JEZOVA Jana -> 42362",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 442,
+      "seat": "ICF_ID3",
+      "printed": "Alyce Burnett",
+      "team": "AUS",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "45842",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Alyce Burnett",
+      "evidence": "race-sheets#187 finding-28d9757101 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 2290, race 56 Women K - 4 Jun - 500 m Heat 2, 31 July 2009 19:23, lane 3, place 4, 1:44.235, seat 3 prints '15 - Burnett - Alyce'; names.json @ cedd4d6 former name BURNETT Alyce -> 45842",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 575,
+      "seat": "ICF_ID1",
+      "printed": "Esti Van Tonder",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42517",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Esti Van Tonder",
+      "evidence": "race-sheets#187 finding-7405e4fb5b re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 2877, race 71 Women K - 2 Jun - 1000 m Semi - Final 1, 01 August 2009 10:57, lane 7, place 8, 4:00.450, seat 1 prints '486 - Van Tonder - Esti'; names.json @ cedd4d6 former name VAN TONDER Esti -> 42517",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 662,
+      "seat": "ICF_ID1",
+      "printed": "Esti Van Tonder",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42517",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Esti Van Tonder",
+      "evidence": "race-sheets#187 finding-6a4abf623f re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 3358, race 82 Women K - 2 Jun - 1000 m Final B, 01 August 2009 15:45, lane 9, place 5, 3:57.105, seat 1 prints '486 - Van Tonder - Esti'; names.json @ cedd4d6 former name VAN TONDER Esti -> 42517",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 725,
+      "seat": "ICF_ID2",
+      "printed": "Jana Jezova",
+      "team": "CZE",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42362",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jana Jezova",
+      "evidence": "race-sheets#187 finding-3a151aa3d5 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 3693, race 89 Women K - 2 Jun - 1000 m Final A, 01 August 2009 17:20, lane 4, place 5, 3:50.474, seat 2 prints '100 - Jezova - Jana'; names.json @ cedd4d6 former name JEZOVA Jana -> 42362",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 878,
+      "seat": "ICF_ID1",
+      "printed": "Esti Van Tonder",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42517",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Esti Van Tonder",
+      "evidence": "race-sheets#187 finding-b162ef028a re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 4482, race 108 Women K - 2 Jun - 500 m Semi - Final 2, 02 August 2009 10:52, lane 7, place 7, 1:59.973, seat 1 prints '486 - Van Tonder - Esti'; names.json @ cedd4d6 former name VAN TONDER Esti -> 42517",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 910,
+      "seat": "ICF_ID3",
+      "printed": "Alyce Burnett",
+      "team": "AUS",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "45842",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Alyce Burnett",
+      "evidence": "race-sheets#187 finding-c1459f59bb re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 4740, race 112 Women K - 4 Jun - 500 m Semi - Final 1, 02 August 2009 11:20, lane 7, place 5, 1:47.006, seat 3 prints '15 - Burnett - Alyce'; names.json @ cedd4d6 former name BURNETT Alyce -> 45842",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 913,
+      "seat": "ICF_ID1",
+      "printed": "Jenna Ward",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "48413",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jenna Ward",
+      "evidence": "race-sheets#187 finding-a16ea0c42e re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 4767, race 112 Women K - 4 Jun - 500 m Semi - Final 1, 02 August 2009 11:20, lane 9, place 8, 1:50.806, seat 1 prints '487 - Ward - Jenna'; names.json @ cedd4d6 former name WARD Jenna -> 48413",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 915,
+      "seat": "ICF_ID4",
+      "printed": "Jana Jezova",
+      "team": "CZE",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42362",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jana Jezova",
+      "evidence": "race-sheets#187 finding-a445946190 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 4824, race 113 Women K - 4 Jun - 500 m Semi - Final 2, 02 August 2009 11:27, lane 4, place 2, 1:42.040, seat 4 prints '100 - Jezova - Jana'; names.json @ cedd4d6 former name JEZOVA Jana -> 42362",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 982,
+      "seat": "ICF_ID1",
+      "printed": "Esti Van Tonder",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42517",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Esti Van Tonder",
+      "evidence": "race-sheets#187 finding-137f1515a5 re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 5155, race 120 Women K - 2 Jun - 500 m Final B, 02 August 2009 15:42, lane 8, place 7, 1:55.732, seat 1 prints '486 - Van Tonder - Esti'; names.json @ cedd4d6 former name VAN TONDER Esti -> 42517",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 997,
+      "seat": "ICF_ID3",
+      "printed": "Alyce Burnett",
+      "team": "AUS",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "45842",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Alyce Burnett",
+      "evidence": "race-sheets#187 finding-1264429c4a re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 5280, race 122 Women K - 4 Jun - 500 m Final B, 02 August 2009 15:56, lane 3, place 4, 1:42.853, seat 3 prints '15 - Burnett - Alyce'; names.json @ cedd4d6 former name BURNETT Alyce -> 45842",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 1002,
+      "seat": "ICF_ID1",
+      "printed": "Jenna Ward",
+      "team": "RSA",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "48413",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jenna Ward",
+      "evidence": "race-sheets#187 finding-6ca9db557f re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 5317, race 122 Women K - 4 Jun - 500 m Final B, 02 August 2009 15:56, lane 9, place 9, 1:48.015, seat 1 prints '487 - Ward - Jenna'; names.json @ cedd4d6 former name WARD Jenna -> 48413",
+      "at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "results_row": 1079,
+      "seat": "ICF_ID4",
+      "printed": "Jana Jezova",
+      "team": "CZE",
+      "category": "JUNIOR",
+      "previous_id": "",
+      "new_id": "42362",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "source_printed_name": "Jana Jezova",
+      "evidence": "race-sheets#187 finding-d647b90e7e re-derived from the sources: book sources/n27/Moscow_2009_JWCH.pdf (cdn.paddleworldwide.com 2009_icf_canoe_sprint_junior_world_championships_-_moscow_russia_-_full_results.pdf, sha256 268dcfe97371 = manifest source; IMAS text layer decoded +29) line 5773, race 131 Women K - 4 Jun - 500 m Final A, 02 August 2009 17:48, lane 2, place 5, 1:39.593, seat 4 prints '100 - Jezova - Jana'; names.json @ cedd4d6 former name JEZOVA Jana -> 42362",
+      "at_utc": "2026-12-01T01:14:01Z"
     }
   ],
   "log_corrections": [
@@ -31432,6 +32463,67 @@
       "previous_label": "sheets.PERSONS.rows",
       "new_label": "sheets.PERSONS.rows",
       "rule": "t71 (MAINTAINER_ANSWERS_2026-10-27): the manifest PERSONS row count was stale (121 vs 136 PERSONS data rows in the published xlsx); now the actual count 138 after 2 PERSONS rows added for the approved C3 binds; correction of the log, no seat change"
+    },
+    {
+      "kind": "log",
+      "field": "id_checks",
+      "rows": [
+        "151/ICF_ID1",
+        "157/ICF_ID2",
+        "377/ICF_ID1",
+        "437/ICF_ID1",
+        "440/ICF_ID4",
+        "442/ICF_ID3",
+        "575/ICF_ID1",
+        "662/ICF_ID1",
+        "725/ICF_ID2",
+        "878/ICF_ID1",
+        "910/ICF_ID3",
+        "913/ICF_ID1",
+        "915/ICF_ID4",
+        "982/ICF_ID1",
+        "997/ICF_ID3",
+        "1002/ICF_ID1",
+        "1079/ICF_ID4"
+      ],
+      "previous": "no_icf_id: 'MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for <printed name>'",
+      "new": "corrected (names.json former name; old entries kept under superseded)",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): the '0 matching records' statement was wrong - names.json and the ICF list's own records hold Van Tonder Esti, Jezova Jana, Ward Jenna and Burnett Alyce as former names of exactly one athlete each of the boat's country (42517, 42362, 48413, 45842); correction of the log",
+      "logged_at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "kind": "log",
+      "field": "sheets.PERSONS.rows",
+      "previous": 139,
+      "new": 143,
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6) name-file binds: PERSONS rows added (42517 Esti VAN TONDER, 42362 Jana JEZOVA, 48413 Jenna WARD, 45842 Alyce BURNETT F, names as printed); correction of the log",
+      "logged_at_utc": "2026-12-01T01:14:01Z"
+    },
+    {
+      "kind": "log",
+      "field": "reason_code",
+      "previous": "AUDITOR_FAIL",
+      "new": null,
+      "rule": "PADDLETAGGER_CONTRACT.md Grades: reason_code is present only on FAIL; grade is USABLE (gap icf_ids_incomplete), so the field is removed (race-sheets#187 history check finding-451ebc20ae); correction of the log, no seat change",
+      "logged_at_utc": "2026-12-01T01:14:01Z"
+    }
+  ],
+  "name_check_fail_log": [
+    {
+      "id": "53071",
+      "name": "Oleg Tarnovskiy",
+      "printed_team": "UKR",
+      "profile": "Oleg TARNOVSCHI (MDA, M, b. 1992-04-10)",
+      "seats": 6,
+      "results_rows": [
+        176,
+        320,
+        586,
+        731,
+        829,
+        1037
+      ],
+      "note": "Maintainer exception MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449 (this athlete only; contract and gates unchanged): the ruling binds 53071 on the printed UKR 'Oleg Tarnovskiy'; both the spelling (TARNOVSKIY/TARNOVSCHI) and the nation (UKR/MDA) differ from the ICF record, so neither the name_change nor the nation_change bypass alone covers the seat. Id kept, logged (Anna MUS t117u precedent)."
     }
   ]
 }
