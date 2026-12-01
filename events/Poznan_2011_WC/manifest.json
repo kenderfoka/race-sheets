@@ -21898,7 +21898,6 @@
       "rows": 155
     }
   },
-  "reason_code": "AUDITOR_FAIL",
   "domain": "flatwater_sprint",
   "sheet": "Poznan_2011_WC_Results.xlsx",
   "format": "sprint_RESULTS_PERSONS",
@@ -21948,7 +21947,7 @@
     "no_icf_id_t59": 670,
     "same_meeting_unified_t59": 0
   },
-  "updated_at": "2026-11-29T12:48:05Z",
+  "updated_at": "2026-12-01T20:10:21Z",
   "rebind_log": [
     {
       "date": "2026-10-19",
@@ -23506,6 +23505,14 @@
       "new": 153,
       "rule": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 bind: PERSONS row added (36633 NIVALTER SANTOS DE JESUS); previous value matched the sheet; correction of the log, no other seat change",
       "logged_at_utc": "2026-10-31T10:39:06Z"
+    },
+    {
+      "kind": "log",
+      "field": "reason_code",
+      "previous": "AUDITOR_FAIL",
+      "new": null,
+      "rule": "PADDLETAGGER_CONTRACT.md Grades: reason_code is present only on FAIL; grade is PERFECT, gaps are empty and audit has 0 fails, so the field is removed (race-sheets#201 history check finding-ecf5063baa); correction of the log, no seat change",
+      "logged_at_utc": "2026-12-01T20:10:21Z"
     }
   ]
 }
