@@ -11,7 +11,7 @@
   "dates": "2012-05-25/2012-05-27",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-11-04T20:27:41Z",
+  "generated_at_utc": "2026-11-29T12:47:53Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "IMAS race pages print the scheduled race start to the minute (written HH:MM:00); no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule).",
@@ -9615,11 +9615,32 @@
       "results_row": 8,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenny Egan",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "IRL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)"
+      "new_id": "42797",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: EGAN-SIMMONS Jennifer, IRL K1 women 500 m heat (Fri 25 May 08:40, lane 2). Source: her Paddle Worldwide profile, 42797. 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: EGAN-SIMMONS Jennifer, IRL K1 women 500 m heat (Fri 25 May 08:40, lane 2). Source: her Paddle Worldwide profile, 42797. 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 8,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenny Egan",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "team": "IRL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:53Z"
+      }
     },
     {
       "results_row": 9,
@@ -11787,11 +11808,22 @@
       "results_row": 184,
       "seat": "ICF_ID2",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 28 K4 W 500 m heat 1, lane 4, rank 1, 1:34.430, crew Leonhardt - Weber / Wagner-Augustin - Dietze (pdftotext -layout line 1024); captured IMAS page imas-sources/Duisburg_2012_WC/race_38.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-84d29b328c",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 28 K4 W 500 m heat 1, lane 4, rank 1, 1:34.430, crew Leonhardt - Weber / Wagner-Augustin - Dietze (pdftotext -layout line 1024); captured IMAS page imas-sources/Duisburg_2012_WC/race_38.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-84d29b328c",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 184,
@@ -12411,11 +12443,32 @@
       "results_row": 219,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenny Egan",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "IRL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)"
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 219,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenny Egan",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "team": "IRL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:53Z"
+      }
     },
     {
       "results_row": 220,
@@ -18706,11 +18759,22 @@
       "results_row": 655,
       "seat": "ICF_ID3",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 89 K4 W 500 m final, lane 5, rank 1, 1:32.060, crew Dietze - Wagner-Augustin / Weber - Leonhardt (pdftotext -layout line 3097); captured IMAS page imas-sources/Duisburg_2012_WC/race_41.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-ea7485ddec",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 89 K4 W 500 m final, lane 5, rank 1, 1:32.060, crew Dietze - Wagner-Augustin / Weber - Leonhardt (pdftotext -layout line 3097); captured IMAS page imas-sources/Duisburg_2012_WC/race_41.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-ea7485ddec",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 655,
@@ -19521,11 +19585,22 @@
       "results_row": 681,
       "seat": "ICF_ID1",
       "source_printed_name": "Beata Mikolajczyk",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "POL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)"
+      "new_id": "35856",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Beata Mikolajczyk' (POL, W boat) has, words, accents and case ignored, the former name MIKOLAJCZYK Beata of exactly one athlete of the boat's country: 35856 ROSOLSKA Beata (POL, W, born 1985-10-15); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35856 ROSOLSKA Beata, former MIKOLAJCZYK Beata; keywords 'mikolajczyk beata' (ruling field RU353)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35856 ROSOLSKA Beata POL W 1985-10-15 and no athlete named MIKOLAJCZYK Beata; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'POL: ... Mikolajczyk, Beata ...' in this seat, race 92 K2 W 500 m heat 2, lane 3, rank 1, 1:45.149, crew Mikolajczyk - Naja (pdftotext -layout line 3213); captured IMAS page imas-sources/Duisburg_2012_WC/race_30.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-9f121a2c4f",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Beata Mikolajczyk' (POL, W boat) has, words, accents and case ignored, the former name MIKOLAJCZYK Beata of exactly one athlete of the boat's country: 35856 ROSOLSKA Beata (POL, W, born 1985-10-15); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35856 ROSOLSKA Beata, former MIKOLAJCZYK Beata; keywords 'mikolajczyk beata' (ruling field RU353)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35856 ROSOLSKA Beata POL W 1985-10-15 and no athlete named MIKOLAJCZYK Beata; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'POL: ... Mikolajczyk, Beata ...' in this seat, race 92 K2 W 500 m heat 2, lane 3, rank 1, 1:45.149, crew Mikolajczyk - Naja (pdftotext -layout line 3213); captured IMAS page imas-sources/Duisburg_2012_WC/race_30.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-9f121a2c4f",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35856 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 681,
@@ -19854,11 +19929,22 @@
       "results_row": 698,
       "seat": "ICF_ID2",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 94 K2 W 500 m heat 4, lane 6, rank 3, 1:46.976, crew Dietze - Weber (pdftotext -layout line 3282); captured IMAS page imas-sources/Duisburg_2012_WC/race_32.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-ff87a1545a",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 94 K2 W 500 m heat 4, lane 6, rank 3, 1:46.976, crew Dietze - Weber (pdftotext -layout line 3282); captured IMAS page imas-sources/Duisburg_2012_WC/race_32.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-ff87a1545a",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 699,
@@ -20950,11 +21036,32 @@
       "results_row": 805,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenny Egan",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "IRL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)"
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 semifinal, K1 W 200 heat. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jenny Egan', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 805,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenny Egan",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "team": "IRL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenny Egan (IRL, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:47:53Z"
+      }
     },
     {
       "results_row": 806,
@@ -21724,11 +21831,22 @@
       "results_row": 863,
       "seat": "ICF_ID1",
       "source_printed_name": "Yury Postrigay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)"
+      "new_id": "36142",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 116 K2 M 200 m heat 4, lane 7, rank 1, 30.962, crew Postrigay - Dyachenko (pdftotext -layout line 3919); captured IMAS page imas-sources/Duisburg_2012_WC/race_72.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check finding-c65352c76a",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 116 K2 M 200 m heat 4, lane 7, rank 1, 30.962, crew Postrigay - Dyachenko (pdftotext -layout line 3919); captured IMAS page imas-sources/Duisburg_2012_WC/race_72.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check finding-c65352c76a",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/36142 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 863,
@@ -22650,11 +22768,22 @@
       "results_row": 911,
       "seat": "ICF_ID1",
       "source_printed_name": "Beata Mikolajczyk",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "POL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)"
+      "new_id": "35856",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Beata Mikolajczyk' (POL, W boat) has, words, accents and case ignored, the former name MIKOLAJCZYK Beata of exactly one athlete of the boat's country: 35856 ROSOLSKA Beata (POL, W, born 1985-10-15); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35856 ROSOLSKA Beata, former MIKOLAJCZYK Beata; keywords 'mikolajczyk beata' (ruling field RU353)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35856 ROSOLSKA Beata POL W 1985-10-15 and no athlete named MIKOLAJCZYK Beata; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'POL: ... Mikolajczyk, Beata ...' in this seat, race 122 K2 W 500 m semifinal 1, lane 6, rank 2, 1:44.081, crew Mikolajczyk - Naja (pdftotext -layout line 4102); captured IMAS page imas-sources/Duisburg_2012_WC/race_33.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-d8087704ec",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Beata Mikolajczyk' (POL, W boat) has, words, accents and case ignored, the former name MIKOLAJCZYK Beata of exactly one athlete of the boat's country: 35856 ROSOLSKA Beata (POL, W, born 1985-10-15); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35856 ROSOLSKA Beata, former MIKOLAJCZYK Beata; keywords 'mikolajczyk beata' (ruling field RU353)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35856 ROSOLSKA Beata POL W 1985-10-15 and no athlete named MIKOLAJCZYK Beata; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'POL: ... Mikolajczyk, Beata ...' in this seat, race 122 K2 W 500 m semifinal 1, lane 6, rank 2, 1:44.081, crew Mikolajczyk - Naja (pdftotext -layout line 4102); captured IMAS page imas-sources/Duisburg_2012_WC/race_33.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-d8087704ec",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35856 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 911,
@@ -22987,11 +23116,22 @@
       "results_row": 928,
       "seat": "ICF_ID2",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 124 K2 W 500 m semifinal 3, lane 3, rank 1, 1:44.063, crew Dietze - Weber (pdftotext -layout line 4163); captured IMAS page imas-sources/Duisburg_2012_WC/race_35.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-d13b5cfb84",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 124 K2 W 500 m semifinal 3, lane 3, rank 1, 1:44.063, crew Dietze - Weber (pdftotext -layout line 4163); captured IMAS page imas-sources/Duisburg_2012_WC/race_35.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-d13b5cfb84",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 929,
@@ -24652,11 +24792,22 @@
       "results_row": 1066,
       "seat": "ICF_ID1",
       "source_printed_name": "Yury Postrigay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)"
+      "new_id": "36142",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 140 K2 M 200 m semifinal 4, lane 5, rank 1, 30.516, crew Postrigay - Dyachenko (pdftotext -layout line 4682); captured IMAS page imas-sources/Duisburg_2012_WC/race_77.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check finding-0b29dd0168",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 140 K2 M 200 m semifinal 4, lane 5, rank 1, 30.516, crew Postrigay - Dyachenko (pdftotext -layout line 4682); captured IMAS page imas-sources/Duisburg_2012_WC/race_77.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check finding-0b29dd0168",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/36142 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1066,
@@ -26277,11 +26428,22 @@
       "results_row": 1192,
       "seat": "ICF_ID1",
       "source_printed_name": "Yury Postrigay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)"
+      "new_id": "36142",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 154 K2 M 200 m final A, lane 3, rank 1, 32.278, crew Postrigay - Dyachenko (pdftotext -layout line 5135); captured IMAS page imas-sources/Duisburg_2012_WC/race_78.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check finding-db000b89d9",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 154 K2 M 200 m final A, lane 3, rank 1, 32.278, crew Postrigay - Dyachenko (pdftotext -layout line 5135); captured IMAS page imas-sources/Duisburg_2012_WC/race_78.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check finding-db000b89d9",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/36142 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1192,
@@ -26891,11 +27053,22 @@
       "results_row": 1228,
       "seat": "ICF_ID2",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 158 K2 W 500 m final A, lane 6, rank 1, 1:43.122, crew Dietze - Weber (pdftotext -layout line 5266); captured IMAS page imas-sources/Duisburg_2012_WC/race_36.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-60a9a04ba5",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 158 K2 W 500 m final A, lane 6, rank 1, 1:43.122, crew Dietze - Weber (pdftotext -layout line 5266); captured IMAS page imas-sources/Duisburg_2012_WC/race_36.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-60a9a04ba5",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1229,
@@ -26919,11 +27092,22 @@
       "results_row": 1230,
       "seat": "ICF_ID1",
       "source_printed_name": "Beata Mikolajczyk",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "POL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)"
+      "new_id": "35856",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Beata Mikolajczyk' (POL, W boat) has, words, accents and case ignored, the former name MIKOLAJCZYK Beata of exactly one athlete of the boat's country: 35856 ROSOLSKA Beata (POL, W, born 1985-10-15); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35856 ROSOLSKA Beata, former MIKOLAJCZYK Beata; keywords 'mikolajczyk beata' (ruling field RU353)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35856 ROSOLSKA Beata POL W 1985-10-15 and no athlete named MIKOLAJCZYK Beata; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'POL: ... Mikolajczyk, Beata ...' in this seat, race 158 K2 W 500 m final A, lane 5, rank 3, 1:46.043, crew Mikolajczyk - Naja (pdftotext -layout line 5272); captured IMAS page imas-sources/Duisburg_2012_WC/race_36.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-402abf211f",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Beata Mikolajczyk' (POL, W boat) has, words, accents and case ignored, the former name MIKOLAJCZYK Beata of exactly one athlete of the boat's country: 35856 ROSOLSKA Beata (POL, W, born 1985-10-15); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35856 ROSOLSKA Beata, former MIKOLAJCZYK Beata; keywords 'mikolajczyk beata' (ruling field RU353)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35856 ROSOLSKA Beata POL W 1985-10-15 and no athlete named MIKOLAJCZYK Beata; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'POL: ... Mikolajczyk, Beata ...' in this seat, race 158 K2 W 500 m final A, lane 5, rank 3, 1:46.043, crew Mikolajczyk - Naja (pdftotext -layout line 5272); captured IMAS page imas-sources/Duisburg_2012_WC/race_36.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check finding-402abf211f",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35856 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Beata Mikolajczyk (POL, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1230,
@@ -28458,11 +28642,22 @@
       "results_row": 1318,
       "seat": "ICF_ID4",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 169 K1 W 4x200 m relay heat 2, lane 3, rank 1, 2:53.699, crew Volz - Hörmann / Dietze - Weber (pdftotext -layout line 5611); captured IMAS page imas-sources/Duisburg_2012_WC/race_169.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 169 K1 W 4x200 m relay heat 2, lane 3, rank 1, 2:53.699, crew Volz - Hörmann / Dietze - Weber (pdftotext -layout line 5611); captured IMAS page imas-sources/Duisburg_2012_WC/race_169.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1319,
@@ -28696,11 +28891,22 @@
       "results_row": 1325,
       "seat": "ICF_ID1",
       "source_printed_name": "Yury Postrigay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)"
+      "new_id": "36142",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 170 K1 M 4x200 m relay heat 1, lane 3, rank 3, 2:30.927, crew Postrigay - Dyachenko / Salakhov - Ryakhov (pdftotext -layout line 5641); captured IMAS page imas-sources/Duisburg_2012_WC/race_171.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 170 K1 M 4x200 m relay heat 1, lane 3, rank 3, 2:30.927, crew Postrigay - Dyachenko / Salakhov - Ryakhov (pdftotext -layout line 5641); captured IMAS page imas-sources/Duisburg_2012_WC/race_171.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/36142 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1325,
@@ -29415,11 +29621,22 @@
       "results_row": 1343,
       "seat": "ICF_ID4",
       "source_printed_name": "Franziska Weber",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)"
+      "new_id": "35734",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 173 K1 W 4x200 m relay final, lane 4, rank 1, 2:49.897, crew Volz - Hörmann / Dietze - Weber (pdftotext -layout line 5735); captured IMAS page imas-sources/Duisburg_2012_WC/race_170.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Franziska Weber' (GER, W boat) has, words, accents and case ignored, the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 35734 JOHN Franziska, former WEBER Franziska; keywords 'weber franziska' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 35734 JOHN Franziska GER W 1989-05-24 and no athlete named WEBER Franziska; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'GER: ... Weber, Franziska ...' in this seat, race 173 K1 W 4x200 m relay final, lane 4, rank 1, 2:49.897, crew Volz - Hörmann / Dietze - Weber (pdftotext -layout line 5735); captured IMAS page imas-sources/Duisburg_2012_WC/race_170.html (sha256 = manifest source) prints the same crew; sex check: W boat, W athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/35734 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska Weber (GER, W)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1344,
@@ -29769,11 +29986,22 @@
       "results_row": 1353,
       "seat": "ICF_ID1",
       "source_printed_name": "Yury Postrigay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)"
+      "new_id": "36142",
+      "detail": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 174 K1 M 4x200 m relay final, lane 7, rank 2, 2:28.402, crew Postrigay - Dyachenko / Salakhov - Ryakhov (pdftotext -layout line 5775); captured IMAS page imas-sources/Duisburg_2012_WC/race_173.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): printed 'Yury Postrigay' (RUS, M boat) has, words, accents and case ignored, the former name POSTRIGAY Yury of exactly one athlete of the boat's country: 36142 POSTRIGAI Iurii (RUS, M, born 1988-08-31); source race-desk legacy/paddletagger/names.json @ cedd4d6 sha256 d744219d7d7b (former_names: 36142 POSTRIGAI Iurii, former POSTRIGAY Yury; keywords 'postrigay yury' (ruling field RU312)); ICF athlete list (bence, fetched 2026-11-30T23:12:22Z, sha256 28340cb7) holds 36142 POSTRIGAI Iurii RUS M 1988-08-31 and no athlete named POSTRIGAY Yury; book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) prints 'RUS: ... Postrigay, Yury ...' in this seat, race 174 K1 M 4x200 m relay final, lane 7, rank 2, 2:28.402, crew Postrigay - Dyachenko / Salakhov - Ryakhov (pdftotext -layout line 5775); captured IMAS page imas-sources/Duisburg_2012_WC/race_173.html (sha256 = manifest source) prints the same crew; sex check: M boat, M athlete; history check relay seat (Gate 4, same printed name+NOC)",
+      "icf_list": "bence 2026-11-30T23:12:22Z sha256 28340cb7be69 (28912 records)",
+      "name_bound_profile": "bound before 2013 by name file (no profile check required pre-2013): profile https://paddleworldwide.com/athlete/36142 (fetched 2026-11-30) shows no 2012 result, so it neither confirms nor contradicts this meeting",
+      "superseded": {
+        "action": "no_icf_id",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "source": "pww+bence",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yury Postrigay (RUS, M)",
+        "superseded_by": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6); race-sheets#185 wake 2 findings",
+        "superseded_at_utc": "2026-11-30T23:14:55Z"
+      }
     },
     {
       "results_row": 1353,
@@ -30808,7 +31036,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 273
+      "rows": 277
     }
   },
   "oq_races": [],
@@ -31295,12 +31523,12 @@
     {
       "kind": "xlsx",
       "name": "Duisburg_2012_WC_Results.xlsx",
-      "sha256": "b4ff4545e4bca6f422b3f9f2740d0bde53792b0b86741b39dbf590a2dd0e3a9c",
-      "bytes": 101904
+      "sha256": "b1348c48a2e16f4a4ea56f264c3b4228e041852471ea049afa8136c4f9be40bd",
+      "bytes": 102124
     }
   ],
   "output_xlsx": "Duisburg_2012_WC_Results.xlsx",
-  "output_xlsx_sha256": "b4ff4545e4bca6f422b3f9f2740d0bde53792b0b86741b39dbf590a2dd0e3a9c",
+  "output_xlsx_sha256": "b1348c48a2e16f4a4ea56f264c3b4228e041852471ea049afa8136c4f9be40bd",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -31352,7 +31580,7 @@
       "note": "PERSONS name check failed (GATE1); id kept, logged (maintainer 2026-10-16 10:39)"
     }
   ],
-  "updated_at": "2026-11-04T20:27:41Z",
+  "updated_at": "2026-11-30T23:14:55Z",
   "printed_field_counts": {
     "source": "boats per race as parsed from the published source ( +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  +  + ); back-filled 2026-10-19 from the published RESULTS (the builder parse), race coverage cross-checked independently by GATE10b",
     "rule": "MAINTAINER_ANSWERS_2026-10-18c Fix 1: printed count decides",
@@ -31760,6 +31988,71 @@
       "rule": "maintainer_ruled_bind",
       "unconfirmed": false,
       "evidence": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 (2026-10-31 11:36 CET): \"Bind all 66 Nivalter seats on the 16 sheets to 36633 and republish them.\" Scoped to 36633 and this printed form only (GATE1/GATE3 MAINT_BIND; q27 FORMER). research /workspace/scratch/t89/36633_findings.md and /workspace/scratch/t90/nivalter_name_research.md: ICF/PWW 36633 (SANTOS DE JESUS, givenName \"Alvaro Acco Koslowski\", BRA, M, b. 1987-09-19, 1.72 m/75 kg) carries Nivalter Santos de Jesus's results row for row (2013 WC3 Poznan C1 500 heat 1; 2013 WCH C1 200 heat/SF 1, final 5; 2014 WC1 Milan C1 200 heat 1, final 5; 2014 WCH C1 200 5/5/5; 2015 WCH C1 1000 heat 7, SF 8); the given name is a record error carrying the CBCa official Alvaro Acco Koslowski's name (Olympedia 9165, b. 1971, a different person listed beside Nivalter by CBCa 2022-2025); Nivalter (Olympedia 116515, b. 1987-09-17, 173 cm/77 kg, BRA C1; legal name NIVALTER SANTOS DE JESUS in Bolsa Atleta 2007/2010) has no other ICF id"
+    },
+    {
+      "icf_id": "42797",
+      "printed": "Jenny Egan",
+      "icf_name": "Jennifer EGAN-SIMMONS",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'Jenny Egan' (IRL) to 42797 (Jennifer EGAN-SIMMONS, b. 1987-03-22); results rows [8, 219, 805]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        8,
+        219,
+        805
+      ],
+      "at_utc": "2026-11-29T12:47:53Z"
+    },
+    {
+      "icf_id": "35734",
+      "printed": "Franziska Weber",
+      "icf_name": "Franziska JOHN",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'WEBER Franziska' as a former name of 35734 (keywords 'weber franziska' (ruling field RU312)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        184,
+        655,
+        698,
+        928,
+        1228,
+        1318,
+        1343
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-11-30T23:14:55Z"
+    },
+    {
+      "icf_id": "35856",
+      "printed": "Beata Mikolajczyk",
+      "icf_name": "Beata ROSOLSKA",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'MIKOLAJCZYK Beata' as a former name of 35856 (keywords 'mikolajczyk beata' (ruling field RU353)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        681,
+        911,
+        1230
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-11-30T23:14:55Z"
+    },
+    {
+      "icf_id": "36142",
+      "printed": "Yury Postrigay",
+      "icf_name": "Iurii POSTRIGAI",
+      "rule": "name_change",
+      "unconfirmed": true,
+      "evidence": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): names.json @ cedd4d6 former_names lists 'POSTRIGAY Yury' as a former name of 36142 (keywords 'postrigay yury' (ruling field RU312)); seats bound from the name file; pre-2013 meeting the profile does not list (unconfirmed); PERSONS keeps the printed name",
+      "results_rows": [
+        863,
+        1066,
+        1192,
+        1325,
+        1353
+      ],
+      "was": "no_icf_id",
+      "at_utc": "2026-11-30T23:14:55Z"
     }
   ],
   "corrections_log": [
@@ -32624,6 +32917,201 @@
         "rank": null,
         "obs": ""
       }
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 184,
+      "seat": "ICF_ID2",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-84d29b328c re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 1024, race 28 K4 W 500 m heat 1, lane 4, rank 1, 1:34.430, crew Leonhardt - Weber / Wagner-Augustin - Dietze; IMAS race_38.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 655,
+      "seat": "ICF_ID3",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-ea7485ddec re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 3097, race 89 K4 W 500 m final, lane 5, rank 1, 1:32.060, crew Dietze - Wagner-Augustin / Weber - Leonhardt; IMAS race_41.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 681,
+      "seat": "ICF_ID1",
+      "printed": "Beata Mikolajczyk",
+      "team": "POL",
+      "previous_id": "",
+      "new_id": "35856",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-9f121a2c4f re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 3213, race 92 K2 W 500 m heat 2, lane 3, rank 1, 1:45.149, crew Mikolajczyk - Naja; IMAS race_30.html; names.json @ cedd4d6 former name MIKOLAJCZYK Beata -> 35856"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 698,
+      "seat": "ICF_ID2",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-ff87a1545a re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 3282, race 94 K2 W 500 m heat 4, lane 6, rank 3, 1:46.976, crew Dietze - Weber; IMAS race_32.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 863,
+      "seat": "ICF_ID1",
+      "printed": "Yury Postrigay",
+      "team": "RUS",
+      "previous_id": "",
+      "new_id": "36142",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-c65352c76a re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 3919, race 116 K2 M 200 m heat 4, lane 7, rank 1, 30.962, crew Postrigay - Dyachenko; IMAS race_72.html; names.json @ cedd4d6 former name POSTRIGAY Yury -> 36142"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 911,
+      "seat": "ICF_ID1",
+      "printed": "Beata Mikolajczyk",
+      "team": "POL",
+      "previous_id": "",
+      "new_id": "35856",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-d8087704ec re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 4102, race 122 K2 W 500 m semifinal 1, lane 6, rank 2, 1:44.081, crew Mikolajczyk - Naja; IMAS race_33.html; names.json @ cedd4d6 former name MIKOLAJCZYK Beata -> 35856"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 928,
+      "seat": "ICF_ID2",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-d13b5cfb84 re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 4163, race 124 K2 W 500 m semifinal 3, lane 3, rank 1, 1:44.063, crew Dietze - Weber; IMAS race_35.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1066,
+      "seat": "ICF_ID1",
+      "printed": "Yury Postrigay",
+      "team": "RUS",
+      "previous_id": "",
+      "new_id": "36142",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-0b29dd0168 re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 4682, race 140 K2 M 200 m semifinal 4, lane 5, rank 1, 30.516, crew Postrigay - Dyachenko; IMAS race_77.html; names.json @ cedd4d6 former name POSTRIGAY Yury -> 36142"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1192,
+      "seat": "ICF_ID1",
+      "printed": "Yury Postrigay",
+      "team": "RUS",
+      "previous_id": "",
+      "new_id": "36142",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-db000b89d9 re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5135, race 154 K2 M 200 m final A, lane 3, rank 1, 32.278, crew Postrigay - Dyachenko; IMAS race_78.html; names.json @ cedd4d6 former name POSTRIGAY Yury -> 36142"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1228,
+      "seat": "ICF_ID2",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-60a9a04ba5 re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5266, race 158 K2 W 500 m final A, lane 6, rank 1, 1:43.122, crew Dietze - Weber; IMAS race_36.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1230,
+      "seat": "ICF_ID1",
+      "printed": "Beata Mikolajczyk",
+      "team": "POL",
+      "previous_id": "",
+      "new_id": "35856",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 finding-402abf211f re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5272, race 158 K2 W 500 m final A, lane 5, rank 3, 1:46.043, crew Mikolajczyk - Naja; IMAS race_36.html; names.json @ cedd4d6 former name MIKOLAJCZYK Beata -> 35856"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1318,
+      "seat": "ICF_ID4",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 relay seat (Gate 4, same printed name+NOC) re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5611, race 169 K1 W 4x200 m relay heat 2, lane 3, rank 1, 2:53.699, crew Volz - Hörmann / Dietze - Weber; IMAS race_169.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1325,
+      "seat": "ICF_ID1",
+      "printed": "Yury Postrigay",
+      "team": "RUS",
+      "previous_id": "",
+      "new_id": "36142",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 relay seat (Gate 4, same printed name+NOC) re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5641, race 170 K1 M 4x200 m relay heat 1, lane 3, rank 3, 2:30.927, crew Postrigay - Dyachenko / Salakhov - Ryakhov; IMAS race_171.html; names.json @ cedd4d6 former name POSTRIGAY Yury -> 36142"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1343,
+      "seat": "ICF_ID4",
+      "printed": "Franziska Weber",
+      "team": "GER",
+      "previous_id": "",
+      "new_id": "35734",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 relay seat (Gate 4, same printed name+NOC) re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5735, race 173 K1 W 4x200 m relay final, lane 4, rank 1, 2:49.897, crew Volz - Hörmann / Dietze - Weber; IMAS race_170.html; names.json @ cedd4d6 former name WEBER Franziska -> 35734"
+    },
+    {
+      "at_utc": "2026-11-30T23:14:55Z",
+      "kind": "seat_bind",
+      "results_row": 1353,
+      "seat": "ICF_ID1",
+      "printed": "Yury Postrigay",
+      "team": "RUS",
+      "previous_id": "",
+      "new_id": "36142",
+      "action": "corrected",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): name-file bind of an empty crew seat (supersedes MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id))",
+      "evidence": "race-sheets#185 relay seat (Gate 4, same printed name+NOC) re-derived from the sources: book (github release kenderfoka/race-desk startlists-2026-11-04, 2012_icf_canoe_sprint_world_cup_duisburg_germany.pdf, sha256 23b48bc691a0 = manifest source) line 5775, race 174 K1 M 4x200 m relay final, lane 7, rank 2, 2:28.402, crew Postrigay - Dyachenko / Salakhov - Ryakhov; IMAS race_173.html; names.json @ cedd4d6 former name POSTRIGAY Yury -> 36142"
     }
   ],
   "log_corrections": [
@@ -32697,6 +33185,39 @@
       "new": 273,
       "rule": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 bind: PERSONS row added (36633 Nivalter Santos); previous value matched the sheet; correction of the log, no other seat change",
       "logged_at_utc": "2026-10-31T10:39:06Z"
+    },
+    {
+      "kind": "log",
+      "field": "id_checks",
+      "rows": [
+        "1066/ICF_ID1",
+        "1192/ICF_ID1",
+        "1228/ICF_ID2",
+        "1230/ICF_ID1",
+        "1318/ICF_ID4",
+        "1325/ICF_ID1",
+        "1343/ICF_ID4",
+        "1353/ICF_ID1",
+        "184/ICF_ID2",
+        "655/ICF_ID3",
+        "681/ICF_ID1",
+        "698/ICF_ID2",
+        "863/ICF_ID1",
+        "911/ICF_ID1",
+        "928/ICF_ID2"
+      ],
+      "previous": "no_icf_id: 'MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW' for Franziska Weber (GER), Beata Mikolajczyk (POL), Yury Postrigay (RUS)",
+      "new": "corrected (names.json former names; old entries kept under superseded)",
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6): the '0 matching records' statement was wrong - names.json and the ICF's own former names hold each printed name for exactly one athlete of that country; correction of the log",
+      "logged_at_utc": "2026-11-30T23:14:55Z"
+    },
+    {
+      "kind": "log",
+      "field": "sheets.PERSONS.rows",
+      "previous": 274,
+      "new": 277,
+      "rule": "RU314, RU322, RU346 (race-desk RULINGS.md @ cedd4d6) name-file binds: PERSONS rows added (35734 Franziska Weber, 35856 Beata Mikolajczyk, 36142 Yury Postrigay, names as printed); correction of the log",
+      "logged_at_utc": "2026-11-30T23:14:55Z"
     }
   ]
 }
