@@ -10,7 +10,7 @@
   "dates": "2011-05-20/2011-05-22",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-11-17T11:50:19Z",
+  "generated_at_utc": "2026-11-29T12:48:07Z",
   "grade": "USABLE",
   "gaps": [
     "icf_ids_incomplete"
@@ -11014,10 +11014,31 @@
       "results_row": 53,
       "seat": "ICF_ID1",
       "source_printed_name": "EGAN Jenny",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
-      "team": "IRL"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "IRL",
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 53,
+        "seat": "ICF_ID1",
+        "source_printed_name": "EGAN Jenny",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
+        "team": "IRL",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 54,
@@ -11442,10 +11463,31 @@
       "results_row": 98,
       "seat": "ICF_ID1",
       "source_printed_name": "BOZSIK Gábor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='BOZSIK Gábor'; noc=HUN; no profile for given+family",
-      "team": "HUN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "HUN",
+      "new_id": "60657",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: BOZSIK Gabor, HUN K1 men 1000 m heat (Fri 20 May 10:06, lane 6) and semifinal (14:17, lane 1). The results print BOZSIK G. Medium confidence. Source: Racice 2011 results. 60657 = Gabor BOZSIK (M, b. 1981-10-26, ICF nationality TUR/federation TUR). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('BOZSIK Gábor', HUN, M, claimed 60657) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: BOZSIK Gabor, HUN K1 men 1000 m heat (Fri 20 May 10:06, lane 6) and semifinal (14:17, lane 1). The results print BOZSIK G. Medium confidence. Source: Racice 2011 results. 60657 = Gabor BOZSIK (M, b. 1981-10-26, ICF nationality TUR/federation TUR). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('BOZSIK Gábor', HUN, M, claimed 60657) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 98,
+        "seat": "ICF_ID1",
+        "source_printed_name": "BOZSIK Gábor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='BOZSIK Gábor'; noc=HUN; no profile for given+family",
+        "team": "HUN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 99,
@@ -11479,10 +11521,31 @@
       "results_row": 102,
       "seat": "ICF_ID1",
       "source_printed_name": "VAN KOVERDEN Adam",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
-      "team": "CAN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "CAN",
+      "new_id": "42285",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K1 M 1000 heat 5. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K1 M 1000 heat 5. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 102,
+        "seat": "ICF_ID1",
+        "source_printed_name": "VAN KOVERDEN Adam",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
+        "team": "CAN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 103,
@@ -11955,19 +12018,61 @@
       "results_row": 150,
       "seat": "ICF_ID1",
       "source_printed_name": "MELANTYEV Victor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "36175",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 150,
+        "seat": "ICF_ID1",
+        "source_printed_name": "MELANTYEV Victor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 150,
       "seat": "ICF_ID2",
       "source_printed_name": "LIPKIN Nikolay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "84718",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 150,
+        "seat": "ICF_ID2",
+        "source_printed_name": "LIPKIN Nikolay",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 151,
@@ -13753,10 +13858,31 @@
       "results_row": 234,
       "seat": "ICF_ID1",
       "source_printed_name": "EGAN Jenny",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
-      "team": "IRL"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "IRL",
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 234,
+        "seat": "ICF_ID1",
+        "source_printed_name": "EGAN Jenny",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
+        "team": "IRL",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 235,
@@ -14040,10 +14166,31 @@
       "results_row": 264,
       "seat": "ICF_ID1",
       "source_printed_name": "VAN KOVERDEN Adam",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
-      "team": "CAN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "CAN",
+      "new_id": "42285",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: VAN KOEVERDEN Adam, CAN K1 men 1000 m semifinal (Fri 20 May 14:03, lane 4), final (Sat 21 May 11:00, lane 8), K1 men 5000 m final (Sun 22 May 15:40). Printed 'VAN KOVERDEN Adam'. Source: Duisburg 2010 results print KOEVERDEN CAN; the database's 42285, b. 1982-01-29. 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: VAN KOEVERDEN Adam, CAN K1 men 1000 m semifinal (Fri 20 May 14:03, lane 4), final (Sat 21 May 11:00, lane 8), K1 men 5000 m final (Sun 22 May 15:40). Printed 'VAN KOVERDEN Adam'. Source: Duisburg 2010 results print KOEVERDEN CAN; the database's 42285, b. 1982-01-29. 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 264,
+        "seat": "ICF_ID1",
+        "source_printed_name": "VAN KOVERDEN Adam",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
+        "team": "CAN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 265,
@@ -14269,10 +14416,31 @@
       "results_row": 288,
       "seat": "ICF_ID1",
       "source_printed_name": "BOZSIK Gábor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='BOZSIK Gábor'; noc=HUN; no profile for given+family",
-      "team": "HUN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "HUN",
+      "new_id": "60657",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: BOZSIK Gabor, HUN K1 men 1000 m heat (Fri 20 May 10:06, lane 6) and semifinal (14:17, lane 1). The results print BOZSIK G. Medium confidence. Source: Racice 2011 results. 60657 = Gabor BOZSIK (M, b. 1981-10-26, ICF nationality TUR/federation TUR). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('BOZSIK Gábor', HUN, M, claimed 60657) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: BOZSIK Gabor, HUN K1 men 1000 m heat (Fri 20 May 10:06, lane 6) and semifinal (14:17, lane 1). The results print BOZSIK G. Medium confidence. Source: Racice 2011 results. 60657 = Gabor BOZSIK (M, b. 1981-10-26, ICF nationality TUR/federation TUR). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('BOZSIK Gábor', HUN, M, claimed 60657) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 288,
+        "seat": "ICF_ID1",
+        "source_printed_name": "BOZSIK Gábor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='BOZSIK Gábor'; noc=HUN; no profile for given+family",
+        "team": "HUN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 289,
@@ -17069,19 +17237,61 @@
       "results_row": 474,
       "seat": "ICF_ID1",
       "source_printed_name": "MELANTYEV Victor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "36175",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 474,
+        "seat": "ICF_ID1",
+        "source_printed_name": "MELANTYEV Victor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 474,
       "seat": "ICF_ID2",
       "source_printed_name": "LIPKIN Nikolay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "84718",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 474,
+        "seat": "ICF_ID2",
+        "source_printed_name": "LIPKIN Nikolay",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 475,
@@ -20110,10 +20320,31 @@
       "results_row": 618,
       "seat": "ICF_ID1",
       "source_printed_name": "BOZSIK Gábor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='BOZSIK Gábor'; noc=HUN; no profile for given+family",
-      "team": "HUN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "HUN",
+      "new_id": "60657",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K1 M 1000 final C. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 60657 = Gabor BOZSIK (M, b. 1981-10-26, ICF nationality TUR/federation TUR). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('BOZSIK Gábor', HUN, M, claimed 60657) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K1 M 1000 final C. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 60657 = Gabor BOZSIK (M, b. 1981-10-26, ICF nationality TUR/federation TUR). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('BOZSIK Gábor', HUN, M, claimed 60657) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 618,
+        "seat": "ICF_ID1",
+        "source_printed_name": "BOZSIK Gábor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='BOZSIK Gábor'; noc=HUN; no profile for given+family",
+        "team": "HUN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 619,
@@ -21505,10 +21736,31 @@
       "results_row": 702,
       "seat": "ICF_ID1",
       "source_printed_name": "VAN KOVERDEN Adam",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
-      "team": "CAN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "CAN",
+      "new_id": "42285",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: VAN KOEVERDEN Adam, CAN K1 men 1000 m semifinal (Fri 20 May 14:03, lane 4), final (Sat 21 May 11:00, lane 8), K1 men 5000 m final (Sun 22 May 15:40). Printed 'VAN KOVERDEN Adam'. Source: Duisburg 2010 results print KOEVERDEN CAN; the database's 42285, b. 1982-01-29. 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: VAN KOEVERDEN Adam, CAN K1 men 1000 m semifinal (Fri 20 May 14:03, lane 4), final (Sat 21 May 11:00, lane 8), K1 men 5000 m final (Sun 22 May 15:40). Printed 'VAN KOVERDEN Adam'. Source: Duisburg 2010 results print KOEVERDEN CAN; the database's 42285, b. 1982-01-29. 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 702,
+        "seat": "ICF_ID1",
+        "source_printed_name": "VAN KOVERDEN Adam",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
+        "team": "CAN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 703,
@@ -21910,19 +22162,61 @@
       "results_row": 735,
       "seat": "ICF_ID1",
       "source_printed_name": "MELANTYEV Victor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "36175",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 735,
+        "seat": "ICF_ID1",
+        "source_printed_name": "MELANTYEV Victor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 735,
       "seat": "ICF_ID2",
       "source_printed_name": "LIPKIN Nikolay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "84718",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 735,
+        "seat": "ICF_ID2",
+        "source_printed_name": "LIPKIN Nikolay",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 736,
@@ -23685,10 +23979,31 @@
       "results_row": 855,
       "seat": "ICF_ID1",
       "source_printed_name": "EGAN Jenny",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
-      "team": "IRL"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "IRL",
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 855,
+        "seat": "ICF_ID1",
+        "source_printed_name": "EGAN Jenny",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
+        "team": "IRL",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 856,
@@ -25884,19 +26199,61 @@
       "results_row": 987,
       "seat": "ICF_ID1",
       "source_printed_name": "MELANTYEV Victor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "36175",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 987,
+        "seat": "ICF_ID1",
+        "source_printed_name": "MELANTYEV Victor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 987,
       "seat": "ICF_ID2",
       "source_printed_name": "LIPKIN Nikolay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "84718",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 heat 2 and C2 M 200 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 987,
+        "seat": "ICF_ID2",
+        "source_printed_name": "LIPKIN Nikolay",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 988,
@@ -26541,10 +26898,31 @@
       "results_row": 1046,
       "seat": "ICF_ID1",
       "source_printed_name": "EGAN Jenny",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
-      "team": "IRL"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "IRL",
+      "new_id": "42797",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" IRL K1 W 500 heat/semifinal, K1 W 200 heat/semifinal. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1046,
+        "seat": "ICF_ID1",
+        "source_printed_name": "EGAN Jenny",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
+        "team": "IRL",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1047,
@@ -30510,19 +30888,61 @@
       "results_row": 1314,
       "seat": "ICF_ID1",
       "source_printed_name": "MELANTYEV Victor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "36175",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1314,
+        "seat": "ICF_ID1",
+        "source_printed_name": "MELANTYEV Victor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1314,
       "seat": "ICF_ID2",
       "source_printed_name": "LIPKIN Nikolay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "84718",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1314,
+        "seat": "ICF_ID2",
+        "source_printed_name": "LIPKIN Nikolay",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1315,
@@ -31610,19 +32030,61 @@
       "results_row": 1393,
       "seat": "ICF_ID1",
       "source_printed_name": "MELANTYEV Victor",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "36175",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: LIPKIN Nikolay 84718 and MELANTEV Viktor 36175, RUS C2 men: 1000 m heat (Fri 20 May 11:01, lane 3), 1000 m final (Sat 21 May 11:42, lane 5), 200 m final (Sun 22 May 10:41, lane 4); MELANTEV also in the 500 m final (Sun 22 May 13:59, lane 4). The results print MELANTYEV Victor in the C2 1000, 500 and 200 m, with Lipkin. Source: Racice 2011 results. 36175 = Viktor MELANTEV (M, b. 1986-06-02, ICF nationality RUS/federation RUS). Sex rule: M boat, M athlete. Age on race day: 24. bind_seat('MELANTYEV Victor', RUS, M, claimed 36175) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1393,
+        "seat": "ICF_ID1",
+        "source_printed_name": "MELANTYEV Victor",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='MELANTYEV Victor'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1393,
       "seat": "ICF_ID2",
       "source_printed_name": "LIPKIN Nikolay",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
-      "team": "RUS"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "RUS",
+      "new_id": "84718",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 final A (the order names only MELANTEV here; the print has LIPKIN Nikolay beside him). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" RUS C2 M 500 final A (the order names only MELANTEV here; the print has LIPKIN Nikolay beside him). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 84718 = Nikolay LIPKIN (M, b. 1985-05-20, ICF nationality UZB/federation UZB). Sex rule: M boat, M athlete. Age on race day: 26. bind_seat('LIPKIN Nikolay', RUS, M, claimed 84718) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1393,
+        "seat": "ICF_ID2",
+        "source_printed_name": "LIPKIN Nikolay",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='LIPKIN Nikolay'; noc=RUS; no profile for given+family",
+        "team": "RUS",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1394,
@@ -31803,10 +32265,31 @@
       "results_row": 1404,
       "seat": "ICF_ID1",
       "source_printed_name": "EGAN Jenny",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
-      "team": "IRL"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "IRL",
+      "new_id": "42797",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: EGAN-SIMMONS Jennifer, IRL K1 women 5000 m final (Sun 22 May 14:30). Source: her Paddle Worldwide profile, 42797. 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: EGAN-SIMMONS Jennifer, IRL K1 women 5000 m final (Sun 22 May 14:30). Source: her Paddle Worldwide profile, 42797. 42797 = Jennifer EGAN-SIMMONS (W, b. 1987-03-22, ICF nationality IRL/federation IRL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('EGAN Jenny', IRL, W, claimed 42797) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1404,
+        "seat": "ICF_ID1",
+        "source_printed_name": "EGAN Jenny",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='EGAN Jenny'; noc=IRL; no profile for given+family",
+        "team": "IRL",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1405,
@@ -32193,10 +32676,31 @@
       "results_row": 1444,
       "seat": "ICF_ID1",
       "source_printed_name": "VAN KOVERDEN Adam",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
-      "team": "CAN"
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
+      "team": "CAN",
+      "new_id": "42285",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: VAN KOEVERDEN Adam, CAN K1 men 1000 m semifinal (Fri 20 May 14:03, lane 4), final (Sat 21 May 11:00, lane 8), K1 men 5000 m final (Sun 22 May 15:40). Printed 'VAN KOVERDEN Adam'. Source: Duisburg 2010 results print KOEVERDEN CAN; the database's 42285, b. 1982-01-29. 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: VAN KOEVERDEN Adam, CAN K1 men 1000 m semifinal (Fri 20 May 14:03, lane 4), final (Sat 21 May 11:00, lane 8), K1 men 5000 m final (Sun 22 May 15:40). Printed 'VAN KOVERDEN Adam'. Source: Duisburg 2010 results print KOEVERDEN CAN; the database's 42285, b. 1982-01-29. 42285 = Adam VAN KOEVERDEN (M, b. 1982-01-29, ICF nationality CAN/federation CAN). Sex rule: M boat, M athlete. Age on race day: 29. bind_seat('VAN KOVERDEN Adam', CAN, M, claimed 42285) -> keep (accepted: token/NOC/gender match); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "keep",
+        "accepted": true,
+        "reason": "token/NOC/gender match"
+      },
+      "superseded": {
+        "results_row": 1444,
+        "seat": "ICF_ID1",
+        "source_printed_name": "VAN KOVERDEN Adam",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "printed_name='VAN KOVERDEN Adam'; noc=CAN; no profile for given+family",
+        "team": "CAN",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:07Z"
+      }
     },
     {
       "results_row": 1445,
@@ -32609,7 +33113,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 266
+      "rows": 272
     }
   },
   "printed_field_counts": {
@@ -32937,12 +33441,12 @@
     {
       "kind": "xlsx",
       "name": "Racice_2011_WC_Results.xlsx",
-      "sha256": "ea672ba2c89a2f9cd0e314edd76545fa1bf2331847bfaf2b4884afd2c626c7b5",
-      "bytes": 105787
+      "sha256": "2477cfc218b5ad9fa087816dfea6ede557c299d907bdf355427a682ff1e75211",
+      "bytes": 106121
     }
   ],
   "output_xlsx": "Racice_2011_WC_Results.xlsx",
-  "output_xlsx_sha256": "ea672ba2c89a2f9cd0e314edd76545fa1bf2331847bfaf2b4884afd2c626c7b5",
+  "output_xlsx_sha256": "2477cfc218b5ad9fa087816dfea6ede557c299d907bdf355427a682ff1e75211",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -32976,7 +33480,7 @@
     "emptied": 10,
     "refused": []
   },
-  "updated_at": "2026-11-21T00:14:40Z",
+  "updated_at": "2026-11-29T12:48:07Z",
   "name_change_log": [
     {
       "results_row": 11,
@@ -33167,6 +33671,53 @@
       "rule": "name_change",
       "evidence": "MAINTAINER_ANSWERS_2026-11-16_t129u (applied under t130u, MAINTAINER_ANSWERS_2026-11-17_t130u); RU314, RU322, RU323 (race-desk RULINGS.md @ 0583316): names.json former_names lists 'JEZOVA Jana' as a former name of 42362 (keywords 'jezova', 'jezova jana', RU355); seat bound from the name file at race-desk 0583316",
       "was": "no_icf_id"
+    },
+    {
+      "icf_id": "84718",
+      "printed": "LIPKIN Nikolay",
+      "icf_name": "Nikolay LIPKIN",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'LIPKIN Nikolay' (RUS) to 84718 (Nikolay LIPKIN, b. 1985-05-20); results rows [150, 474, 735, 987, 1314, 1393]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        150,
+        474,
+        735,
+        987,
+        1314,
+        1393
+      ],
+      "at_utc": "2026-11-29T12:48:07Z"
+    },
+    {
+      "icf_id": "60657",
+      "printed": "BOZSIK Gábor",
+      "icf_name": "Gabor BOZSIK",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'BOZSIK Gábor' (HUN) to 60657 (Gabor BOZSIK, b. 1981-10-26); results rows [98, 288, 618]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        98,
+        288,
+        618
+      ],
+      "at_utc": "2026-11-29T12:48:07Z"
+    },
+    {
+      "icf_id": "42797",
+      "printed": "EGAN Jenny",
+      "icf_name": "Jennifer EGAN-SIMMONS",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'EGAN Jenny' (IRL) to 42797 (Jennifer EGAN-SIMMONS, b. 1987-03-22); results rows [53, 234, 855, 1046, 1404]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        53,
+        234,
+        855,
+        1046,
+        1404
+      ],
+      "at_utc": "2026-11-29T12:48:07Z"
     }
   ],
   "names_file_binds": {
@@ -33260,5 +33811,40 @@
       "100213",
       "120285"
     ]
-  }
+  },
+  "nation_change_log": [
+    {
+      "id": "84718",
+      "printed_team": "RUS",
+      "profile_noc": "UZB",
+      "kind": "maintainer_exception",
+      "rule": "RU449 (t136u)",
+      "printed": "LIPKIN Nikolay",
+      "results_rows": [
+        150,
+        474,
+        735,
+        987,
+        1314,
+        1393
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: printed TEAM RUS kept; ICF record 84718 carries nationality UZB / federation UZB. Logged as a maintainer exception (RU390 precedent).",
+      "at_utc": "2026-11-29T12:48:07Z"
+    },
+    {
+      "id": "60657",
+      "printed_team": "HUN",
+      "profile_noc": "TUR",
+      "kind": "maintainer_exception",
+      "rule": "RU449 (t136u)",
+      "printed": "BOZSIK Gábor",
+      "results_rows": [
+        98,
+        288,
+        618
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: printed TEAM HUN kept; ICF record 60657 carries nationality TUR / federation TUR. Logged as a maintainer exception (RU390 precedent).",
+      "at_utc": "2026-11-29T12:48:07Z"
+    }
+  ]
 }
