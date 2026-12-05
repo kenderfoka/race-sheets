@@ -5,7 +5,7 @@
  "kind": "WC",
  "discipline": "slalom",
  "start_times": "scheduled",
- "start_times_kind": "none",
+ "start_times_kind": "photo+none",
  "dates": "2009-07-04/2009-07-05",
  "sheet": "Bratislava_2009_WC_start.xlsx",
  "grade": "FAIL",
@@ -1268,34 +1268,6 @@
  ],
  "untimed_units": [
   {
-   "unit": "K1W Heats (both runs)",
-   "date": "2009-07-04",
-   "printed": "Qualification K1 women 04.07.2009",
-   "created": "Vytvorenﬁ: 05-07-2009 07:47:29          ",
-   "reason": "the results print no start time at all (only the list creation stamp)"
-  },
-  {
-   "unit": "C1M Heats (both runs)",
-   "date": "2009-07-04",
-   "printed": "Qualification C1 men 04.07.2009",
-   "created": "Vytvorenﬁ: 05-07-2009 07:46:41          ",
-   "reason": "the results print no start time at all (only the list creation stamp)"
-  },
-  {
-   "unit": "K1M Heats (both runs)",
-   "date": "2009-07-04",
-   "printed": "Qualification K1 men 04.07.2009",
-   "created": "Vytvorenﬁ: 05-07-2009 07:45:31          ",
-   "reason": "the results print no start time at all (only the list creation stamp)"
-  },
-  {
-   "unit": "C2M Heats (both runs)",
-   "date": "2009-07-04",
-   "printed": "Qualification C2 men 04.07.2009",
-   "created": "Vytvorenﬁ: 05-07-2009 07:48:10          ",
-   "reason": "the results print no start time at all (only the list creation stamp)"
-  },
-  {
    "unit": "C1W Heats (both runs)",
    "date": "2009-07-04",
    "printed": "Qualification C1 women 04.07.2009",
@@ -1373,11 +1345,11 @@
    "reason": "the results print no start time at all (only the list creation stamp)"
   }
  ],
- "start_time_note": "No start time is printed anywhere in the only source (official results lists; each prints only its creation stamp, \"Vytvorený: dd-mm-yyyy hh:mm:ss\"). Every row is untimed → FAIL SCHEDULE_MISSING. Dates from the lists (qualification 04.07.2009, semifinals and finals 05.07.2009).",
+ "start_time_note": "Printed clocks: none (the only results source and the mates.sk race analyses print no start time). 8 of the 10 heat runs of 4 July carry per-boat photo-fitted clocks (RU447, RU411/RU412, per-boat as RU481): 402 rows. The remaining 150 rows stay untimed: C1W heats (16 rows) and the 5 July semifinals and finals (134 rows) -> FAIL SCHEDULE_MISSING stays. Dates from the lists.",
  "phase_note": "\"Qualification\" (two runs) is written Heats, Unit 1/2 = 1st/2nd run, as in the other legacy slalom sheets",
  "actual_starts": {
   "started_or_unit_actual": 0,
-  "note": "no source prints any start time"
+  "note": "no source prints any start time; the 402 clocks are photo-fitted (ruled_start_times)"
  },
  "rank_source": "finals results lists as printed",
  "spellings": [],
@@ -1389,10 +1361,11 @@
  "pending_maintainer": [],
  "reason_code": "SCHEDULE_MISSING",
  "time_kind_counts": {
-  "none": 552
+  "per_boat_photo": 402,
+  "none": 150
  },
  "untimed_rows": {
-  "count": 552
+  "count": 150
  },
  "id_checks": [
   {
@@ -7766,13 +7739,109 @@
  "icf_list": "fetchApi/bence, 28908 records, sha256 203d2f547b04d4a7692f885e7cfd2b1ac70c26c4054b7b697365dfe892746ba3",
  "id_rule": "2008–2012: bind by name+nation+gender (ICF list + race-desk names.json + PWW athlete search), log bound_by_name_unconfirmed (ICF profiles do not list results before 2013)",
  "generated_at_utc": "2026-11-17T11:50:03Z",
- "updated_at": "2026-11-21T04:13:08Z",
+ "updated_at": "2026-12-05T01:08:42Z",
  "files": [
   {
    "kind": "xlsx",
    "name": "Bratislava_2009_WC_start.xlsx",
-   "sha256": "f1771b4bdfc820d6539abe7b0b1e0a46d27f0905b1b09c0cb6bf44dde05fc1a3"
+   "sha256": "ddfc8ef4cf1476350492d326995d0b64859e9580acbbda147982250a623c952b"
   }
  ],
- "row_count": 552
+ "row_count": 552,
+ "ruled_start_times": {
+  "rule": "RU447 (maintainer, 2026-11-28; race-desk RULINGS.md): \"One work order per sheet: a printed clock first, else the start set from his photos, as RU411/RU412.\"; per-boat form as RU481 (first start + (printed place - 1) x interval)",
+  "kind": "start set from the maintainer's photos, not a printed clock: no source prints an actual clock for any race (dossier of Order 3, issue #206: mates.sk results94 files print only start ORDER and a list-creation stamp; organiser/SITA/Nový Čas print block clocks only)",
+  "method": "Claude's round-1 list on #206 (comment 7427177892, from his photos): a 60 s slot line per heat run, the slot of start order 1 given as first_start; each boat takes first_start + (printed St. Ord. - 1) x 60 s. St. Ord. read from the Official Race Analysis (mates.sk results94 01d, 02d, 03d, 04d; identical in run 1 and run 2; DNS boats print an order too). The programme's 09:30 (K1W run 1) and 14:00 (K1M run 1) agree with the first slots. Race Desk Lab did not have the photos and did not re-fit the lines; Claude's list does not say whether its 'first boat' is order 1 or the first starter (every unit's order 1 starts: read as order 1).",
+  "units": [
+   {
+    "unit": "W K1 Heats run 1",
+    "race_number": 1,
+    "first_start": "09:30:06",
+    "last_start": "10:20:06",
+    "boats": 51,
+    "timed": 51,
+    "no_printed_order_bibs": [],
+    "max_order": 51,
+    "interval_s": 60
+   },
+   {
+    "unit": "W K1 Heats run 2",
+    "race_number": 6,
+    "first_start": "11:16:10",
+    "last_start": "12:06:10",
+    "boats": 51,
+    "timed": 51,
+    "no_printed_order_bibs": [],
+    "max_order": 51,
+    "interval_s": 60
+   },
+   {
+    "unit": "M C1 Heats run 1",
+    "race_number": 2,
+    "first_start": "10:24:04",
+    "last_start": "11:12:04",
+    "boats": 49,
+    "timed": 49,
+    "no_printed_order_bibs": [],
+    "max_order": 49,
+    "interval_s": 60
+   },
+   {
+    "unit": "M C1 Heats run 2",
+    "race_number": 7,
+    "first_start": "12:12:16",
+    "last_start": "13:00:16",
+    "boats": 49,
+    "timed": 49,
+    "no_printed_order_bibs": [],
+    "max_order": 49,
+    "interval_s": 60
+   },
+   {
+    "unit": "M K1 Heats run 1",
+    "race_number": 3,
+    "first_start": "14:00:05",
+    "last_start": "15:13:05",
+    "boats": 74,
+    "timed": 74,
+    "no_printed_order_bibs": [],
+    "max_order": 74,
+    "interval_s": 60
+   },
+   {
+    "unit": "M K1 Heats run 2",
+    "race_number": 8,
+    "first_start": "16:01:50",
+    "last_start": "17:14:50",
+    "boats": 74,
+    "timed": 74,
+    "no_printed_order_bibs": [],
+    "max_order": 74,
+    "interval_s": 60
+   },
+   {
+    "unit": "M C2 Heats run 1",
+    "race_number": 4,
+    "first_start": "15:18:09",
+    "last_start": "15:44:09",
+    "boats": 27,
+    "timed": 27,
+    "no_printed_order_bibs": [],
+    "max_order": 27,
+    "interval_s": 60
+   },
+   {
+    "unit": "M C2 Heats run 2",
+    "race_number": 9,
+    "first_start": "17:19:51",
+    "last_start": "17:45:51",
+    "boats": 27,
+    "timed": 27,
+    "no_printed_order_bibs": [],
+    "max_order": 27,
+    "interval_s": 60
+   }
+  ],
+  "not_timed": "C1W heats runs 1-2 (photos too thin to fit, 16 rows) and all ten 5 July semifinal/final races (Claude: interval 90-150 s, no line fitted, 134 rows)"
+ }
 }
