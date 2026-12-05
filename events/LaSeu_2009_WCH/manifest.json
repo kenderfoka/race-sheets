@@ -5,10 +5,10 @@
  "kind": "WCH",
  "discipline": "slalom",
  "start_times": "scheduled",
- "start_times_kind": "heat",
+ "start_times_kind": "per_boat+heat",
  "dates": "2009-09-10/2009-09-13",
  "sheet": "LaSeu_2009_WCH_start.xlsx",
- "grade": "FAIL",
+ "grade": "PERFECT",
  "gaps": [],
  "identification": "Gallery La Seu 2009 (1,100 photos) = 2009 ICF Canoe Slalom World Championships, Parc Olímpic del Segre, La Seu d'Urgell (ESP), 9–13 Sep 2009 (results headed \"2009 ICF Canoe Slalom World Championships, La Seu d'Urgell, Spain, 09.09 - 13.09.09\"). The only ICF slalom meeting at La Seu in 2009 in our sources.",
  "source": {
@@ -17,10 +17,76 @@
     "url": "https://www.canoeslalom.net/lib/exe/fetch.php/archiv/2009/2009-09-10-wm-seu.pdf",
     "sha256": "15a5576015b12e1a2ba61a1b4efdd29407ae849ebc77bc6b6ef2a1d35c71e550",
     "use": "all results lists (heats, team semifinals and finals, individual finals with semifinalists)"
+   },
+   {
+    "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Thursday.pdf",
+    "archive": null,
+    "sha256": "b1b8ec4d15dd8b13788227ebe01ca44e6aa821a3430eae99969cf80bf109a944",
+    "use": "START LIST HEATS 10 Sep 2009: per-boat 1st-run start times, C2 men and K1 women heats run 1 (Order 2)"
+   },
+   {
+    "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Friday.pdf",
+    "archive": "https://web.archive.org/web/20090920020454/http://worldseu09.parcolimpic.com/results/SL_Friday.pdf",
+    "sha256": "99043ad35eb3c0f0c1b84da99ee38a130aef04a68fc94b7e5745f794815044e2",
+    "use": "START LIST HEATS 11 Sep 2009: per-boat 1st-run start times, C1 men, K1 men, C1 women heats run 1 (Order 2)"
+   },
+   {
+    "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/Startlist-Semifinals.pdf",
+    "archive": "https://web.archive.org/web/20090920020501/http://worldseu09.parcolimpic.com/results/Startlist-Semifinals.pdf",
+    "sha256": "a367a0e171be9cc9c112a6320e31fc28a3a7dd2162d79abb65f5ee26992af314",
+    "use": "START LIST SEMIFINAL 13 Sep 2009: per-boat start times, five individual semifinals (Order 2)"
    }
   ],
   "fetched": "2026-11-17 over HTTPS",
-  "approval": "canoeslalom.net named approved for LaSeu_2009_WCH (legacy skill / VENDOR_MAP)"
+  "approval": "canoeslalom.net named approved for LaSeu_2009_WCH (legacy skill / VENDOR_MAP)",
+  "order_2": {
+   "issue": "kenderfoka/race-sheets#204",
+   "dossier_comment": 7428871437,
+   "fetched": "2026-12-05 over HTTPS (C1men-Semifinal-Result.pdf from the Wayback capture of the organiser address; the live .cat copy answers 404)",
+   "approval": "sources from the pooled dossier v1 of Order 2 (RU499/RU506/RU528); organiser SIWIDATA/Canoe123 start and results lists",
+   "cross_check_files": [
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C2-Heats-Run1.pdf",
+     "sha256": "a97ad4673e921963c330cdbddb6d53505c44f68d457e791d183102b9c5708ed0"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1W-Heats-Run1.pdf",
+     "sha256": "76cc50695ccd38e1eb1b3f97a04944686db894942206da7b514a16d286a7d096"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C1-Heats-Run1.pdf",
+     "sha256": "8f3ae5ca819c94cb2b6284b1fb14b83a50c382a96520a27f3c32021d43ff44a4"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1M-Heats-Run1.pdf",
+     "sha256": "68528fae2cdfeed600154946b2b63e845ed3d9011f73032fa6bd2cdcf47e944e"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C1W-Heats-Run1.pdf",
+     "sha256": "cde3b7062f1d6e8814791416c882dd34e7bae2bed54289556f56fe7c1676db53"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C2Men-Semifinal-Result.pdf",
+     "sha256": "3e35cc3ec63aa85de3e378b220cd9aea5f398a29d708921f8f1af9ebcd8f4185"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1Women-Semifinal-Result.pdf",
+     "sha256": "56f81dafb6256ab8355e785d630a956e044a11ebec2b663955cbd983bef827eb"
+    },
+    {
+     "url": "https://web.archive.org/web/20090920165800/http://worldseu09.parcolimpic.com/results/C1men-Semifinal-Result.pdf",
+     "sha256": "25ed9d44c40ed454386343e8adcfd0c6fb9bcdc661ba9c3c7975eb40bb9562f7"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1Men-Semifinal-Result.pdf",
+     "sha256": "d63f4ad6e5c7884fe3223fb302cc6c7c0e9334feb1941136f581f96495116153"
+    },
+    {
+     "url": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C1Women-Semifinal-Result.pdf",
+     "sha256": "696d0f9d17211a850a2509e3765a99cb77282e71d8b752f0af7343b23ed575d3"
+    }
+   ]
+  }
  },
  "heat_times": [
   {
@@ -196,80 +262,9 @@
    "note": "RU407: the one printed \"Start Time\" of the \"HEATS - 1ST AND 2ND RUN\" list is run 2's start; written on every run-2 boat (heat time); run 1 stays untimed"
   }
  ],
- "untimed_units": [
-  {
-   "unit": "C2M Heats run 1",
-   "date": "2009-09-10",
-   "printed": "HEATS - 1ST AND 2ND RUN                                             10 Sep 2009 Start Time: 17:40",
-   "report_created": "DON 10 SEP 2009 18:35",
-   "reason": "RU407 (maintainer 2026-11-22): the results print one \"Start Time\" for both runs and his photos show it is run 2's start; the printed time goes on run 2 only, run 1 stays untimed"
-  },
-  {
-   "unit": "K1W Heats run 1",
-   "date": "2009-09-10",
-   "printed": "HEATS - 1ST AND 2ND RUN                                              10 Sep 2009 Start Time: 18:25",
-   "report_created": "DON 10 SEP 2009 19:59",
-   "reason": "RU407 (maintainer 2026-11-22): the results print one \"Start Time\" for both runs and his photos show it is run 2's start; the printed time goes on run 2 only, run 1 stays untimed"
-  },
-  {
-   "unit": "C1M Heats run 1",
-   "date": "2009-09-11",
-   "printed": "HEATS - 1ST AND 2ND RUN                                               11 Sep 2009 Start Time: 13:30",
-   "report_created": "FRE 11 SEP 2009 14:59",
-   "reason": "RU407 (maintainer 2026-11-22): the results print one \"Start Time\" for both runs and his photos show it is run 2's start; the printed time goes on run 2 only, run 1 stays untimed"
-  },
-  {
-   "unit": "K1M Heats run 1",
-   "date": "2009-09-11",
-   "printed": "HEATS - 1ST AND 2ND RUN                                               11 Sep 2009 Start Time: 14:45",
-   "report_created": "FRE 11 SEP 2009 16:35",
-   "reason": "RU407 (maintainer 2026-11-22): the results print one \"Start Time\" for both runs and his photos show it is run 2's start; the printed time goes on run 2 only, run 1 stays untimed"
-  },
-  {
-   "unit": "C1W Heats run 1",
-   "date": "2009-09-11",
-   "printed": "HEATS - 1ST AND 2ND RUN                                              11 Sep 2009 Start Time: 16:30",
-   "report_created": "FRE 11 SEP 2009 17:17",
-   "reason": "RU407 (maintainer 2026-11-22): the results print one \"Start Time\" for both runs and his photos show it is run 2's start; the printed time goes on run 2 only, run 1 stays untimed"
-  },
-  {
-   "unit": "C2M Semifinal",
-   "date": "2009-09-13",
-   "printed": "no semifinal results list; starters = the 10 finalists + the boats under \"SEMIFINALISTS\" in the 2009-09-13 FINAL RESULTS LIST",
-   "report_created": "SON 13 SEP 2009 12:46",
-   "reason": "RU352 (maintainer 2026-11-18): La Seu 2009's 100 individual semifinal rows are dated 13 September 2009, the finals' day, and stay untimed"
-  },
-  {
-   "unit": "K1W Semifinal",
-   "date": "2009-09-13",
-   "printed": "no semifinal results list; starters = the 10 finalists + the boats under \"SEMIFINALISTS\" in the 2009-09-13 FINAL RESULTS LIST",
-   "report_created": "SON 13 SEP 2009 12:55",
-   "reason": "RU352 (maintainer 2026-11-18): La Seu 2009's 100 individual semifinal rows are dated 13 September 2009, the finals' day, and stay untimed"
-  },
-  {
-   "unit": "C1M Semifinal",
-   "date": "2009-09-13",
-   "printed": "no semifinal results list; starters = the 10 finalists + the boats under \"SEMIFINALISTS\" in the 2009-09-13 FINAL RESULTS LIST",
-   "report_created": "SON 13 SEP 2009 13:21",
-   "reason": "RU352 (maintainer 2026-11-18): La Seu 2009's 100 individual semifinal rows are dated 13 September 2009, the finals' day, and stay untimed"
-  },
-  {
-   "unit": "K1M Semifinal",
-   "date": "2009-09-13",
-   "printed": "no semifinal results list; starters = the 10 finalists + the boats under \"SEMIFINALISTS\" in the 2009-09-13 FINAL RESULTS LIST",
-   "report_created": "SON 13 SEP 2009 14:02",
-   "reason": "RU352 (maintainer 2026-11-18): La Seu 2009's 100 individual semifinal rows are dated 13 September 2009, the finals' day, and stay untimed"
-  },
-  {
-   "unit": "C1W Semifinal",
-   "date": "2009-09-13",
-   "printed": "no semifinal results list; starters = the 10 finalists + the boats under \"SEMIFINALISTS\" in the 2009-09-13 FINAL RESULTS LIST",
-   "report_created": "SON 13 SEP 2009 14:21",
-   "reason": "RU352 (maintainer 2026-11-18): La Seu 2009's 100 individual semifinal rows are dated 13 September 2009, the finals' day, and stay untimed"
-  }
- ],
+ "untimed_units": [],
  "phase_note": "Phases as the lists print them: \"SEMIFINAL\" lists of 12 Sep carry teams (three boats each) and are written Teams Semifinal; the 12 Sep team \"FINAL RESULTS LIST\" boats above \"SEMIFINALISTS\" are written Teams Final; the 13 Sep individual \"FINAL RESULTS LIST\" boats above \"SEMIFINALISTS\" are the Final, and all boats of that list (finalists + semifinalists) are written as Semifinal starters.",
- "start_time_note": "Team semifinals, team finals and individual finals: the unit Start Time printed on each list, on every boat (heat times). Heats: one Start Time for \"1st and 2nd run\" together; under RU407 it is run 2's start and is written on every run-2 boat, run 1 untimed. Individual semifinals: no list, day or time printed; dated 13 September 2009 and untimed under RU352.",
+ "start_time_note": "Heats run 1 (10 and 11 Sep) and the five individual semifinals (13 Sep): the per-boat start times printed on the organiser start lists SL_Thursday.pdf, SL_Friday.pdf and Startlist-Semifinals.pdf (Order 2, issue #204), joined by bib; each race's first start equals the race-level Start Time on its organiser results list. Heats run 2: the one Start Time of the \"HEATS - 1ST AND 2ND RUN\" results list on every run-2 boat (RU407 heat time; the start lists also print per-boat run-2 times, first start equal to that heat time, left for a separate order). Team semifinals, team finals and individual finals: the unit Start Time printed on each list, on every boat (heat times). All clocks are scheduled; no listed source prints actual per-boat starts.",
  "actual_starts": {
   "started_or_unit_actual": 0,
   "note": "no approved source prints actual per-boat starts"
@@ -282,13 +277,12 @@
  "shared_start_clash": [],
  "shared_clock_log": [],
  "pending_maintainer": [],
- "reason_code": "SCHEDULE_MISSING",
  "time_kind_counts": {
-  "none": 400,
+  "per_boat": 400,
   "heat": 445
  },
  "untimed_rows": {
-  "count": 400
+  "count": 0
  },
  "id_checks": [
   {
@@ -12294,13 +12288,13 @@
  "names_json": "race-desk legacy/paddletagger/names.json @ c074ca3 (build); rescan @ 48668b8 (2026-11-25): 7 seats bound",
  "icf_list": "fetchApi/bence, 28908 records, sha256 203d2f547b04d4a7692f885e7cfd2b1ac70c26c4054b7b697365dfe892746ba3",
  "id_rule": "2008–2012: bind by name+nation+gender (ICF list + race-desk names.json + PWW athlete search), log bound_by_name_unconfirmed (ICF profiles do not list results before 2013)",
- "generated_at_utc": "2026-11-25T21:30:53Z",
- "updated_at": "2026-11-25T21:30:53Z",
+ "generated_at_utc": "2026-12-05T01:07:22Z",
+ "updated_at": "2026-12-05T01:07:22Z",
  "files": [
   {
    "kind": "xlsx",
    "name": "LaSeu_2009_WCH_start.xlsx",
-   "sha256": "e1e182ebaaf0a52b111bf84fc4044fceb975b73a56b5b26c6ac0b702daef5598"
+   "sha256": "a1f6da57a8d1f99ace25ca6350d3196270d4c4b857a83f1cf93d266c5d45361d"
   }
  ],
  "row_count": 845,
@@ -12316,6 +12310,202 @@
   {
    "ruling": "RU346 / t161u",
    "applied": "7 seats bound from names.json former names: LIPATOV Alexander -> 35451 (rows 275, 344, 632), EYGEL Pavel -> 35458 (rows 412, 510, 648, 687)"
+  },
+  {
+   "ruling": "Order 2 (RU528, RU499, RU506)",
+   "applied": "400 Start time cells from the organiser start lists: 300 heats run-1 rows (races 1, 3, 5, 7, 9) and 100 individual semifinal rows (races 19-23, still dated 2009-09-13 as RU352); run 1 no longer untimed (RU407 left run 1 untimed only for want of a source) and the semifinals no longer untimed (RU352 \"stay untimed\"); no row, race number, bib, name or id moved"
+  }
+ ],
+ "per_boat_times": [
+  {
+   "unit": "C2M Heats run 1",
+   "date": "2009-09-10",
+   "race_number": 1,
+   "rows": 40,
+   "first": "15:00:00",
+   "last": "15:39:00",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Thursday.pdf",
+   "archive": null,
+   "printed_list": "HEATS … Sep 2009 Start Time: 14:35",
+   "list_report_created": "MIT 9 SEP 2009 19:29",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C2-Heats-Run1.pdf",
+    "printed": "10 Sep 2009 Start Time: 15:00",
+    "report_created": "DON 10 SEP 2009 15:58",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "K1W Heats run 1",
+   "date": "2009-09-10",
+   "race_number": 3,
+   "rows": 71,
+   "first": "15:45:00",
+   "last": "16:55:00",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Thursday.pdf",
+   "archive": null,
+   "printed_list": "HEATS … Sep 2009 Start Time: 14:35",
+   "list_report_created": "MIT 9 SEP 2009 19:29",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1W-Heats-Run1.pdf",
+    "printed": "10 Sep 2009 Start Time: 15:45",
+    "report_created": "DON 10 SEP 2009 17:12",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "C1M Heats run 1",
+   "date": "2009-09-11",
+   "race_number": 5,
+   "rows": 69,
+   "first": "09:00:00",
+   "last": "10:08:00",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Friday.pdf",
+   "archive": "https://web.archive.org/web/20090920020454/http://worldseu09.parcolimpic.com/results/SL_Friday.pdf",
+   "printed_list": "HEATS … Sep 2009 Start Time: 08:35",
+   "list_report_created": "MIT 9 SEP 2009 19:31",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C1-Heats-Run1.pdf",
+    "printed": "11 Sep 2009 Start Time: 09:00",
+    "report_created": "FRE 11 SEP 2009 10:22",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "K1M Heats run 1",
+   "date": "2009-09-11",
+   "race_number": 7,
+   "rows": 98,
+   "first": "10:15:00",
+   "last": "11:52:00",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Friday.pdf",
+   "archive": "https://web.archive.org/web/20090920020454/http://worldseu09.parcolimpic.com/results/SL_Friday.pdf",
+   "printed_list": "HEATS … Sep 2009 Start Time: 08:35",
+   "list_report_created": "MIT 9 SEP 2009 19:31",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1M-Heats-Run1.pdf",
+    "printed": "11 Sep 2009 Start Time: 10:15",
+    "report_created": "FRE 11 SEP 2009 12:13",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "C1W Heats run 1",
+   "date": "2009-09-11",
+   "race_number": 9,
+   "rows": 22,
+   "first": "12:00:00",
+   "last": "12:21:00",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/SL_Friday.pdf",
+   "archive": "https://web.archive.org/web/20090920020454/http://worldseu09.parcolimpic.com/results/SL_Friday.pdf",
+   "printed_list": "HEATS … Sep 2009 Start Time: 08:35",
+   "list_report_created": "MIT 9 SEP 2009 19:31",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C1W-Heats-Run1.pdf",
+    "printed": "11 Sep 2009 Start Time: 12:00",
+    "report_created": "FRE 11 SEP 2009 12:33",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "C2M Semifinal",
+   "date": "2009-09-13",
+   "race_number": 19,
+   "rows": 20,
+   "first": "08:30:00",
+   "last": "08:58:30",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/Startlist-Semifinals.pdf",
+   "archive": "https://web.archive.org/web/20090920020501/http://worldseu09.parcolimpic.com/results/Startlist-Semifinals.pdf",
+   "printed_list": "SEMIFINAL … Sep 2009 Start Time: 08:00",
+   "list_report_created": "FRE 11 SEP 2009 17:46",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C2Men-Semifinal-Result.pdf",
+    "printed": "13 Sep 2009 Start Time: 08:30",
+    "report_created": "SON 13 SEP 2009 09:25",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "K1W Semifinal",
+   "date": "2009-09-13",
+   "race_number": 20,
+   "rows": 20,
+   "first": "09:05:00",
+   "last": "09:33:30",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/Startlist-Semifinals.pdf",
+   "archive": "https://web.archive.org/web/20090920020501/http://worldseu09.parcolimpic.com/results/Startlist-Semifinals.pdf",
+   "printed_list": "SEMIFINAL … Sep 2009 Start Time: 08:00",
+   "list_report_created": "FRE 11 SEP 2009 17:46",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1Women-Semifinal-Result.pdf",
+    "printed": "13 Sep 2009 Start Time: 09:05",
+    "report_created": "SON 13 SEP 2009 09:47",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "C1M Semifinal",
+   "date": "2009-09-13",
+   "race_number": 21,
+   "rows": 20,
+   "first": "09:40:00",
+   "last": "10:08:30",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/Startlist-Semifinals.pdf",
+   "archive": "https://web.archive.org/web/20090920020501/http://worldseu09.parcolimpic.com/results/Startlist-Semifinals.pdf",
+   "printed_list": "SEMIFINAL … Sep 2009 Start Time: 08:00",
+   "list_report_created": "FRE 11 SEP 2009 17:46",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://web.archive.org/web/20090920165800/http://worldseu09.parcolimpic.com/results/C1men-Semifinal-Result.pdf",
+    "printed": "13 Sep 2009 Start Time: 09:40",
+    "report_created": "SON 13 SEP 2009 10:23",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "K1M Semifinal",
+   "date": "2009-09-13",
+   "race_number": 22,
+   "rows": 20,
+   "first": "10:15:00",
+   "last": "10:43:30",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/Startlist-Semifinals.pdf",
+   "archive": "https://web.archive.org/web/20090920020501/http://worldseu09.parcolimpic.com/results/Startlist-Semifinals.pdf",
+   "printed_list": "SEMIFINAL … Sep 2009 Start Time: 08:00",
+   "list_report_created": "FRE 11 SEP 2009 17:46",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/K1Men-Semifinal-Result.pdf",
+    "printed": "13 Sep 2009 Start Time: 10:15",
+    "report_created": "SON 13 SEP 2009 11:13",
+    "equals_first_start": true
+   }
+  },
+  {
+   "unit": "C1W Semifinal",
+   "date": "2009-09-13",
+   "race_number": 23,
+   "rows": 20,
+   "first": "10:50:00",
+   "last": "11:18:30",
+   "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/Startlist-Semifinals.pdf",
+   "archive": "https://web.archive.org/web/20090920020501/http://worldseu09.parcolimpic.com/results/Startlist-Semifinals.pdf",
+   "printed_list": "SEMIFINAL … Sep 2009 Start Time: 08:00",
+   "list_report_created": "FRE 11 SEP 2009 17:46",
+   "joined_by": "bib; Name1 and Team equal on every row",
+   "cross_check": {
+    "source": "https://canoeslalomseu2.parcolimpic.cat/worldseu09/results/C1Women-Semifinal-Result.pdf",
+    "printed": "13 Sep 2009 Start Time: 10:50",
+    "report_created": "SON 13 SEP 2009 11:34",
+    "equals_first_start": true
+   }
   }
  ]
 }
