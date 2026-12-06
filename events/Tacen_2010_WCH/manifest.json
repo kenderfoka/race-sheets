@@ -5,7 +5,7 @@
  "kind": "WCH",
  "discipline": "slalom",
  "start_times": "scheduled",
- "start_times_kind": "heat+block",
+ "start_times_kind": "heat+block+per_boat",
  "dates": "2010-09-08/2010-09-12",
  "sheet": "Tacen_2010_WCH_start.xlsx",
  "grade": "FAIL",
@@ -27,10 +27,28 @@
     "url": "https://cdn.paddleworldwide.com/media/2010_csl_world_championships_full_results.zip",
     "sha256": "db88bfe22f241e457315dafba27cc6f9999d1ba15f9e97862eab3509c6f867c8",
     "use": "cross-check only: same finals/team lists, no heats"
+   },
+   {
+    "url": "http://www.timing-mojstrana.com/download.php?id=1036",
+    "archive": "https://web.archive.org/web/20110728103217/http://www.timing-mojstrana.com:80/download.php?id=1036",
+    "sha256": "bda3e224d20842f8bed030dc3eb99278cc25f547401511f3c3697a1ecb56e3a9",
+    "use": "START LIST K1 MEN HEATS (timing-mojstrana, Canoe123/SIWIDATA, printed for 9 Sep 2010, heats run 10 Sep): per-boat 1st-run start times, K1M heats run 1 (Order 2)"
+   },
+   {
+    "url": "http://www.timing-mojstrana.com/download.php?id=1049",
+    "archive": "https://web.archive.org/web/20110728201401/http://www.timing-mojstrana.com:80/download.php?id=1049",
+    "sha256": "8b87794387c7a992bb6ac4c647017624bf7fd55e2ac7f248b9c5789c4e1f8ead",
+    "use": "RESULTS LIST K1 MEN HEATS - 1ST RUN, 10 Sep 2010, Start Time 14:30: corroborates the date, the 14:30 run-1 start and the 92 bibs/names/countries of the start list (Order 2); no per-boat clocks"
    }
   ],
   "fetched": "2026-11-17 over HTTPS",
-  "approval": "canoeslalom.net and kajak-zveza.si named for Tacen_2010_WCH (maintainer answers_London_Tacen_2026-10-19); ICF results archive approved batch"
+  "approval": "canoeslalom.net and kajak-zveza.si named for Tacen_2010_WCH (maintainer answers_London_Tacen_2026-10-19); ICF results archive approved batch",
+  "order_2": {
+   "issue": "kenderfoka/race-sheets#205",
+   "dossier_comment": 7451433201,
+   "fetched": "2026-12-06 from the Wayback captures in the dossier (box browser download in wake 3; sha256 equal to the dossier, re-verified at assembly)",
+   "approval": "sources from the pooled dossier v1 of Order 2 (RU528, RU499, RU506); organiser timing (timing-mojstrana.com) heats start list"
+  }
  },
  "heat_times": [
   {
@@ -235,13 +253,6 @@
    "printed": "Ljubljana - Tacen                                        HEATS - 1ST AND 2ND RUN                                       08 Sep 2010 Start Time: 12:00",
    "report_created": "WED 8 SEP 2010 14:08",
    "reason": "RU407: the one printed \"Start Time\" is run 2's start; run 1 stays untimed"
-  },
-  {
-   "unit": "K1M Heats run 1",
-   "date": "2010-09-10",
-   "printed": "Ljubljana - Tacen                                       HEATS - 1ST AND 2ND RUN                                        10 Sep 2010 Start Time: 16:15",
-   "report_created": "FRI 10 SEP 2010 19:05",
-   "reason": "RU407: the one printed \"Start Time\" is run 2's start; run 1 stays untimed"
   }
  ],
  "day_agree_table": [
@@ -393,7 +404,7 @@
    "note": "results list and its own Start Time used; bulletin not needed"
   }
  ],
- "start_time_note": "Finals and team finals: the unit Start Time printed on each results list, on every boat (heat times). Semifinals: the bulletin programme block start on every boat (block times; bulletin day = results day). Heats: the results print one Start Time for \"HEATS - 1ST AND 2ND RUN\"; under RU407 it is run 2's start and goes on every run-2 boat (heat times); run 1 stays untimed → FAIL SCHEDULE_MISSING.",
+ "start_time_note": "Finals and team finals: the unit Start Time printed on each results list, on every boat (heat times). Semifinals: the bulletin programme block start on every boat (block times; bulletin day = results day). Heats: the results print one Start Time for \"HEATS - 1ST AND 2ND RUN\"; under RU407 it is run 2's start and goes on every run-2 boat (heat times); run 1 stays untimed → FAIL SCHEDULE_MISSING. Exception, K1M heats run 1 (10 Sep): each boat carries its per-boat \"Start Time 1st Run\" from the timing-mojstrana START LIST (download id 1036, printed for 9 Sep, 60 s interval, 14:30:00-16:01:00; Order 2, issue #205), joined by bib; scheduled starts. K1M heats run 2 keeps its RU407 heat time 16:15:00 (equal to that list's first run-2 clock). C1M, C2M, C1W, K1W heats run 1 (8 Sep) stay untimed → FAIL SCHEDULE_MISSING.",
  "missing_units": [
   {
    "unit": "C1W Teams",
@@ -429,12 +440,13 @@
  "pending_maintainer": [],
  "reason_code": "SCHEDULE_MISSING",
  "time_kind_counts": {
-  "none": 285,
+  "none": 193,
   "block": 140,
-  "heat": 395
+  "heat": 395,
+  "per_boat": 92
  },
  "untimed_rows": {
-  "count": 285
+  "count": 193
  },
  "id_checks": [
   {
@@ -11272,13 +11284,13 @@
  "names_json": "race-desk legacy/paddletagger/names.json @ 0583316",
  "icf_list": "fetchApi/bence, 28908 records, sha256 203d2f547b04d4a7692f885e7cfd2b1ac70c26c4054b7b697365dfe892746ba3",
  "id_rule": "2008–2012: bind by name+nation+gender (ICF list + race-desk names.json + PWW athlete search), log bound_by_name_unconfirmed (ICF profiles do not list results before 2013)",
- "generated_at_utc": "2026-11-25T21:40:26Z",
- "updated_at": "2026-11-25T21:40:26Z",
+ "generated_at_utc": "2026-12-06T04:25:10Z",
+ "updated_at": "2026-12-06T04:25:10Z",
  "files": [
   {
    "kind": "xlsx",
    "name": "Tacen_2010_WCH_start.xlsx",
-   "sha256": "dcb9964c284287374a9cce1c38813a49d585d3e4219a018a070bfafc978b7a37"
+   "sha256": "fa428b6ae1d050e2f1cc5d0bb883e786b00b17a469017fc88be86bcd9e1e0fcf"
   }
  ],
  "row_count": 820,
@@ -11323,5 +11335,32 @@
   ],
   "rows_timed": 285,
   "rows_dropped": 0
- }
+ },
+ "per_boat_times": [
+  {
+   "unit": "K1M Heats run 1",
+   "date": "2010-09-10",
+   "race_number": 9,
+   "rows": 92,
+   "timed": 92,
+   "first": "14:30:00",
+   "last": "16:01:00",
+   "list_header_start": "14:30:00",
+   "source": "http://www.timing-mojstrana.com/download.php?id=1036",
+   "archive": "https://web.archive.org/web/20110728103217/http://www.timing-mojstrana.com:80/download.php?id=1036",
+   "sha256": "bda3e224d20842f8bed030dc3eb99278cc25f547401511f3c3697a1ecb56e3a9",
+   "printed_list": "START LIST / KAYAK (K1) MEN / Ljubljana - Tacen HEATS 09 Sep 2010 Start Time: 14:30; Start Time 1st Run / 2nd Run per bib",
+   "list_printed": "StartList.lst Report Created TUE 7 SEP 2010 17:58",
+   "date_note": "printed for 9 Sep; the K1 men heats were postponed to 10 Sep: the 10 Sep RESULTS LIST HEATS - 1ST RUN (id 1049) prints Start Time 14:30 and the same 92 bibs, names and countries; the SLOKA programme (sloka.si, archived) prints Friday 10 Sep 14:30 run 1 / 16:15 run 2",
+   "joined_by": "bib; Team equal and Name1 family name on the list entry on every row",
+   "unmatched_bibs": [],
+   "list_only_bibs": []
+  }
+ ],
+ "ruling_log": [
+  {
+   "ruling": "Order 2 (RU528, RU499, RU506; RU447 printed clock first, RU481 per-boat form)",
+   "applied": "92 Start time cells from the timing-mojstrana K1 men heats start list: race 9 (M K1 heats run 1, 10 Sep 2010); its RU407 untimed state ends; no row, race number, bib, name or id moved; run 2 (race 10) unchanged; C1M, C2M, C1W, K1W heats run 1 (races 5, 1, 7, 3; 193 rows, 8 Sep) stay untimed, so the grade stays FAIL SCHEDULE_MISSING"
+  }
+ ]
 }
