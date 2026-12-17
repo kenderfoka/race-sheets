@@ -10,7 +10,7 @@
   "dates": "2016-05-27/2016-05-29",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-23T19:39:26Z",
+  "generated_at_utc": "2026-12-17T09:20:33Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Racice 2016 results book (ICF-hosted PDF; RANK / LANE / SURNAME Given / COUNTRY / TIME; surnames with lowercase accent glyphs upper-cased, case_log) prints the scheduled race start to the minute (written HH:MM:00); no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule). OQ/para races in the same book are kept (one key).",
@@ -9611,11 +9611,32 @@
       "results_row": 59,
       "seat": "ICF_ID1",
       "source_printed_name": "Stuart BRISTOW",
-      "action": "no_icf_id",
-      "source": "given_family_unique",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "Order 6",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)"
+      "new_id": "97547",
+      "basis": "ordered",
+      "detail": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 59 ICF_ID1, M SENIOR K1 1000 heat 5, 2016-05-27, lane 5; printed 'Stuart BRISTOW', TEAM RSA; basis: ordered. 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "evidence": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 59 ICF_ID1, M SENIOR K1 1000 heat 5, 2016-05-27, lane 5; printed 'Stuart BRISTOW', TEAM RSA; basis: ordered. 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "icf_list": "bence 2026-12-17T09:20:07Z sha256 07c9ea6e (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 59,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Stuart BRISTOW",
+        "action": "no_icf_id",
+        "source": "given_family_unique",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "superseded_by": "Order 6 (issue #213)",
+        "superseded_at_utc": "2026-12-17T09:20:33Z"
+      }
     },
     {
       "results_row": 60,
@@ -20290,11 +20311,32 @@
       "results_row": 797,
       "seat": "ICF_ID1",
       "source_printed_name": "Stuart BRISTOW",
-      "action": "no_icf_id",
-      "source": "given_family_unique",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "Order 6",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)"
+      "new_id": "97547",
+      "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)",
+      "detail": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 797 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "evidence": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 797 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "icf_list": "bence 2026-12-17T09:20:07Z sha256 07c9ea6e (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 797,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Stuart BRISTOW",
+        "action": "no_icf_id",
+        "source": "given_family_unique",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "superseded_by": "Order 6 (issue #213)",
+        "superseded_at_utc": "2026-12-17T09:20:33Z"
+      }
     },
     {
       "results_row": 798,
@@ -27716,11 +27758,32 @@
       "results_row": 1236,
       "seat": "ICF_ID1",
       "source_printed_name": "Stuart BRISTOW",
-      "action": "no_icf_id",
-      "source": "given_family_unique",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "Order 6",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)"
+      "new_id": "97547",
+      "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)",
+      "detail": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 1236 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "evidence": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 1236 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "icf_list": "bence 2026-12-17T09:20:07Z sha256 07c9ea6e (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1236,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Stuart BRISTOW",
+        "action": "no_icf_id",
+        "source": "given_family_unique",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "superseded_by": "Order 6 (issue #213)",
+        "superseded_at_utc": "2026-12-17T09:20:33Z"
+      }
     },
     {
       "results_row": 1237,
@@ -27923,7 +27986,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 417
+      "rows": 418
     }
   },
   "case_log": [
@@ -28145,12 +28208,12 @@
     {
       "kind": "xlsx",
       "name": "Racice_2016_WC_Results.xlsx",
-      "sha256": "e2efe1defea37885e462b3451344d6745722a24c5b2bca75cc225b4b82d8f43e",
-      "bytes": 105405
+      "sha256": "4869e5eca6e426891b8810becd1c08f157ddfc1c24b643e9be74379c31bfb94e",
+      "bytes": 105454
     }
   ],
   "output_xlsx": "Racice_2016_WC_Results.xlsx",
-  "output_xlsx_sha256": "e2efe1defea37885e462b3451344d6745722a24c5b2bca75cc225b4b82d8f43e",
+  "output_xlsx_sha256": "4869e5eca6e426891b8810becd1c08f157ddfc1c24b643e9be74379c31bfb94e",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -28179,7 +28242,7 @@
   "races_not_printed": [
     "race 115: not printed in the approved source(s); no rows (maintainer 2026-10-17 Q11)"
   ],
-  "updated_at": "2026-10-23T19:39:26Z",
+  "updated_at": "2026-12-17T09:20:33Z",
   "name_bound_check": {
     "completed": true,
     "profiles_checked": 417,
@@ -28678,5 +28741,51 @@
       ]
     }
   ],
-  "nation_change_log": []
+  "nation_change_log": [
+    {
+      "id": "97547",
+      "name": "Stuart BRISTOW",
+      "printed_team": "RSA",
+      "profile_noc": "GBR",
+      "kind": "maintainer_exception",
+      "rule": "Order 6 (issue #213)",
+      "printed": "BRISTOW Stuart",
+      "results_rows": [
+        59,
+        797,
+        1236
+      ],
+      "evidence": "Order 6: printed TEAM RSA kept; ICF record 97547 carries nationality GBR / federation GBR; the order notes 97547 is dated RSA 2014–2017 in scripts/backfill_countries.json (Brief N4 item 5). Logged as a maintainer exception (RU390 precedent, as RU449 cross-country binds).",
+      "at_utc": "2026-12-17T09:20:33Z"
+    }
+  ],
+  "ruled_binds": [
+    {
+      "rule": "Order 6 (race-sheets issue #213; his words in the issue body, 12 December 2026: \"Yes, place all three.\")",
+      "at_utc": "2026-12-17T09:20:33Z",
+      "seats": [
+        {
+          "results_row": 59,
+          "seat": "ICF_ID1",
+          "printed": "Stuart BRISTOW",
+          "id": "97547",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 797,
+          "seat": "ICF_ID1",
+          "printed": "Stuart BRISTOW",
+          "id": "97547",
+          "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)"
+        },
+        {
+          "results_row": 1236,
+          "seat": "ICF_ID1",
+          "printed": "Stuart BRISTOW",
+          "id": "97547",
+          "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)"
+        }
+      ]
+    }
+  ]
 }
