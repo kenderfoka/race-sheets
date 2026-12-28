@@ -10,7 +10,7 @@
   "dates": "2010-08-19/2010-08-22",
   "discipline": "sprint",
   "start_times": "mixed",
-  "generated_at_utc": "2026-12-17T09:19:28Z",
+  "generated_at_utc": "2026-12-28T13:26:27Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "2010 ICF Canoe Sprint World Championships Poznan, organiser results book (tools/n27/poz_old.py). Cells paired as for Poznan 2009; ranks checked against result order. Para races (301+) built with pre-2015 class spelling K1 (LTA/TA/A); combined 'V1 LTA,TA,A' races 50, 52, 54, 103, 105 not built (Q63); relays 208-219 not built (Q51). Printed ranks beside DSQ boats left empty, logged. Races 5, 6, 32 not printed (Q64).",
@@ -36548,11 +36548,32 @@
       "results_row": 1442,
       "seat": "ICF_ID1",
       "source_printed_name": "LAJOS GYOKOS",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LAJOS GYOKOS (HUN, M)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU567, RU327, RU449, RU484",
       "team": "HUN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LAJOS GYOKOS (HUN, M)"
+      "new_id": "126177",
+      "basis": "ordered",
+      "detail": "RU567, RU327 (his ruling of 20 December 2026: the Labs bind first); RU316, RU326 (lowest id of one athlete); RU449, RU484. His words of 16 December 2026: \"gyokos is Gyökös Lajos, used to race for Hungary, more recently for Turkey.\" Order: check message 20261228T122856Z-check on #192, relayed in t141u (2026-12-28). The results book (sha256 f8c73296 = manifest source) prints 347 GYOKOS LAJOS, HUN, rank 9, 21:07.750, in race 174, and prints GYOKOS nowhere else. 142950 is the same athlete (same name, birth date and gender in the ICF list; both PWW pages resolve to the same canonical profile PW-NVG7-2AGM); 126177 is the lowest id. PWW profile https://paddleworldwide.com/athlete/126177 (fetched 2026-12-28) shows Lajos GYOKOS, JPN, born 1980; its results are script-rendered and were not read. Printed TEAM HUN kept (nation_change_log). Seat: M SENIOR K1 5000 final A, 2010-08-21 18:27:00, race 174, lane None, rank 9. 126177 = Lajos GYOKOS (M, b. 1980-06-04, ICF nationality JPN/federation JPN). Sex rule: M boat, M athlete. Age on race day: 30. bind_seat('LAJOS GYOKOS', HUN, M, claimed 126177) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU567/RU327 (check message 20261228T122856Z-check on #192; t141u).",
+      "evidence": "RU567, RU327 (his ruling of 20 December 2026: the Labs bind first); RU316, RU326 (lowest id of one athlete); RU449, RU484. His words of 16 December 2026: \"gyokos is Gyökös Lajos, used to race for Hungary, more recently for Turkey.\" Order: check message 20261228T122856Z-check on #192, relayed in t141u (2026-12-28). The results book (sha256 f8c73296 = manifest source) prints 347 GYOKOS LAJOS, HUN, rank 9, 21:07.750, in race 174, and prints GYOKOS nowhere else. 142950 is the same athlete (same name, birth date and gender in the ICF list; both PWW pages resolve to the same canonical profile PW-NVG7-2AGM); 126177 is the lowest id. PWW profile https://paddleworldwide.com/athlete/126177 (fetched 2026-12-28) shows Lajos GYOKOS, JPN, born 1980; its results are script-rendered and were not read. Printed TEAM HUN kept (nation_change_log). Seat: M SENIOR K1 5000 final A, 2010-08-21 18:27:00, race 174, lane None, rank 9. 126177 = Lajos GYOKOS (M, b. 1980-06-04, ICF nationality JPN/federation JPN). Sex rule: M boat, M athlete. Age on race day: 30. bind_seat('LAJOS GYOKOS', HUN, M, claimed 126177) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU567/RU327 (check message 20261228T122856Z-check on #192; t141u).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1442,
+        "seat": "ICF_ID1",
+        "source_printed_name": "LAJOS GYOKOS",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LAJOS GYOKOS (HUN, M)",
+        "team": "HUN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for LAJOS GYOKOS (HUN, M)",
+        "superseded_by": "RU567/RU327 (check message 20261228T122856Z-check on #192; t141u)",
+        "superseded_at_utc": "2026-12-28T13:26:27Z"
+      }
     },
     {
       "results_row": 1443,
@@ -45420,7 +45441,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 329
+      "rows": 330
     }
   },
   "printed_field_counts": {
@@ -48444,12 +48465,12 @@
     {
       "kind": "xlsx",
       "name": "Poznan_2010_WCH_Results.xlsx",
-      "sha256": "aa44768949d905f25f464179c33c205e597a3d10fd71624e82c43a20a7721790",
-      "bytes": 132349
+      "sha256": "d7f4097286ca1523f87a769c92d4d76b1cbc6cc19ad5e9327d1cbf1e11cede1f",
+      "bytes": 132382
     }
   ],
   "output_xlsx": "Poznan_2010_WCH_Results.xlsx",
-  "output_xlsx_sha256": "aa44768949d905f25f464179c33c205e597a3d10fd71624e82c43a20a7721790",
+  "output_xlsx_sha256": "d7f4097286ca1523f87a769c92d4d76b1cbc6cc19ad5e9327d1cbf1e11cede1f",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -48524,7 +48545,7 @@
       }
     }
   },
-  "updated_at": "2026-12-17T09:19:28Z",
+  "updated_at": "2026-12-28T13:26:27Z",
   "appended_rows_log": [
     {
       "at": "2026-10-19T15:07:56+02:00",
@@ -48965,7 +48986,22 @@
       "at_utc": "2026-12-17T09:19:28Z"
     }
   ],
-  "nation_change_log": [],
+  "nation_change_log": [
+    {
+      "id": "126177",
+      "name": "Lajos GYOKOS",
+      "printed_team": "HUN",
+      "profile_noc": "JPN",
+      "kind": "maintainer_exception",
+      "rule": "RU567, RU327 (t141u)",
+      "printed": "LAJOS GYOKOS",
+      "results_rows": [
+        1442
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-12-28_t141u.md (check message 20261228T122856Z-check on #192): printed TEAM HUN kept; ICF record 126177 carries nationality JPN / federation JPN, and the PWW profile shows JPN. His words: \"gyokos is Gyökös Lajos, used to race for Hungary, more recently for Turkey.\" Logged as a maintainer exception (RU390 precedent, as the RU449 bind of 126177 on Moscow_2014_WCH).",
+      "at_utc": "2026-12-28T13:26:27Z"
+    }
+  ],
   "corrections_log": [
     {
       "results_row": 152,
@@ -54107,6 +54143,21 @@
       "RACE_NUMBER": "105",
       "GENDER": "W",
       "CATEGORY": "SENIOR"
+    }
+  ],
+  "ruled_binds": [
+    {
+      "rule": "RU567, RU327 (his ruling of 20 December 2026: the Labs bind first); RU316, RU326 (lowest id of one athlete); RU449, RU484. His words of 16 December 2026: \"gyokos is Gyökös Lajos, used to race for Hungary, more recently for Turkey.\" Order: check message 20261228T122856Z-check on #192, relayed in t141u (2026-12-28).",
+      "at_utc": "2026-12-28T13:26:27Z",
+      "seats": [
+        {
+          "results_row": 1442,
+          "seat": "ICF_ID1",
+          "printed": "LAJOS GYOKOS",
+          "id": "126177",
+          "basis": "ordered"
+        }
+      ]
     }
   ]
 }
