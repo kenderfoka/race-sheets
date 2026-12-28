@@ -10,7 +10,7 @@
   "dates": "2010-05-28/2010-05-30",
   "discipline": "sprint",
   "start_times": "mixed",
-  "generated_at_utc": "2026-12-17T09:18:42Z",
+  "generated_at_utc": "2026-12-28T13:26:26Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout). START_TIME = printed scheduled time (HH:MM:00). Names printed Given | Family in columns, kept as printed; one-column names split on the last token and logged. 5000 m: start numbers, no lanes.",
@@ -32481,12 +32481,12 @@
     {
       "kind": "xlsx",
       "name": "Szeged_2010_WC_Results.xlsx",
-      "sha256": "1bbe1dbc9bb75c0159719d383dc653316190a38ab699bdeb6b87647b0f7102dd",
-      "bytes": 99317
+      "sha256": "2990acc94969a9ff09a94e7adfbe00059a94816dc12298f54bea0aea45c975ea",
+      "bytes": 99318
     }
   ],
   "output_xlsx": "Szeged_2010_WC_Results.xlsx",
-  "output_xlsx_sha256": "1bbe1dbc9bb75c0159719d383dc653316190a38ab699bdeb6b87647b0f7102dd",
+  "output_xlsx_sha256": "2990acc94969a9ff09a94e7adfbe00059a94816dc12298f54bea0aea45c975ea",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -32504,7 +32504,7 @@
   },
   "check_diff_summaries": {
     "phases": "sheet_audit C on 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf)",
-    "start-times": "START_TIME = race start printed in 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf); sheet_audit A/B/D; RU492 (t139u): races 77-121 of 29 May carry the +30 min start ruled from his photos (ruled_start_times); sheet_audit A/B/D",
+    "start-times": "START_TIME = race start printed in 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf); sheet_audit A/B/D; RU492 (t139u): races 77-121 of 29 May carry the +30 min start ruled from his photos (ruled_start_times); sheet_audit A/B/D; RU490 (t141u): race 103 carries the start ruled from his photos, 10:59:00 (ruled_start_times); sheet_audit A/B/D",
     "crews": "crew size vs class on 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf)",
     "OBS": "DNS/DNF/DSQ verbatim from 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf)",
     "RANK vs official results": "RANK = rank column of 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf) (rank_oracle)",
@@ -32559,7 +32559,7 @@
       }
     }
   },
-  "updated_at": "2026-12-17T09:18:42Z",
+  "updated_at": "2026-12-28T13:26:26Z",
   "under14_log": {
     "rule": "PADDLETAGGER_CONTRACT.md Under-14 rule: the RU166 age rule of MAINTAINER_ANSWERS_2026-10-24 with RU168 rulings 3 and 8 (MAINTAINER_ANSWERS_2026-10-24b) and ruling 4 as amended (MAINTAINER_ANSWERS_2026-10-24c): an athlete under 14 on the meeting's first day, or born after it, never fits the age rule; such a sole candidate is kept only when its profile lists the meeting, otherwise the seat is no_icf_id with the candidate logged; surname-only prints never get the sole-candidate keep. This log records the seats whose earlier under-14 emptying is now decided by those rules; each seat cites its governing rule (MAINTAINER_ANSWERS_2026-10-25)",
     "first_day": "2010-05-28",
@@ -37528,12 +37528,19 @@
         "race": "103",
         "START_DATE": "2010-05-29",
         "was": "10:30:00",
-        "START_TIME": "11:00:00",
+        "START_TIME": "10:59:00",
         "rows": "RESULTS 795-803",
         "rows_retimed": 9,
         "event": "M SENIOR K1 200 semifinal 1",
-        "ruling": "RU447 under RU492",
-        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+        "ruling": "RU447 under RU490",
+        "evidence": "RU490 (extends RU447): the control session set the start from the earliest photo it confirms shows race 103 under way: 20100529-00492, 10:59:44, and 20100529-00493, 10:59:46 (check message 20261228T122856Z-check on #196, relayed in t141u 2026-12-28). Was 11:00:00 (RU492, t139u), which was the printed 10:30:00 +30 min. Answers findings finding-0a205180ac, finding-163f643890, finding-93a62d1380, finding-c56f2a9472.",
+        "previous_t139u": "11:00:00",
+        "photos": "20100529-00492 (10:59:44, Cox GBR, at full sprint between the buoys); 20100529-00493 (10:59:46, Willows CAN, sprinting, the umpire boat behind)",
+        "superseded": {
+          "START_TIME": "11:00:00",
+          "ruling": "RU447 under RU492",
+          "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+        }
       },
       {
         "race": "104",
@@ -37735,7 +37742,14 @@
       }
     ],
     "at_utc": "2026-12-17T09:18:42Z",
-    "note_race_121": "Comment 7355748330: 'Under RU490, race 121 may be set to 12:11 rather than 12:12, his photos showing it under way then.' Left at RU492's 12:12:00 (not ordered in t139u)."
+    "note_race_121": "Comment 7355748330: 'Under RU490, race 121 may be set to 12:11 rather than 12:12, his photos showing it under way then.' Left at RU492's 12:12:00 (not ordered in t139u).",
+    "updates": [
+      {
+        "at_utc": "2026-12-28T13:26:26Z",
+        "ruling": "RU447, RU490 (check message 20261228T122856Z-check on #196; t141u 2026-12-28)",
+        "text": "RU490: race 103 11:00:00 -> 10:59:00 (earliest photo showing the race under way, 20100529-00492 at 10:59:44); every other race unchanged."
+      }
+    ]
   },
   "scheduled_races": [
     {
