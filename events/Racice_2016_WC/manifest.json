@@ -10,7 +10,7 @@
   "dates": "2016-05-27/2016-05-29",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-23T19:39:26Z",
+  "generated_at_utc": "2026-12-28T13:26:21Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Racice 2016 results book (ICF-hosted PDF; RANK / LANE / SURNAME Given / COUNTRY / TIME; surnames with lowercase accent glyphs upper-cased, case_log) prints the scheduled race start to the minute (written HH:MM:00); no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule). OQ/para races in the same book are kept (one key).",
@@ -9611,11 +9611,32 @@
       "results_row": 59,
       "seat": "ICF_ID1",
       "source_printed_name": "Stuart BRISTOW",
-      "action": "no_icf_id",
-      "source": "given_family_unique",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "Order 6",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)"
+      "new_id": "97547",
+      "basis": "ordered",
+      "detail": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 59 ICF_ID1, M SENIOR K1 1000 heat 5, 2016-05-27, lane 5; printed 'Stuart BRISTOW', TEAM RSA; basis: ordered. 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "evidence": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 59 ICF_ID1, M SENIOR K1 1000 heat 5, 2016-05-27, lane 5; printed 'Stuart BRISTOW', TEAM RSA; basis: ordered. 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "icf_list": "bence 2026-12-17T09:20:07Z sha256 07c9ea6e (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 59,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Stuart BRISTOW",
+        "action": "no_icf_id",
+        "source": "given_family_unique",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "superseded_by": "Order 6 (issue #213)",
+        "superseded_at_utc": "2026-12-17T09:20:33Z"
+      }
     },
     {
       "results_row": 60,
@@ -9961,11 +9982,32 @@
       "results_row": 94,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-4147821011 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K2 500 heat 1, 2016-05-27 10:00:00, race 13, lane 8, rank 1. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-4147821011 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K2 500 heat 1, 2016-05-27 10:00:00, race 13, lane 8, rank 1. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 94,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 94,
@@ -10163,11 +10205,32 @@
       "results_row": 104,
       "seat": "ICF_ID1",
       "source_printed_name": "Milica STAROVIC",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "SRB",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)"
+      "new_id": "42302",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-533dec582d (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K2 500 heat 2, 2016-05-27 10:06:00, race 14, lane 3, rank 2. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-533dec582d (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K2 500 heat 2, 2016-05-27 10:06:00, race 14, lane 3, rank 2. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 104,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Milica STAROVIC",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "team": "SRB",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 104,
@@ -10335,11 +10398,32 @@
       "results_row": 112,
       "seat": "ICF_ID2",
       "source_printed_name": "Alyce BURNETT",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)"
+      "new_id": "45842",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-febec40834 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K2 500 heat 3, 2016-05-27 10:12:00, race 15, lane 7, rank 2. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-febec40834 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K2 500 heat 3, 2016-05-27 10:12:00, race 15, lane 7, rank 2. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 112,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Alyce BURNETT",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "team": "AUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 113,
@@ -11187,11 +11271,32 @@
       "results_row": 165,
       "seat": "ICF_ID1",
       "source_printed_name": "Alyce BURNETT",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)"
+      "new_id": "45842",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K1 200 heat 3, 2016-05-27 10:55:00, race 21, lane 2, rank 4. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K1 200 heat 3, 2016-05-27 10:55:00, race 21, lane 2, rank 4. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 165,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Alyce BURNETT",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "team": "AUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 166,
@@ -11528,11 +11633,32 @@
       "results_row": 199,
       "seat": "ICF_ID1",
       "source_printed_name": "Jana JEŽOVÁ",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)"
+      "new_id": "42362",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C1 200 heat 2, 2016-05-27 11:15:00, race 25, lane 8, rank 4. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C1 200 heat 2, 2016-05-27 11:15:00, race 25, lane 8, rank 4. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 199,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jana JEŽOVÁ",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "team": "CZE",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 200,
@@ -13293,21 +13419,63 @@
       "results_row": 324,
       "seat": "ICF_ID2",
       "source_printed_name": "Alyce BURNETT",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)"
+      "new_id": "45842",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-a8c44ca0a2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K2 500 semifinal 2, 2016-05-27 15:08:00, race 41, lane 4, rank 1. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-a8c44ca0a2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K2 500 semifinal 2, 2016-05-27 15:08:00, race 41, lane 4, rank 1. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 324,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Alyce BURNETT",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "team": "AUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 325,
       "seat": "ICF_ID1",
       "source_printed_name": "Milica STAROVIC",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "SRB",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)"
+      "new_id": "42302",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-2f102c1db5 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K2 500 semifinal 2, 2016-05-27 15:08:00, race 41, lane 5, rank 2. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-2f102c1db5 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K2 500 semifinal 2, 2016-05-27 15:08:00, race 41, lane 5, rank 2. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 325,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Milica STAROVIC",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "team": "SRB",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 325,
@@ -13885,11 +14053,32 @@
       "results_row": 356,
       "seat": "ICF_ID1",
       "source_printed_name": "Alyce BURNETT",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)"
+      "new_id": "45842",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K1 200 semifinal 1, 2016-05-27 15:35:00, race 44, lane 7, rank 5. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K1 200 semifinal 1, 2016-05-27 15:35:00, race 44, lane 7, rank 5. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 356,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Alyce BURNETT",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "team": "AUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 357,
@@ -14205,11 +14394,32 @@
       "results_row": 388,
       "seat": "ICF_ID1",
       "source_printed_name": "Jana JEŽOVÁ",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)"
+      "new_id": "42362",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C1 200 semifinal 1, 2016-05-27 15:55:00, race 48, lane 4, rank 1. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C1 200 semifinal 1, 2016-05-27 15:55:00, race 48, lane 4, rank 1. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 388,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jana JEŽOVÁ",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "team": "CZE",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 389,
@@ -15562,11 +15772,32 @@
       "results_row": 478,
       "seat": "ICF_ID1",
       "source_printed_name": "Alyce BURNETT",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)"
+      "new_id": "45842",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K1 200 final C, 2016-05-28 10:35:00, race 59, lane 5, rank 1. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K1 200 final C, 2016-05-28 10:35:00, race 59, lane 5, rank 1. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 478,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Alyce BURNETT",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "team": "AUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 479,
@@ -16514,11 +16745,32 @@
       "results_row": 555,
       "seat": "ICF_ID1",
       "source_printed_name": "Jana JEŽOVÁ",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)"
+      "new_id": "42362",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C1 200 final A, 2016-05-28 11:41:00, race 67, lane 8, rank 6. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C1 200 final A, 2016-05-28 11:41:00, race 67, lane 8, rank 6. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 555,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jana JEŽOVÁ",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "team": "CZE",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 556,
@@ -16574,11 +16826,32 @@
       "results_row": 560,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-8d31d63076 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K2 500 final A, 2016-05-28 11:54:00, race 68, lane 5, rank 2. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-8d31d63076 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K2 500 final A, 2016-05-28 11:54:00, race 68, lane 5, rank 2. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 560,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 560,
@@ -16666,21 +16939,63 @@
       "results_row": 564,
       "seat": "ICF_ID2",
       "source_printed_name": "Alyce BURNETT",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "AUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)"
+      "new_id": "45842",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-1a17d4c3e2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K2 500 final A, 2016-05-28 11:54:00, race 68, lane 7, rank 6. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'burnett alyce' (RU312) to 45842 and lists BURNETT Alyce as the former name of 45842 Alyce WOOD (AUS, W, born 1992-08-11). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-1a17d4c3e2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under AUS on every seat bound here. PWW profile https://paddleworldwide.com/athlete/45842 (fetched 2026-12-28) shows Alyce WOOD, AUS, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K2 500 final A, 2016-05-28 11:54:00, race 68, lane 7, rank 6. 45842 = Alyce WOOD (W, b. 1992-08-11, ICF nationality AUS/federation AUS). Sex rule: W boat, W athlete. Age on race day: 23. bind_seat('Alyce BURNETT', AUS, W, claimed 45842) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 564,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Alyce BURNETT",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "team": "AUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alyce BURNETT (AUS, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 565,
       "seat": "ICF_ID1",
       "source_printed_name": "Milica STAROVIC",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "SRB",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)"
+      "new_id": "42302",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-ad83ff3bd8 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K2 500 final A, 2016-05-28 11:54:00, race 68, lane 2, rank 7. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-ad83ff3bd8 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K2 500 final A, 2016-05-28 11:54:00, race 68, lane 2, rank 7. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 565,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Milica STAROVIC",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "team": "SRB",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 565,
@@ -18508,11 +18823,32 @@
       "results_row": 716,
       "seat": "ICF_ID1",
       "source_printed_name": "Milica STAROVIC",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "SRB",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)"
+      "new_id": "42302",
+      "basis": "single-boat seat named in 20261218T102607Z-check",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K1 500 heat 5, 2016-05-28 15:22:00, race 86, lane 6, rank None, DNS. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'starovic milica' (RU205) to 42302 and lists STAROVIC Milica as the former name of 42302 Milica NOVAKOVIC (SRB, W, born 1988-05-19). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); single-boat seat named in the check's message 20261218T102607Z-check (comment 7837630060). The results book (sha256 e871cccd = manifest source) prints this athlete under SRB on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42302 (fetched 2026-12-28) shows Milica NOVAKOVIC, SRB, born 1988; its results are script-rendered and were not read. Seat: W SENIOR K1 500 heat 5, 2016-05-28 15:22:00, race 86, lane 6, rank None, DNS. 42302 = Milica NOVAKOVIC (W, b. 1988-05-19, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Milica STAROVIC', SRB, W, claimed 42302) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 716,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Milica STAROVIC",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "team": "SRB",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Milica STAROVIC (SRB, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 717,
@@ -19532,11 +19868,32 @@
       "results_row": 754,
       "seat": "ICF_ID2",
       "source_printed_name": "Caitlin RYAN",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "NZL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)"
+      "new_id": "51824",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'ryan caitlin' (RU312) to 51824 and lists RYAN Caitlin as the former name of 51824 Caitlin REGAL (NZL, W, born 1992-02-09). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-f963c7c01c (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under NZL on every seat bound here. PWW profile https://paddleworldwide.com/athlete/51824 (fetched 2026-12-28) shows Caitlin REGAL, NZL, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K4 500 heat 1, 2016-05-28 16:15:00, race 92, lane 6, rank 2. 51824 = Caitlin REGAL (W, b. 1992-02-09, ICF nationality NZL/federation NZL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Caitlin RYAN', NZL, W, claimed 51824) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'ryan caitlin' (RU312) to 51824 and lists RYAN Caitlin as the former name of 51824 Caitlin REGAL (NZL, W, born 1992-02-09). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-f963c7c01c (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under NZL on every seat bound here. PWW profile https://paddleworldwide.com/athlete/51824 (fetched 2026-12-28) shows Caitlin REGAL, NZL, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K4 500 heat 1, 2016-05-28 16:15:00, race 92, lane 6, rank 2. 51824 = Caitlin REGAL (W, b. 1992-02-09, ICF nationality NZL/federation NZL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Caitlin RYAN', NZL, W, claimed 51824) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 754,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Caitlin RYAN",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)",
+        "team": "NZL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 754,
@@ -19562,11 +19919,32 @@
       "results_row": 755,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-84cdf570f2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 500 heat 1, 2016-05-28 16:15:00, race 92, lane 2, rank 3. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-84cdf570f2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 500 heat 1, 2016-05-28 16:15:00, race 92, lane 2, rank 3. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 755,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 755,
@@ -20290,11 +20668,32 @@
       "results_row": 797,
       "seat": "ICF_ID1",
       "source_printed_name": "Stuart BRISTOW",
-      "action": "no_icf_id",
-      "source": "given_family_unique",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "Order 6",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)"
+      "new_id": "97547",
+      "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)",
+      "detail": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 797 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "evidence": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 797 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "icf_list": "bence 2026-12-17T09:20:07Z sha256 07c9ea6e (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 797,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Stuart BRISTOW",
+        "action": "no_icf_id",
+        "source": "given_family_unique",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "superseded_by": "Order 6 (issue #213)",
+        "superseded_at_utc": "2026-12-17T09:20:33Z"
+      }
     },
     {
       "results_row": 798,
@@ -24171,11 +24570,32 @@
       "results_row": 1122,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-92cb0c68b2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 500 final A, 2016-05-29 10:24:00, race 136, lane 7, rank 1. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-92cb0c68b2 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 500 final A, 2016-05-29 10:24:00, race 136, lane 7, rank 1. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1122,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 1122,
@@ -24261,11 +24681,32 @@
       "results_row": 1124,
       "seat": "ICF_ID2",
       "source_printed_name": "Caitlin RYAN",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "NZL",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)"
+      "new_id": "51824",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'ryan caitlin' (RU312) to 51824 and lists RYAN Caitlin as the former name of 51824 Caitlin REGAL (NZL, W, born 1992-02-09). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-1da9a98a91 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under NZL on every seat bound here. PWW profile https://paddleworldwide.com/athlete/51824 (fetched 2026-12-28) shows Caitlin REGAL, NZL, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K4 500 final A, 2016-05-29 10:24:00, race 136, lane 3, rank 3. 51824 = Caitlin REGAL (W, b. 1992-02-09, ICF nationality NZL/federation NZL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Caitlin RYAN', NZL, W, claimed 51824) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'ryan caitlin' (RU312) to 51824 and lists RYAN Caitlin as the former name of 51824 Caitlin REGAL (NZL, W, born 1992-02-09). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-1da9a98a91 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under NZL on every seat bound here. PWW profile https://paddleworldwide.com/athlete/51824 (fetched 2026-12-28) shows Caitlin REGAL, NZL, born 1992; its results are script-rendered and were not read. Seat: W SENIOR K4 500 final A, 2016-05-29 10:24:00, race 136, lane 3, rank 3. 51824 = Caitlin REGAL (W, b. 1992-02-09, ICF nationality NZL/federation NZL). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Caitlin RYAN', NZL, W, claimed 51824) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1124,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Caitlin RYAN",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)",
+        "team": "NZL",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Caitlin RYAN (NZL, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 1124,
@@ -24962,11 +25403,32 @@
       "results_row": 1155,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-f77135fe89 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 200 heat 2, 2016-05-29 11:30:00, race 140, lane 3, rank 2. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-f77135fe89 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 200 heat 2, 2016-05-29 11:30:00, race 140, lane 3, rank 2. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1155,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 1155,
@@ -26123,11 +26585,32 @@
       "results_row": 1185,
       "seat": "ICF_ID1",
       "source_printed_name": "Jana JEŽOVÁ",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)"
+      "new_id": "42362",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-932f26b835 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C2 500 final A, 2016-05-29 14:30:00, race 145, lane 6, rank 3. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'jezova jana' (RU355) to 42362 and lists JEZOVA Jana as the former name of 42362 Jana ZETEK (CZE, W, born 1991-01-22). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-932f26b835 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under CZE on every seat bound here. PWW profile https://paddleworldwide.com/athlete/42362 (fetched 2026-12-28) shows Jana ZETEK, CZE, born 1991; its results are script-rendered and were not read. Seat: W SENIOR C2 500 final A, 2016-05-29 14:30:00, race 145, lane 6, rank 3. 42362 = Jana ZETEK (W, b. 1991-01-22, ICF nationality CZE/federation CZE). Sex rule: W boat, W athlete. Age on race day: 25. bind_seat('Jana JEŽOVÁ', CZE, W, claimed 42362) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1185,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jana JEŽOVÁ",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "team": "CZE",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 1185,
@@ -26389,11 +26872,32 @@
       "results_row": 1193,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "empty crew seat of the history check findings (RU314), name-file bind under RU346",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-0c8034da87 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 200 final A, 2016-05-29 14:40:00, race 147, lane 6, rank 2. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling; any seat, single boats included): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'weber franziska' (RU312) to 35734 and lists WEBER Franziska as the former name of 35734 Franziska JOHN (GER, W, born 1989-05-24). Order: check message 20261218T102607Z-check on #220, relayed in t141u (2026-12-28) and confirmed for all 22 seats (15 crew + 7 single-boat) in t142u (2026-12-28); history check finding-0c8034da87 (comment 7803987472, RU314 empty crew seat). The results book (sha256 e871cccd = manifest source) prints this athlete under GER on every seat bound here. PWW profile https://paddleworldwide.com/athlete/35734 (fetched 2026-12-28) shows Franziska JOHN, GER, born 1989; its results are script-rendered and were not read. Seat: W SENIOR K4 200 final A, 2016-05-29 14:40:00, race 147, lane 6, rank 2. 35734 = Franziska JOHN (W, b. 1989-05-24, ICF nationality GER/federation GER). Sex rule: W boat, W athlete. Age on race day: 27. bind_seat('Franziska WEBER', GER, W, claimed 35734) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046).",
+      "icf_list": "bence 2026-12-12T22:13:36Z sha256 07c9ea6eabcc (28965 records; same-day refresh waived under t142u)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1193,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-28T13:26:21Z"
+      }
     },
     {
       "results_row": 1193,
@@ -27716,11 +28220,32 @@
       "results_row": 1236,
       "seat": "ICF_ID1",
       "source_printed_name": "Stuart BRISTOW",
-      "action": "no_icf_id",
-      "source": "given_family_unique",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "Order 6",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)"
+      "new_id": "97547",
+      "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)",
+      "detail": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 1236 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "evidence": "Order 6 (race-sheets issue #213, kind order, bind item; rulings: none). His words in the order issue body (12 December 2026): \"The blank seat of the South African junior men's K2, bib 125 (beside Leroux), is BRISTOW Stuart, 97547; seat him in the South African boats of 2016 and 2017 too where his seat is blank.\" — \"Yes, place all three.\" (97547 is dated RSA 2014–2017 in scripts/backfill_countries.json, Brief N4 item 5.) Seat: row 1236 ICF_ID1, same printed name Stuart BRISTOW, RSA, blank seat; printed 'Stuart BRISTOW', TEAM RSA; basis: same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting). 97547 = Stuart BRISTOW (M, b. 1996-04-18, ICF nationality GBR / federation GBR). ICF athlete list (bence) fetched 2026-12-17T09:20:07Z (sha256 07c9ea6e..., 28965 records): 97547 BRISTOW Stuart, M, born 1996-04-18, nationality GBR / federation GBR; the only ICF record with family name BRISTOW and given name Stuart. paddleworldwide.com/athlete/97547 (fetched 2026-12-17): 'Stuart BRISTOW', GREAT BRITAIN GBR, born 1996, Canoe Sprint, Canoe Marathon. Sex rule: M boat, M athlete. Age in the competition year: 20. bind_seat('Stuart BRISTOW', RSA, M, claimed 97547) -> empty (name-check failed on NOC: profile GBR, printed RSA); name tokens match exactly; bound by the order. Printed TEAM RSA kept; cross-country bind logged in nation_change_log as a maintainer exception (RU390/RU449 precedent).",
+      "icf_list": "bence 2026-12-17T09:20:07Z sha256 07c9ea6e (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1236,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Stuart BRISTOW",
+        "action": "no_icf_id",
+        "source": "given_family_unique",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Stuart BRISTOW (RSA, M)",
+        "superseded_by": "Order 6 (issue #213)",
+        "superseded_at_utc": "2026-12-17T09:20:33Z"
+      }
     },
     {
       "results_row": 1237,
@@ -27923,7 +28448,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 417
+      "rows": 423
     }
   },
   "case_log": [
@@ -28145,12 +28670,12 @@
     {
       "kind": "xlsx",
       "name": "Racice_2016_WC_Results.xlsx",
-      "sha256": "e2efe1defea37885e462b3451344d6745722a24c5b2bca75cc225b4b82d8f43e",
-      "bytes": 105405
+      "sha256": "42e48b1195c21f504df2104fb724086c2f06980664515d02b1b2374aeb2f214a",
+      "bytes": 105755
     }
   ],
   "output_xlsx": "Racice_2016_WC_Results.xlsx",
-  "output_xlsx_sha256": "e2efe1defea37885e462b3451344d6745722a24c5b2bca75cc225b4b82d8f43e",
+  "output_xlsx_sha256": "42e48b1195c21f504df2104fb724086c2f06980664515d02b1b2374aeb2f214a",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -28179,7 +28704,7 @@
   "races_not_printed": [
     "race 115: not printed in the approved source(s); no rows (maintainer 2026-10-17 Q11)"
   ],
-  "updated_at": "2026-10-23T19:39:26Z",
+  "updated_at": "2026-12-28T13:26:21Z",
   "name_bound_check": {
     "completed": true,
     "profiles_checked": 417,
@@ -28254,6 +28779,83 @@
       "rule": "name_change",
       "evidence": "profile lists 2016 ICF CANOE SPRINT WORLD CUP 2 / K1 Women 500m",
       "was": "no_icf_id"
+    },
+    {
+      "icf_id": "35734",
+      "printed": "Franziska WEBER",
+      "icf_name": "Franziska JOHN",
+      "rule": "name_change",
+      "results_rows": [
+        94,
+        560,
+        755,
+        1122,
+        1155,
+        1193
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-12-28_t141u.md (check message 20261218T102607Z-check on #220): RU346: race-desk legacy/paddletagger/names.json @ 07a8046 keyword 'weber franziska' (RU312) and former_names list 'WEBER Franziska' as a name of 35734 Franziska JOHN; seats bound from the name file",
+      "was": "no_icf_id",
+      "at_utc": "2026-12-28T13:26:21Z"
+    },
+    {
+      "icf_id": "42302",
+      "printed": "Milica STAROVIC",
+      "icf_name": "Milica NOVAKOVIC",
+      "rule": "name_change",
+      "results_rows": [
+        104,
+        325,
+        565,
+        716
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-12-28_t141u.md (check message 20261218T102607Z-check on #220): RU346: race-desk legacy/paddletagger/names.json @ 07a8046 keyword 'starovic milica' (RU205) and former_names list 'STAROVIC Milica' as a name of 42302 Milica NOVAKOVIC; seats bound from the name file",
+      "was": "no_icf_id",
+      "at_utc": "2026-12-28T13:26:21Z"
+    },
+    {
+      "icf_id": "45842",
+      "printed": "Alyce BURNETT",
+      "icf_name": "Alyce WOOD",
+      "rule": "name_change",
+      "results_rows": [
+        112,
+        165,
+        324,
+        356,
+        478,
+        564
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-12-28_t141u.md (check message 20261218T102607Z-check on #220): RU346: race-desk legacy/paddletagger/names.json @ 07a8046 keyword 'burnett alyce' (RU312) and former_names list 'BURNETT Alyce' as a name of 45842 Alyce WOOD; seats bound from the name file",
+      "was": "no_icf_id",
+      "at_utc": "2026-12-28T13:26:21Z"
+    },
+    {
+      "icf_id": "51824",
+      "printed": "Caitlin RYAN",
+      "icf_name": "Caitlin REGAL",
+      "rule": "name_change",
+      "results_rows": [
+        754,
+        1124
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-12-28_t141u.md (check message 20261218T102607Z-check on #220): RU346: race-desk legacy/paddletagger/names.json @ 07a8046 keyword 'ryan caitlin' (RU312) and former_names list 'RYAN Caitlin' as a name of 51824 Caitlin REGAL; seats bound from the name file",
+      "was": "no_icf_id",
+      "at_utc": "2026-12-28T13:26:21Z"
+    },
+    {
+      "icf_id": "42362",
+      "printed": "Jana JEŽOVÁ",
+      "icf_name": "Jana ZETEK",
+      "rule": "name_change",
+      "results_rows": [
+        199,
+        388,
+        555,
+        1185
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-12-28_t141u.md (check message 20261218T102607Z-check on #220): RU346: race-desk legacy/paddletagger/names.json @ 07a8046 keyword 'jezova jana' (RU355) and former_names list 'JEZOVA Jana' as a name of 42362 Jana ZETEK; seats bound from the name file",
+      "was": "no_icf_id",
+      "at_utc": "2026-12-28T13:26:21Z"
     }
   ],
   "boats_restored_log": [
@@ -28678,5 +29280,51 @@
       ]
     }
   ],
-  "nation_change_log": []
+  "nation_change_log": [
+    {
+      "id": "97547",
+      "name": "Stuart BRISTOW",
+      "printed_team": "RSA",
+      "profile_noc": "GBR",
+      "kind": "maintainer_exception",
+      "rule": "Order 6 (issue #213)",
+      "printed": "BRISTOW Stuart",
+      "results_rows": [
+        59,
+        797,
+        1236
+      ],
+      "evidence": "Order 6: printed TEAM RSA kept; ICF record 97547 carries nationality GBR / federation GBR; the order notes 97547 is dated RSA 2014–2017 in scripts/backfill_countries.json (Brief N4 item 5). Logged as a maintainer exception (RU390 precedent, as RU449 cross-country binds).",
+      "at_utc": "2026-12-17T09:20:33Z"
+    }
+  ],
+  "ruled_binds": [
+    {
+      "rule": "Order 6 (race-sheets issue #213; his words in the issue body, 12 December 2026: \"Yes, place all three.\")",
+      "at_utc": "2026-12-17T09:20:33Z",
+      "seats": [
+        {
+          "results_row": 59,
+          "seat": "ICF_ID1",
+          "printed": "Stuart BRISTOW",
+          "id": "97547",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 797,
+          "seat": "ICF_ID1",
+          "printed": "Stuart BRISTOW",
+          "id": "97547",
+          "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)"
+        },
+        {
+          "results_row": 1236,
+          "seat": "ICF_ID1",
+          "printed": "Stuart BRISTOW",
+          "id": "97547",
+          "basis": "same-meeting bind (Gate 4: same printed name + TEAM RSA across the meeting)"
+        }
+      ]
+    }
+  ]
 }
