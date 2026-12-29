@@ -10,8 +10,8 @@
   "dates": "2014-05-16/2014-05-18",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-11-16T21:51:24Z",
-  "grade": "FAIL",
+  "generated_at_utc": "2026-12-29T12:26:56Z",
+  "grade": "USABLE",
   "gaps": [
     "icf_ids_incomplete"
   ],
@@ -30223,14 +30223,14 @@
     {
       "kind": "xlsx",
       "name": "Racice_2014_WC_Results.xlsx",
-      "sha256": "c6d379e64ee6c6b99cb17606d6a6e254d26c131530aa230b14dd38a9b6b7decf",
-      "bytes": 105383
+      "sha256": "380ef57c613d17b3759de5ece5ce7881f25c36f75d519048d8ad9c22552b3ba3",
+      "bytes": 105606
     }
   ],
   "output_xlsx": "Racice_2014_WC_Results.xlsx",
-  "output_xlsx_sha256": "c6d379e64ee6c6b99cb17606d6a6e254d26c131530aa230b14dd38a9b6b7decf",
+  "output_xlsx_sha256": "380ef57c613d17b3759de5ece5ce7881f25c36f75d519048d8ad9c22552b3ba3",
   "checks": {
-    "start-times": "fail: A 82 rows without START_DATE/START_TIME",
+    "start-times": "pass",
     "phases": "pass",
     "crews": "pass",
     "OBS": "pass",
@@ -30240,13 +30240,10 @@
     "fixtures": "pass"
   },
   "audit": {
-    "fails": [
-      "A 82 rows without START_DATE/START_TIME"
-    ],
-    "nfails": 1,
+    "fails": [],
+    "nfails": 0,
     "warns": []
   },
-  "reason_code": "AUDITOR_FAIL",
   "check_diff_summaries": {
     "phases": "sheet_audit C on 2014 ICF Canoe Sprint World Cup Račice official results book (https://cdn.paddleworldwide.com/media/results_wc2014_racice.pdf)",
     "start-times": "START_TIME = race start printed in 2014 ICF Canoe Sprint World Cup Račice official results book (https://cdn.paddleworldwide.com/media/results_wc2014_racice.pdf); sheet_audit A/B/D",
@@ -30268,7 +30265,7 @@
     "persons_dropped": 0,
     "olympic": false
   },
-  "updated_at": "2026-11-18T23:14:05Z",
+  "updated_at": "2026-12-29T12:26:56Z",
   "races_not_built": [
     {
       "race": 80,
@@ -31666,5 +31663,58 @@
         "note": "PERSONS +4 rows with the printed names (RU330 practice)"
       }
     ]
-  }
+  },
+  "heat_times": [
+    {
+      "race": "161",
+      "unit": "M SENIOR C1 5000 final A",
+      "date": "2014-05-18",
+      "heat_time": "14:16:00",
+      "source": "his photos",
+      "first_photo": "20140518-01001_Racice.jpg",
+      "photos": [
+        "20140518-01001_Racice.jpg"
+      ],
+      "ruling": "Order 24 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "1281-1300",
+      "was": null,
+      "order": "orders/237/issue.md",
+      "first_photo_time": "14:16:19",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    },
+    {
+      "race": "162",
+      "unit": "W SENIOR K1 5000 final A",
+      "date": "2014-05-18",
+      "heat_time": "14:46:00",
+      "source": "his photos",
+      "first_photo": "20140518-01037_Racice.jpg",
+      "photos": [
+        "20140518-01037_Racice.jpg"
+      ],
+      "ruling": "Order 24 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "1301-1320",
+      "was": null,
+      "order": "orders/237/issue.md",
+      "first_photo_time": "14:46:10",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    },
+    {
+      "race": "163",
+      "unit": "M SENIOR K1 5000 final A",
+      "date": "2014-05-18",
+      "heat_time": "15:14:00",
+      "source": "his photos",
+      "first_photo": "20140518-01058_Racice.jpg",
+      "photos": [
+        "20140518-01058_Racice.jpg"
+      ],
+      "ruling": "Order 24 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "1321-1362",
+      "was": null,
+      "order": "orders/237/issue.md",
+      "first_photo_time": "15:14:03",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    }
+  ]
 }
