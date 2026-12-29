@@ -9,8 +9,8 @@
   "kind": "WC",
   "dates": "2010-05-28/2010-05-30",
   "discipline": "sprint",
-  "start_times": "scheduled",
-  "generated_at_utc": "2026-10-31T10:42:15Z",
+  "start_times": "mixed",
+  "generated_at_utc": "2026-12-28T13:26:26Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout). START_TIME = printed scheduled time (HH:MM:00). Names printed Given | Family in columns, kept as printed; one-column names split on the last token and logged. 5000 m: start numbers, no lanes.",
@@ -9874,11 +9874,32 @@
       "results_row": 2,
       "seat": "ICF_ID4",
       "source_printed_name": "Dalma Benedek",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "HUN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)"
+      "new_id": "42189",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K4 W 500 heat/final A, K2 W 1000 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K4 W 500 heat/final A, K2 W 1000 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 2,
+        "seat": "ICF_ID4",
+        "source_printed_name": "Dalma Benedek",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "team": "HUN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 3,
@@ -10189,11 +10210,31 @@
       "results_row": 10,
       "seat": "ICF_ID2",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'van tonder esti' (RU155) to 42517 and lists VAN TONDER Esti as the ICF's former name of 42517 Esti OLIVIER (RSA, W, born 1992-12-10). Order: comment 7355748330 on #196 (findings finding-684df49744, finding-c18eb4f519), confirmed in t139u (2026-12-17). PWW profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-17) shows Esti OLIVIER, RSA, born 1992; it lists only 2026 competitions. 42517 = Esti OLIVIER (W, b. 1992-12-10, ICF nationality RSA/federation RSA). Sex rule: W boat, W athlete. Age on race day: 17. bind_seat('Esti Van Tonder', RSA, W, claimed 42517) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'van tonder esti' (RU155) to 42517 and lists VAN TONDER Esti as the ICF's former name of 42517 Esti OLIVIER (RSA, W, born 1992-12-10). Order: comment 7355748330 on #196 (findings finding-684df49744, finding-c18eb4f519), confirmed in t139u (2026-12-17). PWW profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-17) shows Esti OLIVIER, RSA, born 1992; it lists only 2026 competitions. 42517 = Esti OLIVIER (W, b. 1992-12-10, ICF nationality RSA/federation RSA). Sex rule: W boat, W athlete. Age on race day: 17. bind_seat('Esti Van Tonder', RSA, W, claimed 42517) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family).",
+      "icf_list": "bence 2026-12-17T09:17:28Z sha256 4e85068ad345 (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 10,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Esti Van Tonder",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-17T09:18:42Z"
+      }
     },
     {
       "results_row": 10,
@@ -12305,11 +12346,32 @@
       "results_row": 141,
       "seat": "ICF_ID2",
       "source_printed_name": "Dalma Benedek",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "HUN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)"
+      "new_id": "42189",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K4 W 500 heat/final A, K2 W 1000 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K4 W 500 heat/final A, K2 W 1000 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 141,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Dalma Benedek",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "team": "HUN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 142,
@@ -12365,11 +12427,32 @@
       "results_row": 144,
       "seat": "ICF_ID2",
       "source_printed_name": "Kathleen Fraser",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "CAN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)"
+      "new_id": "42456",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K2 W 1000 heat, semifinal, final A (with Jillian D'Alessio). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K2 W 1000 heat, semifinal, final A (with Jillian D'Alessio). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 144,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Kathleen Fraser",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "team": "CAN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 145,
@@ -14778,11 +14861,32 @@
       "results_row": 266,
       "seat": "ICF_ID2",
       "source_printed_name": "Kathleen Fraser",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "CAN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)"
+      "new_id": "42456",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K2 W 1000 heat, semifinal, final A (with Jillian D'Alessio). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K2 W 1000 heat, semifinal, final A (with Jillian D'Alessio). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 266,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Kathleen Fraser",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "team": "CAN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 267,
@@ -16398,11 +16502,31 @@
       "results_row": 361,
       "seat": "ICF_ID1",
       "source_printed_name": "Esti Van Tonder",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+      "action": "corrected",
+      "source": "name file (RU346); ICF athlete list (bence)",
+      "ruling": "RU346",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)"
+      "new_id": "42517",
+      "detail": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'van tonder esti' (RU155) to 42517 and lists VAN TONDER Esti as the ICF's former name of 42517 Esti OLIVIER (RSA, W, born 1992-12-10). Order: comment 7355748330 on #196 (findings finding-684df49744, finding-c18eb4f519), confirmed in t139u (2026-12-17). PWW profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-17) shows Esti OLIVIER, RSA, born 1992; it lists only 2026 competitions. 42517 = Esti OLIVIER (W, b. 1992-12-10, ICF nationality RSA/federation RSA). Sex rule: W boat, W athlete. Age on race day: 17. bind_seat('Esti Van Tonder', RSA, W, claimed 42517) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family).",
+      "evidence": "RU346 (maintainer, 2026-11-18: a seat bound from the name file needs no further ruling): race-desk legacy/paddletagger/names.json @ 07a8046 maps keyword 'van tonder esti' (RU155) to 42517 and lists VAN TONDER Esti as the ICF's former name of 42517 Esti OLIVIER (RSA, W, born 1992-12-10). Order: comment 7355748330 on #196 (findings finding-684df49744, finding-c18eb4f519), confirmed in t139u (2026-12-17). PWW profile https://paddleworldwide.com/athlete/42517 (fetched 2026-12-17) shows Esti OLIVIER, RSA, born 1992; it lists only 2026 competitions. 42517 = Esti OLIVIER (W, b. 1992-12-10, ICF nationality RSA/federation RSA). Sex rule: W boat, W athlete. Age on race day: 17. bind_seat('Esti Van Tonder', RSA, W, claimed 42517) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family).",
+      "icf_list": "bence 2026-12-17T09:17:28Z sha256 4e85068ad345 (28965 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 361,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Esti Van Tonder",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Esti Van Tonder (RSA, W)",
+        "superseded_by": "RU346 name file (race-desk legacy/paddletagger/names.json @ 07a8046)",
+        "superseded_at_utc": "2026-12-17T09:18:42Z"
+      }
     },
     {
       "results_row": 361,
@@ -26090,11 +26214,32 @@
       "results_row": 1015,
       "seat": "ICF_ID4",
       "source_printed_name": "Dalma Benedek",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "HUN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)"
+      "new_id": "42189",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K4 W 500 heat/final A, K2 W 1000 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" HUN K4 W 500 heat/final A, K2 W 1000 heat 2. Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1015,
+        "seat": "ICF_ID4",
+        "source_printed_name": "Dalma Benedek",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "team": "HUN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 1016,
@@ -27083,11 +27228,32 @@
       "results_row": 1069,
       "seat": "ICF_ID2",
       "source_printed_name": "Dalma Benedek",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "HUN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)"
+      "new_id": "42189",
+      "basis": "ordered (boat by crew; order said lane 5)",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: RUZICIC BENEDEK Dalma, HUN K2 women 1000 m final (Sat 29 May 16:35, lane 5), with Medveczky. On the sheet (and in the results book) the HUN boat with Erika Medveczky and the printed 'Dalma Benedek' is lane 4 (1st); lane 5 is the HUN boat of Zomilla Hegyi / Zsófia Dira (3rd). Bound by boat (with Medveczky, printed Benedek), not by the lane number. Source: Dartmouth 2009 results print BENEDEK, MEDVECZKY. 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: RUZICIC BENEDEK Dalma, HUN K2 women 1000 m final (Sat 29 May 16:35, lane 5), with Medveczky. On the sheet (and in the results book) the HUN boat with Erika Medveczky and the printed 'Dalma Benedek' is lane 4 (1st); lane 5 is the HUN boat of Zomilla Hegyi / Zsófia Dira (3rd). Bound by boat (with Medveczky, printed Benedek), not by the lane number. Source: Dartmouth 2009 results print BENEDEK, MEDVECZKY. 42189 = Dalma RUZICIC BENEDEK (W, b. 1982-02-21, ICF nationality SRB/federation SRB). Sex rule: W boat, W athlete. Age on race day: 28. bind_seat('Dalma Benedek', HUN, W, claimed 42189) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1069,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Dalma Benedek",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "team": "HUN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Dalma Benedek (HUN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 1070,
@@ -27183,11 +27349,32 @@
       "results_row": 1074,
       "seat": "ICF_ID2",
       "source_printed_name": "Kathleen Fraser",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "CAN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)"
+      "new_id": "42456",
+      "basis": "gate4",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K2 W 1000 heat, semifinal, final A (with Jillian D'Alessio). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" CAN K2 W 1000 heat, semifinal, final A (with Jillian D'Alessio). Gate 4 / same printed name + Team across the meeting (contract; maintainer 2026-10-15 'refill emptied / no_icf_id seats of that printed name + Team'): this seat carries the same printed name and TEAM as the ordered seat(s), so it takes the same id. Not named by the order itself; put on the PR as a question (RU458 precedent). 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1074,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Kathleen Fraser",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "team": "CAN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 1075,
@@ -28203,11 +28390,32 @@
       "results_row": 1126,
       "seat": "ICF_ID1",
       "source_printed_name": "Kathleen Fraser",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+      "action": "corrected",
+      "source": "ruling",
+      "ruling": "RU449",
       "team": "CAN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)"
+      "new_id": "42456",
+      "basis": "ordered",
+      "detail": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: DALTON Kathleen Carol (printed FRASER Kathleen), CAN K1 women 5000 m final (Sat 29 May 18:15). Source: Szeged 2010 results. 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "evidence": "RU449 (maintainer, 2026-11-28 sitting; race-desk RULINGS.md @ f523c8f; t136u item 3): \"A work order to the Labs: those seats bound to the ids found.\" Research: DALTON Kathleen Carol (printed FRASER Kathleen), CAN K1 women 5000 m final (Sat 29 May 18:15). Source: Szeged 2010 results. 42456 = Kathleen Carol DALTON (W, b. 1986-03-29, ICF nationality CAN/federation CAN). Sex rule: W boat, W athlete. Age on race day: 24. bind_seat('Kathleen Fraser', CAN, W, claimed 42456) -> empty (not accepted: name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family); bound by the ruling.",
+      "icf_list": "bence 2026-11-29T12:35:23Z sha256 28340cb7be69 (28912 records)",
+      "bind_seat": {
+        "action": "empty",
+        "accepted": false,
+        "reason": "name-check failed; keep-rule not unique; repair not unique; no ICF athlete carries given+family"
+      },
+      "superseded": {
+        "results_row": 1126,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Kathleen Fraser",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "team": "CAN",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Kathleen Fraser (CAN, W)",
+        "superseded_by": "RU449 (t136u)",
+        "superseded_at_utc": "2026-11-29T12:48:19Z"
+      }
     },
     {
       "results_row": 1127,
@@ -32083,7 +32291,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 197
+      "rows": 200
     }
   },
   "printed_field_counts": {
@@ -32273,12 +32481,12 @@
     {
       "kind": "xlsx",
       "name": "Szeged_2010_WC_Results.xlsx",
-      "sha256": "ede52d1dae8f0fc6fc0b25a10be5720e4550f07b48b676685619814465a3c6da",
-      "bytes": 99151
+      "sha256": "2990acc94969a9ff09a94e7adfbe00059a94816dc12298f54bea0aea45c975ea",
+      "bytes": 99318
     }
   ],
   "output_xlsx": "Szeged_2010_WC_Results.xlsx",
-  "output_xlsx_sha256": "ede52d1dae8f0fc6fc0b25a10be5720e4550f07b48b676685619814465a3c6da",
+  "output_xlsx_sha256": "2990acc94969a9ff09a94e7adfbe00059a94816dc12298f54bea0aea45c975ea",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -32296,7 +32504,7 @@
   },
   "check_diff_summaries": {
     "phases": "sheet_audit C on 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf)",
-    "start-times": "START_TIME = race start printed in 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf); sheet_audit A/B/D",
+    "start-times": "START_TIME = race start printed in 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf); sheet_audit A/B/D; RU492 (t139u): races 77-121 of 29 May carry the +30 min start ruled from his photos (ruled_start_times); sheet_audit A/B/D; RU490 (t141u): race 103 carries the start ruled from his photos, 10:59:00 (ruled_start_times); sheet_audit A/B/D",
     "crews": "crew size vs class on 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf)",
     "OBS": "DNS/DNF/DSQ verbatim from 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf)",
     "RANK vs official results": "RANK = rank column of 2010 ICF Canoe Sprint World Cup Szeged results book (organiser layout), ICF results archive (https://cdn.paddleworldwide.com/media/2010_icf_canoe_sprint_world_cup_2_-_szeged_hungary_-_full_results.pdf) (rank_oracle)",
@@ -32351,7 +32559,7 @@
       }
     }
   },
-  "updated_at": "2026-10-31T10:42:15Z",
+  "updated_at": "2026-12-28T13:26:26Z",
   "under14_log": {
     "rule": "PADDLETAGGER_CONTRACT.md Under-14 rule: the RU166 age rule of MAINTAINER_ANSWERS_2026-10-24 with RU168 rulings 3 and 8 (MAINTAINER_ANSWERS_2026-10-24b) and ruling 4 as amended (MAINTAINER_ANSWERS_2026-10-24c): an athlete under 14 on the meeting's first day, or born after it, never fits the age rule; such a sole candidate is kept only when its profile lists the meeting, otherwise the seat is no_icf_id with the candidate logged; surname-only prints never get the sole-candidate keep. This log records the seats whose earlier under-14 emptying is now decided by those rules; each seat cites its governing rule (MAINTAINER_ANSWERS_2026-10-25)",
     "first_day": "2010-05-28",
@@ -32821,9 +33029,69 @@
       "rule": "maintainer_ruled_bind",
       "unconfirmed": false,
       "evidence": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 (2026-10-31 11:36 CET): \"Bind all 66 Nivalter seats on the 16 sheets to 36633 and republish them.\" Scoped to 36633 and this printed form only (GATE1/GATE3 MAINT_BIND; q27 FORMER). research /workspace/scratch/t89/36633_findings.md and /workspace/scratch/t90/nivalter_name_research.md: ICF/PWW 36633 (SANTOS DE JESUS, givenName \"Alvaro Acco Koslowski\", BRA, M, b. 1987-09-19, 1.72 m/75 kg) carries Nivalter Santos de Jesus's results row for row (2013 WC3 Poznan C1 500 heat 1; 2013 WCH C1 200 heat/SF 1, final 5; 2014 WC1 Milan C1 200 heat 1, final 5; 2014 WCH C1 200 5/5/5; 2015 WCH C1 1000 heat 7, SF 8); the given name is a record error carrying the CBCa official Alvaro Acco Koslowski's name (Olympedia 9165, b. 1971, a different person listed beside Nivalter by CBCa 2022-2025); Nivalter (Olympedia 116515, b. 1987-09-17, 173 cm/77 kg, BRA C1; legal name NIVALTER SANTOS DE JESUS in Bolsa Atleta 2007/2010) has no other ICF id"
+    },
+    {
+      "icf_id": "42456",
+      "printed": "Kathleen Fraser",
+      "icf_name": "Kathleen Carol DALTON",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'Kathleen Fraser' (CAN) to 42456 (Kathleen Carol DALTON, b. 1986-03-29); results rows [144, 266, 1074, 1126]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        144,
+        266,
+        1074,
+        1126
+      ],
+      "at_utc": "2026-11-29T12:48:19Z"
+    },
+    {
+      "icf_id": "42189",
+      "printed": "Dalma Benedek",
+      "icf_name": "Dalma RUZICIC BENEDEK",
+      "rule": "maintainer_ruled_bind",
+      "unconfirmed": false,
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: the maintainer's work order binds printed 'Dalma Benedek' (HUN) to 42189 (Dalma RUZICIC BENEDEK, b. 1982-02-21); results rows [2, 141, 1015, 1069]. Bound by the ruling, not by the token rule.",
+      "results_rows": [
+        2,
+        141,
+        1015,
+        1069
+      ],
+      "at_utc": "2026-11-29T12:48:19Z"
+    },
+    {
+      "icf_id": "42517",
+      "printed": "Esti Van Tonder",
+      "icf_name": "Esti OLIVIER",
+      "rule": "name_change",
+      "results_rows": [
+        10,
+        361
+      ],
+      "evidence": "RU346: race-desk legacy/paddletagger/names.json @ 07a8046 keyword 'van tonder esti' (RU155) and former_names list 'VAN TONDER Esti' as a name of 42517 Esti OLIVIER; seats bound from the name file (comment 7355748330 on #196)",
+      "was": "no_icf_id",
+      "at_utc": "2026-12-17T09:18:42Z"
     }
   ],
-  "nation_change_log": [],
+  "nation_change_log": [
+    {
+      "id": "42189",
+      "printed_team": "HUN",
+      "profile_noc": "SRB",
+      "kind": "maintainer_exception",
+      "rule": "RU449 (t136u)",
+      "printed": "Dalma Benedek",
+      "results_rows": [
+        2,
+        141,
+        1015,
+        1069
+      ],
+      "evidence": "MAINTAINER_ANSWERS_2026-11-29_t136u.md RU449: printed TEAM HUN kept; ICF record 42189 carries nationality SRB / federation SRB. Logged as a maintainer exception (RU390 precedent).",
+      "at_utc": "2026-11-29T12:48:19Z"
+    }
+  ],
   "corrections_log": [
     {
       "results_row": 3,
@@ -36964,6 +37232,1735 @@
       "new": 197,
       "rule": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 bind: PERSONS row added (36633 Nivalter Santos); previous value 184 was stale (sheet had 196 data rows before t87s516); correction of the log, no other seat change",
       "logged_at_utc": "2026-10-31T10:39:06Z"
+    }
+  ],
+  "ruled_start_times": {
+    "rule": "RU492 (maintainer, 2026-11-30; race-desk RULINGS.md; order comments 7291557922 and 7355748330 on #196): \"Szeged 2010 (#196), 29 May morning: all 45 races, 77–121 (heats and semifinals), move +30 min, 08:30–11:42 → 09:00–12:12, order and spacing kept.\" Extends RU447 order 5.",
+    "kind": "start set by the maintainer's ruling from his photos, not a printed clock",
+    "races": [
+      {
+        "race": "77",
+        "START_DATE": "2010-05-29",
+        "was": "08:30:00",
+        "START_TIME": "09:00:00",
+        "rows": "RESULTS 597-603",
+        "rows_retimed": 7,
+        "event": "M SENIOR K1 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "78",
+        "START_DATE": "2010-05-29",
+        "was": "08:34:00",
+        "START_TIME": "09:04:00",
+        "rows": "RESULTS 604-611",
+        "rows_retimed": 8,
+        "event": "M SENIOR K1 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "79",
+        "START_DATE": "2010-05-29",
+        "was": "08:38:00",
+        "START_TIME": "09:08:00",
+        "rows": "RESULTS 612-619",
+        "rows_retimed": 8,
+        "event": "M SENIOR K1 200 heat 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "80",
+        "START_DATE": "2010-05-29",
+        "was": "08:42:00",
+        "START_TIME": "09:12:00",
+        "rows": "RESULTS 620-626",
+        "rows_retimed": 7,
+        "event": "M SENIOR K1 200 heat 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "81",
+        "START_DATE": "2010-05-29",
+        "was": "08:46:00",
+        "START_TIME": "09:16:00",
+        "rows": "RESULTS 627-634",
+        "rows_retimed": 8,
+        "event": "M SENIOR K1 200 heat 5",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "82",
+        "START_DATE": "2010-05-29",
+        "was": "08:50:00",
+        "START_TIME": "09:20:00",
+        "rows": "RESULTS 635-642",
+        "rows_retimed": 8,
+        "event": "M SENIOR C1 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "83",
+        "START_DATE": "2010-05-29",
+        "was": "08:54:00",
+        "START_TIME": "09:24:00",
+        "rows": "RESULTS 643-649",
+        "rows_retimed": 7,
+        "event": "M SENIOR C1 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "84",
+        "START_DATE": "2010-05-29",
+        "was": "08:58:00",
+        "START_TIME": "09:28:00",
+        "rows": "RESULTS 650-657",
+        "rows_retimed": 8,
+        "event": "M SENIOR C1 200 heat 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "85",
+        "START_DATE": "2010-05-29",
+        "was": "09:02:00",
+        "START_TIME": "09:32:00",
+        "rows": "RESULTS 658-665",
+        "rows_retimed": 8,
+        "event": "M SENIOR C1 200 heat 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "86",
+        "START_DATE": "2010-05-29",
+        "was": "09:06:00",
+        "START_TIME": "09:36:00",
+        "rows": "RESULTS 666-674",
+        "rows_retimed": 9,
+        "event": "W SENIOR K1 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "87",
+        "START_DATE": "2010-05-29",
+        "was": "09:10:00",
+        "START_TIME": "09:40:00",
+        "rows": "RESULTS 675-682",
+        "rows_retimed": 8,
+        "event": "W SENIOR K1 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "88",
+        "START_DATE": "2010-05-29",
+        "was": "09:14:00",
+        "START_TIME": "09:44:00",
+        "rows": "RESULTS 683-690",
+        "rows_retimed": 8,
+        "event": "W SENIOR K1 200 heat 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "89",
+        "START_DATE": "2010-05-29",
+        "was": "09:18:00",
+        "START_TIME": "09:48:00",
+        "rows": "RESULTS 691-697",
+        "rows_retimed": 7,
+        "event": "W SENIOR K1 200 heat 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "90",
+        "START_DATE": "2010-05-29",
+        "was": "09:22:00",
+        "START_TIME": "09:52:00",
+        "rows": "RESULTS 698-705",
+        "rows_retimed": 8,
+        "event": "W SENIOR K1 200 heat 5",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "91",
+        "START_DATE": "2010-05-29",
+        "was": "09:26:00",
+        "START_TIME": "09:56:00",
+        "rows": "RESULTS 706-712",
+        "rows_retimed": 7,
+        "event": "M SENIOR K2 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "92",
+        "START_DATE": "2010-05-29",
+        "was": "09:30:00",
+        "START_TIME": "10:00:00",
+        "rows": "RESULTS 713-719",
+        "rows_retimed": 7,
+        "event": "M SENIOR K2 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "93",
+        "START_DATE": "2010-05-29",
+        "was": "09:34:00",
+        "START_TIME": "10:04:00",
+        "rows": "RESULTS 720-727",
+        "rows_retimed": 8,
+        "event": "M SENIOR K2 200 heat 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "94",
+        "START_DATE": "2010-05-29",
+        "was": "09:38:00",
+        "START_TIME": "10:08:00",
+        "rows": "RESULTS 728-735",
+        "rows_retimed": 8,
+        "event": "M SENIOR K2 200 heat 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "95",
+        "START_DATE": "2010-05-29",
+        "was": "09:42:00",
+        "START_TIME": "10:12:00",
+        "rows": "RESULTS 736-743",
+        "rows_retimed": 8,
+        "event": "M SENIOR K2 200 heat 5",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "96",
+        "START_DATE": "2010-05-29",
+        "was": "09:46:00",
+        "START_TIME": "10:16:00",
+        "rows": "RESULTS 744-750",
+        "rows_retimed": 7,
+        "event": "W SENIOR C1 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "97",
+        "START_DATE": "2010-05-29",
+        "was": "09:50:00",
+        "START_TIME": "10:20:00",
+        "rows": "RESULTS 751-756",
+        "rows_retimed": 6,
+        "event": "W SENIOR C1 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "98",
+        "START_DATE": "2010-05-29",
+        "was": "09:54:00",
+        "START_TIME": "10:24:00",
+        "rows": "RESULTS 757-765",
+        "rows_retimed": 9,
+        "event": "M SENIOR C2 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "99",
+        "START_DATE": "2010-05-29",
+        "was": "09:58:00",
+        "START_TIME": "10:28:00",
+        "rows": "RESULTS 766-772",
+        "rows_retimed": 7,
+        "event": "M SENIOR C2 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "100",
+        "START_DATE": "2010-05-29",
+        "was": "10:02:00",
+        "START_TIME": "10:32:00",
+        "rows": "RESULTS 773-780",
+        "rows_retimed": 8,
+        "event": "W SENIOR K2 200 heat 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "101",
+        "START_DATE": "2010-05-29",
+        "was": "10:06:00",
+        "START_TIME": "10:36:00",
+        "rows": "RESULTS 781-788",
+        "rows_retimed": 8,
+        "event": "W SENIOR K2 200 heat 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "102",
+        "START_DATE": "2010-05-29",
+        "was": "10:10:00",
+        "START_TIME": "10:40:00",
+        "rows": "RESULTS 789-794",
+        "rows_retimed": 6,
+        "event": "W SENIOR K2 200 heat 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "103",
+        "START_DATE": "2010-05-29",
+        "was": "10:30:00",
+        "START_TIME": "10:59:00",
+        "rows": "RESULTS 795-803",
+        "rows_retimed": 9,
+        "event": "M SENIOR K1 200 semifinal 1",
+        "ruling": "RU447 under RU490",
+        "evidence": "RU490 (extends RU447): the control session set the start from the earliest photo it confirms shows race 103 under way: 20100529-00492, 10:59:44, and 20100529-00493, 10:59:46 (check message 20261228T122856Z-check on #196, relayed in t141u 2026-12-28). Was 11:00:00 (RU492, t139u), which was the printed 10:30:00 +30 min. Answers findings finding-0a205180ac, finding-163f643890, finding-93a62d1380, finding-c56f2a9472.",
+        "previous_t139u": "11:00:00",
+        "photos": "20100529-00492 (10:59:44, Cox GBR, at full sprint between the buoys); 20100529-00493 (10:59:46, Willows CAN, sprinting, the umpire boat behind)",
+        "superseded": {
+          "START_TIME": "11:00:00",
+          "ruling": "RU447 under RU492",
+          "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+        }
+      },
+      {
+        "race": "104",
+        "START_DATE": "2010-05-29",
+        "was": "10:34:00",
+        "START_TIME": "11:04:00",
+        "rows": "RESULTS 804-812",
+        "rows_retimed": 9,
+        "event": "M SENIOR K1 200 semifinal 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "105",
+        "START_DATE": "2010-05-29",
+        "was": "10:38:00",
+        "START_TIME": "11:08:00",
+        "rows": "RESULTS 813-821",
+        "rows_retimed": 9,
+        "event": "M SENIOR K1 200 semifinal 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "106",
+        "START_DATE": "2010-05-29",
+        "was": "10:42:00",
+        "START_TIME": "11:12:00",
+        "rows": "RESULTS 822-830",
+        "rows_retimed": 9,
+        "event": "M SENIOR K1 200 semifinal 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "107",
+        "START_DATE": "2010-05-29",
+        "was": "10:46:00",
+        "START_TIME": "11:16:00",
+        "rows": "RESULTS 831-839",
+        "rows_retimed": 9,
+        "event": "M SENIOR C1 200 semifinal 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "108",
+        "START_DATE": "2010-05-29",
+        "was": "10:50:00",
+        "START_TIME": "11:20:00",
+        "rows": "RESULTS 840-848",
+        "rows_retimed": 9,
+        "event": "M SENIOR C1 200 semifinal 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "109",
+        "START_DATE": "2010-05-29",
+        "was": "10:54:00",
+        "START_TIME": "11:24:00",
+        "rows": "RESULTS 849-857",
+        "rows_retimed": 9,
+        "event": "M SENIOR C1 200 semifinal 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "110",
+        "START_DATE": "2010-05-29",
+        "was": "10:58:00",
+        "START_TIME": "11:28:00",
+        "rows": "RESULTS 858-866",
+        "rows_retimed": 9,
+        "event": "W SENIOR K1 200 semifinal 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "111",
+        "START_DATE": "2010-05-29",
+        "was": "11:02:00",
+        "START_TIME": "11:32:00",
+        "rows": "RESULTS 867-875",
+        "rows_retimed": 9,
+        "event": "W SENIOR K1 200 semifinal 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "112",
+        "START_DATE": "2010-05-29",
+        "was": "11:06:00",
+        "START_TIME": "11:36:00",
+        "rows": "RESULTS 876-884",
+        "rows_retimed": 9,
+        "event": "W SENIOR K1 200 semifinal 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "113",
+        "START_DATE": "2010-05-29",
+        "was": "11:10:00",
+        "START_TIME": "11:40:00",
+        "rows": "RESULTS 885-893",
+        "rows_retimed": 9,
+        "event": "W SENIOR K1 200 semifinal 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "114",
+        "START_DATE": "2010-05-29",
+        "was": "11:14:00",
+        "START_TIME": "11:44:00",
+        "rows": "RESULTS 894-902",
+        "rows_retimed": 9,
+        "event": "M SENIOR K2 200 semifinal 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "115",
+        "START_DATE": "2010-05-29",
+        "was": "11:18:00",
+        "START_TIME": "11:48:00",
+        "rows": "RESULTS 903-911",
+        "rows_retimed": 9,
+        "event": "M SENIOR K2 200 semifinal 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "116",
+        "START_DATE": "2010-05-29",
+        "was": "11:22:00",
+        "START_TIME": "11:52:00",
+        "rows": "RESULTS 912-920",
+        "rows_retimed": 9,
+        "event": "M SENIOR K2 200 semifinal 3",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "117",
+        "START_DATE": "2010-05-29",
+        "was": "11:26:00",
+        "START_TIME": "11:56:00",
+        "rows": "RESULTS 921-929",
+        "rows_retimed": 9,
+        "event": "M SENIOR K2 200 semifinal 4",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "118",
+        "START_DATE": "2010-05-29",
+        "was": "11:30:00",
+        "START_TIME": "12:00:00",
+        "rows": "RESULTS 930-935",
+        "rows_retimed": 6,
+        "event": "W SENIOR C1 200 semifinal 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "119",
+        "START_DATE": "2010-05-29",
+        "was": "11:34:00",
+        "START_TIME": "12:04:00",
+        "rows": "RESULTS 936-944",
+        "rows_retimed": 9,
+        "event": "M SENIOR C2 200 semifinal 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "120",
+        "START_DATE": "2010-05-29",
+        "was": "11:38:00",
+        "START_TIME": "12:08:00",
+        "rows": "RESULTS 945-953",
+        "rows_retimed": 9,
+        "event": "W SENIOR K2 200 semifinal 1",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      },
+      {
+        "race": "121",
+        "START_DATE": "2010-05-29",
+        "was": "11:42:00",
+        "START_TIME": "12:12:00",
+        "rows": "RESULTS 954-961",
+        "rows_retimed": 8,
+        "event": "W SENIOR K2 200 semifinal 2",
+        "ruling": "RU447 under RU492",
+        "evidence": "RU492 (maintainer, 2026-11-30): all 45 races 77-121 of 29 May move +30 min, order and spacing kept; his photos 29:35-32:11 after the printed start in each of the 44 races with photos (comment 7291557922, order repeated in comment 7355748330)."
+      }
+    ],
+    "at_utc": "2026-12-17T09:18:42Z",
+    "note_race_121": "Comment 7355748330: 'Under RU490, race 121 may be set to 12:11 rather than 12:12, his photos showing it under way then.' Left at RU492's 12:12:00 (not ordered in t139u).",
+    "updates": [
+      {
+        "at_utc": "2026-12-28T13:26:26Z",
+        "ruling": "RU447, RU490 (check message 20261228T122856Z-check on #196; t141u 2026-12-28)",
+        "text": "RU490: race 103 11:00:00 -> 10:59:00 (earliest photo showing the race under way, 20100529-00492 at 10:59:44); every other race unchanged."
+      }
+    ]
+  },
+  "scheduled_races": [
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:00:00",
+      "EVENT": "K4",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "1",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:05:00",
+      "EVENT": "K4",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "2",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:15:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "3",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:22:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "4",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:29:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "5",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:36:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "6",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:43:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "7",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:50:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "8",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "08:57:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 4,
+      "RACE_NUMBER": "9",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:04:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "10",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:11:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "11",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:18:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "12",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:25:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "13",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:32:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "14",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:39:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "15",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:46:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "16",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "09:53:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "17",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:00:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "18",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:07:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "19",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:14:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "20",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:21:00",
+      "EVENT": "K4",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "21",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:28:00",
+      "EVENT": "K4",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "22",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:35:00",
+      "EVENT": "K4",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "23",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "10:55:00",
+      "EVENT": "K4",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "24",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:05:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "25",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:12:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "26",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:19:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "27",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:26:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "28",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:33:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 3,
+      "RACE_NUMBER": "29",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:40:00",
+      "EVENT": "C2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "30",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:47:00",
+      "EVENT": "C2",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "31",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "11:54:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "32",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "12:01:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "33",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "12:08:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "34",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "12:15:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "35",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "12:22:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "36",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "12:29:00",
+      "EVENT": "K4",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "37",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "12:36:00",
+      "EVENT": "K4",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "38",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:00:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "39",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:05:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "40",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:10:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "41",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:15:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 4,
+      "RACE_NUMBER": "42",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:20:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "43",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:25:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "44",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:30:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "45",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:35:00",
+      "EVENT": "C1",
+      "PHASE": "heat",
+      "UNIT": 4,
+      "RACE_NUMBER": "46",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:40:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "47",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:45:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "48",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:50:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "49",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "15:55:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "50",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:00:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "51",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:05:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "52",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:10:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 4,
+      "RACE_NUMBER": "53",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:15:00",
+      "EVENT": "K1",
+      "PHASE": "heat",
+      "UNIT": 5,
+      "RACE_NUMBER": "54",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:20:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "55",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:25:00",
+      "EVENT": "C2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "56",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:30:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 1,
+      "RACE_NUMBER": "57",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:35:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 2,
+      "RACE_NUMBER": "58",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:40:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 3,
+      "RACE_NUMBER": "59",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "16:45:00",
+      "EVENT": "K2",
+      "PHASE": "heat",
+      "UNIT": 4,
+      "RACE_NUMBER": "60",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:00:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "61",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:05:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "62",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:10:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 3,
+      "RACE_NUMBER": "63",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:15:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "64",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:20:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "65",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:25:00",
+      "EVENT": "C1",
+      "PHASE": "semifinal",
+      "UNIT": 3,
+      "RACE_NUMBER": "66",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:30:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "67",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:35:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "68",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:40:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "69",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:45:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "70",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:50:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 3,
+      "RACE_NUMBER": "71",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "17:55:00",
+      "EVENT": "K1",
+      "PHASE": "semifinal",
+      "UNIT": 4,
+      "RACE_NUMBER": "72",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "18:00:00",
+      "EVENT": "C2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "73",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "18:05:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 1,
+      "RACE_NUMBER": "74",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "18:10:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 2,
+      "RACE_NUMBER": "75",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-28",
+      "START_TIME": "18:15:00",
+      "EVENT": "K2",
+      "PHASE": "semifinal",
+      "UNIT": 3,
+      "RACE_NUMBER": "76",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "14:45:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "122",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "14:53:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "123",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:01:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "124",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:09:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "125",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:17:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "126",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:25:00",
+      "EVENT": "K4",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "127",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:33:00",
+      "EVENT": "K4",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "128",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:39:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "129",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "15:47:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "130",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "16:03:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "131",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "16:11:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "132",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "16:27:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "133",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "16:35:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "134",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "16:51:00",
+      "EVENT": "C4",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "135",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "16:59:00",
+      "EVENT": "K4",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "136",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "17:45:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "137",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "18:15:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "138",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-29",
+      "START_TIME": "18:45:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "139",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "09:48:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "140",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "09:54:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "141",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "10:00:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "142",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "10:06:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "143",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "10:24:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "144",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "10:30:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "145",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "10:42:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "146",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "10:48:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "147",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "11:12:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "148",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "11:18:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "149",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "11:24:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "150",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "11:30:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "C",
+      "RACE_NUMBER": "151",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:20:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "C",
+      "RACE_NUMBER": "152",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:25:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "C",
+      "RACE_NUMBER": "153",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:30:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "C",
+      "RACE_NUMBER": "154",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:35:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "155",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:40:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "156",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:45:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "157",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "15:50:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "158",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:00:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "159",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:05:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "160",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:16:00",
+      "EVENT": "K1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "161",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:21:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "162",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:32:00",
+      "EVENT": "C1",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "163",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:37:00",
+      "EVENT": "C2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "164",
+      "GENDER": "M",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "16:48:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "A",
+      "RACE_NUMBER": "165",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
+    },
+    {
+      "START_DATE": "2010-05-30",
+      "START_TIME": "17:16:00",
+      "EVENT": "K2",
+      "PHASE": "final",
+      "UNIT": "B",
+      "RACE_NUMBER": "166",
+      "GENDER": "W",
+      "CATEGORY": "SENIOR"
     }
   ]
 }
