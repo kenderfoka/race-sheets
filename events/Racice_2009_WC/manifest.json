@@ -10,8 +10,8 @@
   "dates": "2009-05-08/2009-05-10",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-31T10:42:15Z",
-  "grade": "FAIL",
+  "generated_at_utc": "2026-12-29T12:23:07Z",
+  "grade": "PERFECT",
   "gaps": [],
   "note": "2009 ICF Canoe Sprint World Cup Racice (8-10 May 2009) results book. START_TIME = printed scheduled race time (HH:MM:00); the 5000 m pages print no start time and no lane (start numbers only), so START_TIME and STARTING_LANE are empty there. Names print FAMILY Given.",
   "race_numbers_missing": [],
@@ -18230,14 +18230,14 @@
     {
       "kind": "xlsx",
       "name": "Racice_2009_WC_Results.xlsx",
-      "sha256": "07ab2e7f23df269a770585b2fa8548388fc14d3cb3c2a82c99e67a3afe0fc984",
-      "bytes": 56554
+      "sha256": "522c842c241adb651d6a9a7d6601d93ae9518879ffe97e9e86ffe1864aaf66bb",
+      "bytes": 56713
     }
   ],
   "output_xlsx": "Racice_2009_WC_Results.xlsx",
-  "output_xlsx_sha256": "07ab2e7f23df269a770585b2fa8548388fc14d3cb3c2a82c99e67a3afe0fc984",
+  "output_xlsx_sha256": "522c842c241adb651d6a9a7d6601d93ae9518879ffe97e9e86ffe1864aaf66bb",
   "checks": {
-    "start-times": "fail: A 69 rows without START_DATE/START_TIME",
+    "start-times": "pass",
     "phases": "pass",
     "crews": "pass",
     "OBS": "pass",
@@ -18247,13 +18247,10 @@
     "fixtures": "pass"
   },
   "audit": {
-    "fails": [
-      "A 69 rows without START_DATE/START_TIME"
-    ],
-    "nfails": 1,
+    "fails": [],
+    "nfails": 0,
     "warns": []
   },
-  "reason_code": "AUDITOR_FAIL",
   "check_diff_summaries": {
     "phases": "sheet_audit C on 2009 ICF Canoe Sprint World Cup Racice results book, ICF results archive (https://cdn.paddleworldwide.com/media/2009_icf_canoe_sprint_world_cup_1_-_racice_czech_republic_-_full_results.pdf)",
     "start-times": "START_TIME = race start printed in 2009 ICF Canoe Sprint World Cup Racice results book, ICF results archive (https://cdn.paddleworldwide.com/media/2009_icf_canoe_sprint_world_cup_1_-_racice_czech_republic_-_full_results.pdf); sheet_audit A/B/D",
@@ -18307,7 +18304,7 @@
       }
     }
   },
-  "updated_at": "2026-10-31T10:42:15Z",
+  "updated_at": "2026-12-29T12:23:07Z",
   "rebind_log": [
     {
       "date": "2026-10-19",
@@ -19193,6 +19190,59 @@
       "new": 104,
       "rule": "MAINTAINER_ANSWERS_2026-10-31.md t87s516 bind: PERSONS row added (36633 Nivalter SANTOS DE JESUS); previous value matched the sheet; correction of the log, no other seat change",
       "logged_at_utc": "2026-10-31T10:39:06Z"
+    }
+  ],
+  "heat_times": [
+    {
+      "race": "86",
+      "unit": "W SENIOR K1 5000 final A",
+      "date": "2009-05-10",
+      "heat_time": "13:59:00",
+      "source": "his photos",
+      "first_photo": "20090510-00296_Racice.jpg",
+      "photos": [
+        "20090510-00296_Racice.jpg"
+      ],
+      "ruling": "Order 22 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "712-736",
+      "was": null,
+      "order": "orders/235/issue.md",
+      "first_photo_time": "13:59:41",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    },
+    {
+      "race": "87",
+      "unit": "M SENIOR C1 5000 final A",
+      "date": "2009-05-10",
+      "heat_time": "14:38:00",
+      "source": "his photos",
+      "first_photo": "20090510-00314_Racice.jpg",
+      "photos": [
+        "20090510-00314_Racice.jpg"
+      ],
+      "ruling": "Order 22 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "737-752",
+      "was": null,
+      "order": "orders/235/issue.md",
+      "first_photo_time": "14:38:00",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    },
+    {
+      "race": "88",
+      "unit": "M SENIOR K1 5000 final A",
+      "date": "2009-05-10",
+      "heat_time": "15:19:00",
+      "source": "his photos",
+      "first_photo": "20090510-00341_Racice.jpg",
+      "photos": [
+        "20090510-00341_Racice.jpg"
+      ],
+      "ruling": "Order 22 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "753-780",
+      "was": null,
+      "order": "orders/235/issue.md",
+      "first_photo_time": "15:19:15",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
     }
   ]
 }
