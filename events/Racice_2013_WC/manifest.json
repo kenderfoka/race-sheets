@@ -10,7 +10,7 @@
   "dates": "2013-05-17/2013-05-19",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-12-29T12:26:56Z",
+  "generated_at_utc": "2026-12-29T15:13:30Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Racice 2013 organiser results book prints each race start to the minute (written HH:MM:00) and the day on each page header. RESULT = printed time. Rows printed out of rank order keep the printed rank. Names printed FAMILY Given, bound by bind_seat. No ICF ids printed.",
@@ -9558,11 +9558,27 @@
       "results_row": 43,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
+      "ruling": "Order 27",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "ordered",
+      "detail": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Franziska WEBER' (GER, W boat) is the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); former_names entry and keyword 'weber franziska' (ruling field RU312). PERSONS keeps the printed name: 35734 Franziska WEBER F. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 6, K2 Women 500 m H 2/3, Friday 17th May, 09:30, lane 5, rank 1, 1:48.661, crew 198 WEBER Franziska / 190 DIETZE Tina (pdftotext -layout lines 241-247). Sex check agrees.",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Franziska WEBER' (GER, W boat) is the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); former_names entry and keyword 'weber franziska' (ruling field RU312). PERSONS keeps the printed name: 35734 Franziska WEBER F. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 6, K2 Women 500 m H 2/3, Friday 17th May, 09:30, lane 5, rank 1, 1:48.661, crew 198 WEBER Franziska / 190 DIETZE Tina (pdftotext -layout lines 241-247). Sex check agrees.",
+      "name_bound_profile": "profile https://paddleworldwide.com/athlete/35734 is titled Franziska JOHN and shows no former name; bind is from the name file under Order 27",
+      "superseded": {
+        "results_row": 43,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+        "superseded_at_utc": "2026-12-29T15:13:30Z"
+      }
     },
     {
       "results_row": 43,
@@ -11307,7 +11323,11 @@
       "source": "pww+bence",
       "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yang LIU (CHN, M)",
       "team": "CHN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yang LIU (CHN, M)"
+      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yang LIU (CHN, M)",
+      "rejected_icf_id": "87649",
+      "rejected_reason": "Order 27 (sheets-exchange orders/249): the two seats printed 'Yang LIU' are NOT 87649. 87649 is YANG Liu, CHN, gender W, born 1997-06-01 in the ICF athlete list (cached bence 2026-12-12, sha256 07c9ea6eabcc33b8bfbdcf1ce38b47ac49a29e6d970c17b90ba6d40f4fbb633e); this seat is on an M SENIOR C2 1000 m row, so the gender check fails, and she was 15 at this meeting. The name file has no entry for this printed name; the checker's match swaps the name order and ignores gender. Seat left empty. The cached ICF list has no CHN man with family name LIU and given name YANG.",
+      "rejected_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+      "rejected_at_utc": "2026-12-29T15:13:30Z"
     },
     {
       "results_row": 156,
@@ -11988,11 +12008,27 @@
       "results_row": 194,
       "seat": "ICF_ID3",
       "source_printed_name": "Alexey VOSTRIKOV",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
+      "ruling": "Order 27",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)"
+      "new_id": "42119",
+      "basis": "ordered",
+      "detail": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Alexey VOSTRIKOV' (RUS, M boat) is the former name VOSTRIKOV Alexey of exactly one athlete of the boat's country: 42119 VOSTRIKOV Aleksei (RUS, M, born 1992-01-04); former_names entry and keyword 'vostrikov alexey' (ruling field RU312). PERSONS keeps the printed name: 42119 Alexey VOSTRIKOV M. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 26, K4 Men 1000 m H 1/3, Friday 17th May, 12:22, lane 7, rank 6, 3:16.031, crew 367 SERGEEV Aleksandr / 371 SPESIVTSEV Maxim / 374 VOSTRIKOV Alexey / 347 CHERVOV Nikolay (pdftotext -layout lines 1270, 1300-1303). Sex check agrees.",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Alexey VOSTRIKOV' (RUS, M boat) is the former name VOSTRIKOV Alexey of exactly one athlete of the boat's country: 42119 VOSTRIKOV Aleksei (RUS, M, born 1992-01-04); former_names entry and keyword 'vostrikov alexey' (ruling field RU312). PERSONS keeps the printed name: 42119 Alexey VOSTRIKOV M. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 26, K4 Men 1000 m H 1/3, Friday 17th May, 12:22, lane 7, rank 6, 3:16.031, crew 367 SERGEEV Aleksandr / 371 SPESIVTSEV Maxim / 374 VOSTRIKOV Alexey / 347 CHERVOV Nikolay (pdftotext -layout lines 1270, 1300-1303). Sex check agrees.",
+      "name_bound_profile": "profile https://paddleworldwide.com/athlete/42119 is titled Aleksei VOSTRIKOV and shows no former name; bind is from the name file under Order 27",
+      "superseded": {
+        "results_row": 194,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Alexey VOSTRIKOV",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+        "team": "RUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+        "superseded_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+        "superseded_at_utc": "2026-12-29T15:13:30Z"
+      }
     },
     {
       "results_row": 194,
@@ -14417,7 +14453,11 @@
       "source": "pww+bence",
       "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yang LIU (CHN, M)",
       "team": "CHN",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yang LIU (CHN, M)"
+      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Yang LIU (CHN, M)",
+      "rejected_icf_id": "87649",
+      "rejected_reason": "Order 27 (sheets-exchange orders/249): the two seats printed 'Yang LIU' are NOT 87649. 87649 is YANG Liu, CHN, gender W, born 1997-06-01 in the ICF athlete list (cached bence 2026-12-12, sha256 07c9ea6eabcc33b8bfbdcf1ce38b47ac49a29e6d970c17b90ba6d40f4fbb633e); this seat is on an M SENIOR C2 1000 m row, so the gender check fails, and she was 15 at this meeting. The name file has no entry for this printed name; the checker's match swaps the name order and ignores gender. Seat left empty. The cached ICF list has no CHN man with family name LIU and given name YANG.",
+      "rejected_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+      "rejected_at_utc": "2026-12-29T15:13:30Z"
     },
     {
       "results_row": 332,
@@ -14774,11 +14814,27 @@
       "results_row": 356,
       "seat": "ICF_ID3",
       "source_printed_name": "Alexey VOSTRIKOV",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
+      "ruling": "Order 27",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)"
+      "new_id": "42119",
+      "basis": "ordered",
+      "detail": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Alexey VOSTRIKOV' (RUS, M boat) is the former name VOSTRIKOV Alexey of exactly one athlete of the boat's country: 42119 VOSTRIKOV Aleksei (RUS, M, born 1992-01-04); former_names entry and keyword 'vostrikov alexey' (ruling field RU312). PERSONS keeps the printed name: 42119 Alexey VOSTRIKOV M. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 46, K4 Men 1000 m SF 1/2, Friday 17th May, 16:30, lane 1, rank 2, 2:59.006, crew 367 SERGEEV Aleksandr / 371 SPESIVTSEV Maxim / 374 VOSTRIKOV Alexey / 347 CHERVOV Nikolay (pdftotext -layout lines 2371, 2381-2384). Sex check agrees.",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Alexey VOSTRIKOV' (RUS, M boat) is the former name VOSTRIKOV Alexey of exactly one athlete of the boat's country: 42119 VOSTRIKOV Aleksei (RUS, M, born 1992-01-04); former_names entry and keyword 'vostrikov alexey' (ruling field RU312). PERSONS keeps the printed name: 42119 Alexey VOSTRIKOV M. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 46, K4 Men 1000 m SF 1/2, Friday 17th May, 16:30, lane 1, rank 2, 2:59.006, crew 367 SERGEEV Aleksandr / 371 SPESIVTSEV Maxim / 374 VOSTRIKOV Alexey / 347 CHERVOV Nikolay (pdftotext -layout lines 2371, 2381-2384). Sex check agrees.",
+      "name_bound_profile": "profile https://paddleworldwide.com/athlete/42119 is titled Aleksei VOSTRIKOV and shows no former name; bind is from the name file under Order 27",
+      "superseded": {
+        "results_row": 356,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Alexey VOSTRIKOV",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+        "team": "RUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+        "superseded_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+        "superseded_at_utc": "2026-12-29T15:13:30Z"
+      }
     },
     {
       "results_row": 356,
@@ -19398,11 +19454,27 @@
       "results_row": 631,
       "seat": "ICF_ID1",
       "source_printed_name": "Franziska WEBER",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+      "action": "corrected",
+      "source": "names.json",
+      "ruling": "Order 27",
       "team": "GER",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)"
+      "new_id": "35734",
+      "basis": "ordered",
+      "detail": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Franziska WEBER' (GER, W boat) is the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); former_names entry and keyword 'weber franziska' (ruling field RU312). PERSONS keeps the printed name: 35734 Franziska WEBER F. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 80, K2 Women 500 m FA, Saturday 18th May, 10:37, lane 4, rank 1, 1:39.321, crew 198 WEBER Franziska / 190 DIETZE Tina (pdftotext -layout lines 4236-4241). Sex check agrees.",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Franziska WEBER' (GER, W boat) is the former name WEBER Franziska of exactly one athlete of the boat's country: 35734 JOHN Franziska (GER, W, born 1989-05-24); former_names entry and keyword 'weber franziska' (ruling field RU312). PERSONS keeps the printed name: 35734 Franziska WEBER F. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 80, K2 Women 500 m FA, Saturday 18th May, 10:37, lane 4, rank 1, 1:39.321, crew 198 WEBER Franziska / 190 DIETZE Tina (pdftotext -layout lines 4236-4241). Sex check agrees.",
+      "name_bound_profile": "profile https://paddleworldwide.com/athlete/35734 is titled Franziska JOHN and shows no former name; bind is from the name file under Order 27",
+      "superseded": {
+        "results_row": 631,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Franziska WEBER",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "team": "GER",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Franziska WEBER (GER, W)",
+        "superseded_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+        "superseded_at_utc": "2026-12-29T15:13:30Z"
+      }
     },
     {
       "results_row": 631,
@@ -20757,11 +20829,27 @@
       "results_row": 702,
       "seat": "ICF_ID3",
       "source_printed_name": "Alexey VOSTRIKOV",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+      "action": "corrected",
+      "source": "names.json",
+      "ruling": "Order 27",
       "team": "RUS",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)"
+      "new_id": "42119",
+      "basis": "ordered",
+      "detail": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Alexey VOSTRIKOV' (RUS, M boat) is the former name VOSTRIKOV Alexey of exactly one athlete of the boat's country: 42119 VOSTRIKOV Aleksei (RUS, M, born 1992-01-04); former_names entry and keyword 'vostrikov alexey' (ruling field RU312). PERSONS keeps the printed name: 42119 Alexey VOSTRIKOV M. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 87, K4 Men 1000 m FA, Saturday 18th May, 11:49, lane 8, rank 9, 2:58.183, crew 367 SERGEEV Aleksandr / 371 SPESIVTSEV Maxim / 374 VOSTRIKOV Alexey / 347 CHERVOV Nikolay (pdftotext -layout lines 4578, 4708-4711). Sex check agrees.",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Alexey VOSTRIKOV' (RUS, M boat) is the former name VOSTRIKOV Alexey of exactly one athlete of the boat's country: 42119 VOSTRIKOV Aleksei (RUS, M, born 1992-01-04); former_names entry and keyword 'vostrikov alexey' (ruling field RU312). PERSONS keeps the printed name: 42119 Alexey VOSTRIKOV M. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 87, K4 Men 1000 m FA, Saturday 18th May, 11:49, lane 8, rank 9, 2:58.183, crew 367 SERGEEV Aleksandr / 371 SPESIVTSEV Maxim / 374 VOSTRIKOV Alexey / 347 CHERVOV Nikolay (pdftotext -layout lines 4578, 4708-4711). Sex check agrees.",
+      "name_bound_profile": "profile https://paddleworldwide.com/athlete/42119 is titled Aleksei VOSTRIKOV and shows no former name; bind is from the name file under Order 27",
+      "superseded": {
+        "results_row": 702,
+        "seat": "ICF_ID3",
+        "source_printed_name": "Alexey VOSTRIKOV",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+        "team": "RUS",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Alexey VOSTRIKOV (RUS, M)",
+        "superseded_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+        "superseded_at_utc": "2026-12-29T15:13:30Z"
+      }
     },
     {
       "results_row": 702,
@@ -28633,11 +28721,27 @@
       "results_row": 1226,
       "seat": "ICF_ID2",
       "source_printed_name": "Jana JEŽOVÁ",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+      "action": "corrected",
+      "source": "names.json",
+      "ruling": "Order 27",
       "team": "CZE",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)"
+      "new_id": "42362",
+      "basis": "ordered",
+      "detail": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Jana JEŽOVÁ' (CZE, W boat) is the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); former_names entry and keywords 'jezova' and 'jezova jana' (ruling field RU355). PERSONS keeps the printed name: 42362 Jana JEŽOVÁ F. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 152, C2 Women 500 m FA, Sunday 19th May, 13:30, lane 6, rank 5, 2:21.180, crew 83 SOUČKOVÁ Lenka / 75 JEŽOVÁ Jana (pdftotext -layout lines 7349, 7372-7373). Sex check agrees.",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind from legacy/paddletagger/names.json (sha256 d744219d7d7b0894034621a58698c73f9d0d9cb95125a9b85c7a3c084aa25cd8, built_from 43d91d5f). Printed 'Jana JEŽOVÁ' (CZE, W boat) is the former name JEZOVA Jana of exactly one athlete of the boat's country: 42362 ZETEK Jana (CZE, W, born 1991-01-22); former_names entry and keywords 'jezova' and 'jezova jana' (ruling field RU355). PERSONS keeps the printed name: 42362 Jana JEŽOVÁ F. Read in the results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf sha256 176370eed03a67fc5a540f3f25c6b19435aa58ad2d3334f9b5e93c3a2fb9ba53: race 152, C2 Women 500 m FA, Sunday 19th May, 13:30, lane 6, rank 5, 2:21.180, crew 83 SOUČKOVÁ Lenka / 75 JEŽOVÁ Jana (pdftotext -layout lines 7349, 7372-7373). Sex check agrees.",
+      "name_bound_profile": "profile https://paddleworldwide.com/athlete/42362 is titled Jana ZETEK and shows no former name; bind is from the name file under Order 27",
+      "superseded": {
+        "results_row": 1226,
+        "seat": "ICF_ID2",
+        "source_printed_name": "Jana JEŽOVÁ",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "team": "CZE",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jana JEŽOVÁ (CZE, W)",
+        "superseded_by": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346)",
+        "superseded_at_utc": "2026-12-29T15:13:30Z"
+      }
     },
     {
       "results_row": 1227,
@@ -29364,7 +29468,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 318
+      "rows": 321
     }
   },
   "domain": "flatwater_sprint",
@@ -29374,12 +29478,12 @@
     {
       "kind": "xlsx",
       "name": "Racice_2013_WC_Results.xlsx",
-      "sha256": "b1f9cf289a8d325b9ea5469eb6cd574e2236edeccbc49e215d24a922192fa30f",
-      "bytes": 98277
+      "sha256": "ddeb370a2293858ec06a7d3cc37b2f3a878af31123261e77e41aa0b2fa7a5965",
+      "bytes": 98414
     }
   ],
   "output_xlsx": "Racice_2013_WC_Results.xlsx",
-  "output_xlsx_sha256": "b1f9cf289a8d325b9ea5469eb6cd574e2236edeccbc49e215d24a922192fa30f",
+  "output_xlsx_sha256": "ddeb370a2293858ec06a7d3cc37b2f3a878af31123261e77e41aa0b2fa7a5965",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -29430,7 +29534,7 @@
       }
     }
   },
-  "updated_at": "2026-12-29T12:26:56Z",
+  "updated_at": "2026-12-29T15:13:30Z",
   "name_change_log": [
     {
       "results_row": 7,
@@ -29500,6 +29604,66 @@
       "profile_name": "Anja APOLLONIO",
       "rule": "name_change",
       "evidence": "profile lists 2013 ICF CANOE SPRINT WORLD CUP RACE 2 / K1 Women 1000m",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 43,
+      "seat": "ICF_ID1",
+      "printed": "Franziska WEBER",
+      "icf_id": "35734",
+      "profile_name": "Franziska JOHN",
+      "rule": "name_change",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): names.json former_names lists the printed name as a former name of 35734 Franziska JOHN; seat bound from the name file; PERSONS keeps the printed name",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 631,
+      "seat": "ICF_ID1",
+      "printed": "Franziska WEBER",
+      "icf_id": "35734",
+      "profile_name": "Franziska JOHN",
+      "rule": "name_change",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): names.json former_names lists the printed name as a former name of 35734 Franziska JOHN; seat bound from the name file; PERSONS keeps the printed name",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 194,
+      "seat": "ICF_ID3",
+      "printed": "Alexey VOSTRIKOV",
+      "icf_id": "42119",
+      "profile_name": "Aleksei VOSTRIKOV",
+      "rule": "name_change",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): names.json former_names lists the printed name as a former name of 42119 Aleksei VOSTRIKOV; seat bound from the name file; PERSONS keeps the printed name",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 356,
+      "seat": "ICF_ID3",
+      "printed": "Alexey VOSTRIKOV",
+      "icf_id": "42119",
+      "profile_name": "Aleksei VOSTRIKOV",
+      "rule": "name_change",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): names.json former_names lists the printed name as a former name of 42119 Aleksei VOSTRIKOV; seat bound from the name file; PERSONS keeps the printed name",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 702,
+      "seat": "ICF_ID3",
+      "printed": "Alexey VOSTRIKOV",
+      "icf_id": "42119",
+      "profile_name": "Aleksei VOSTRIKOV",
+      "rule": "name_change",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): names.json former_names lists the printed name as a former name of 42119 Aleksei VOSTRIKOV; seat bound from the name file; PERSONS keeps the printed name",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 1226,
+      "seat": "ICF_ID2",
+      "printed": "Jana JEŽOVÁ",
+      "icf_id": "42362",
+      "profile_name": "Jana ZETEK",
+      "rule": "name_change",
+      "evidence": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): names.json former_names lists the printed name as a former name of 42362 Jana ZETEK; seat bound from the name file; PERSONS keeps the printed name",
       "was": "no_icf_id"
     }
   ],
@@ -29897,6 +30061,56 @@
       "order": "orders/236/issue.md",
       "first_photo_time": "15:15:09",
       "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    }
+  ],
+  "ruled_binds": [
+    {
+      "rule": "Order 27 (sheets-exchange orders/249; rulings RU314, RU346): bind the named seats from legacy/paddletagger/names.json, each after reading its printed name in the results book. The two seats printed Yang LIU (rows 156 and 332) are not 87649 and stay empty, logged rejected_icf_id 87649.",
+      "at_utc": "2026-12-29T15:13:30Z",
+      "seats": [
+        {
+          "results_row": 43,
+          "seat": "ICF_ID1",
+          "printed": "Franziska WEBER",
+          "id": "35734",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 631,
+          "seat": "ICF_ID1",
+          "printed": "Franziska WEBER",
+          "id": "35734",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 194,
+          "seat": "ICF_ID3",
+          "printed": "Alexey VOSTRIKOV",
+          "id": "42119",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 356,
+          "seat": "ICF_ID3",
+          "printed": "Alexey VOSTRIKOV",
+          "id": "42119",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 702,
+          "seat": "ICF_ID3",
+          "printed": "Alexey VOSTRIKOV",
+          "id": "42119",
+          "basis": "ordered"
+        },
+        {
+          "results_row": 1226,
+          "seat": "ICF_ID2",
+          "printed": "Jana JEŽOVÁ",
+          "id": "42362",
+          "basis": "ordered"
+        }
+      ]
     }
   ]
 }
