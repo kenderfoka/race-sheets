@@ -10,8 +10,8 @@
   "dates": "2013-05-17/2013-05-19",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-10-27T20:22:14Z",
-  "grade": "FAIL",
+  "generated_at_utc": "2026-12-29T12:26:56Z",
+  "grade": "PERFECT",
   "gaps": [],
   "note": "Racice 2013 organiser results book prints each race start to the minute (written HH:MM:00) and the day on each page header. RESULT = printed time. Rows printed out of rank order keep the printed rank. Names printed FAMILY Given, bound by bind_seat. No ICF ids printed.",
   "race_numbers_missing": [],
@@ -29374,14 +29374,14 @@
     {
       "kind": "xlsx",
       "name": "Racice_2013_WC_Results.xlsx",
-      "sha256": "232da4ef456a5681bcbd5ebb85faed6dbe1b1322b3424fa3672d7613b3587e36",
-      "bytes": 98144
+      "sha256": "b1f9cf289a8d325b9ea5469eb6cd574e2236edeccbc49e215d24a922192fa30f",
+      "bytes": 98277
     }
   ],
   "output_xlsx": "Racice_2013_WC_Results.xlsx",
-  "output_xlsx_sha256": "232da4ef456a5681bcbd5ebb85faed6dbe1b1322b3424fa3672d7613b3587e36",
+  "output_xlsx_sha256": "b1f9cf289a8d325b9ea5469eb6cd574e2236edeccbc49e215d24a922192fa30f",
   "checks": {
-    "start-times": "fail: A 65 rows without START_DATE/START_TIME",
+    "start-times": "pass",
     "phases": "pass",
     "crews": "pass",
     "OBS": "pass",
@@ -29391,13 +29391,10 @@
     "fixtures": "pass"
   },
   "audit": {
-    "fails": [
-      "A 65 rows without START_DATE/START_TIME"
-    ],
-    "nfails": 1,
+    "fails": [],
+    "nfails": 0,
     "warns": []
   },
-  "reason_code": "AUDITOR_FAIL",
   "check_diff_summaries": {
     "phases": "sheet_audit C on Racice 2013 organiser results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf (official results, ICF results archive)",
     "start-times": "START_TIME = race start printed in each race header of Racice 2013 organiser results book https://cdn.paddleworldwide.com/media/racice_2013_canoe_sprint_world_cup.pdf (official results, ICF results archive); sheet_audit A/B/D",
@@ -29433,7 +29430,7 @@
       }
     }
   },
-  "updated_at": "2026-10-27T20:22:14Z",
+  "updated_at": "2026-12-29T12:26:56Z",
   "name_change_log": [
     {
       "results_row": 7,
@@ -29847,6 +29844,59 @@
       "previous_label": "sheets.PERSONS.rows",
       "new_label": "sheets.PERSONS.rows",
       "rule": "t71 (MAINTAINER_ANSWERS_2026-10-27): the manifest PERSONS row count was stale (292 vs 317 PERSONS data rows in the published xlsx); now the actual count 318 after 1 PERSONS rows added for the approved C3 binds; correction of the log, no seat change"
+    }
+  ],
+  "heat_times": [
+    {
+      "race": "153",
+      "unit": "M SENIOR C1 5000 final A",
+      "date": "2013-05-19",
+      "heat_time": "14:14:00",
+      "source": "his photos",
+      "first_photo": "20130519-00843_Racice.jpg",
+      "photos": [
+        "20130519-00843_Racice.jpg"
+      ],
+      "ruling": "Order 23 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "1229-1242",
+      "was": null,
+      "order": "orders/236/issue.md",
+      "first_photo_time": "14:14:26",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    },
+    {
+      "race": "154",
+      "unit": "W SENIOR K1 5000 final A",
+      "date": "2013-05-19",
+      "heat_time": "14:45:00",
+      "source": "his photos",
+      "first_photo": "20130519-00849_Racice.jpg",
+      "photos": [
+        "20130519-00849_Racice.jpg"
+      ],
+      "ruling": "Order 23 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "1243-1260",
+      "was": null,
+      "order": "orders/236/issue.md",
+      "first_photo_time": "14:45:24",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
+    },
+    {
+      "race": "155",
+      "unit": "M SENIOR K1 5000 final A",
+      "date": "2013-05-19",
+      "heat_time": "15:15:00",
+      "source": "his photos",
+      "first_photo": "20130519-00915_Racice.jpg",
+      "photos": [
+        "20130519-00915_Racice.jpg"
+      ],
+      "ruling": "Order 23 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": "1261-1293",
+      "was": null,
+      "order": "orders/236/issue.md",
+      "first_photo_time": "15:15:09",
+      "printed_clock": "none: the results book prints the day only on this 5000 m page, and the book has no programme page"
     }
   ]
 }
