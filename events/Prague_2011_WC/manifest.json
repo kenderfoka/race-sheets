@@ -9,13 +9,13 @@
   "sheet": "Prague_2011_WC_start.xlsx",
   "grade": "PERFECT",
   "gaps": [],
-  "generated_at_utc": "2026-12-29T12:01:30Z",
-  "updated_at": "2026-12-29T12:01:30Z",
+  "generated_at_utc": "2026-12-29T17:47:55Z",
+  "updated_at": "2026-12-29T17:47:55Z",
   "files": [
     {
       "kind": "xlsx",
       "name": "Prague_2011_WC_start.xlsx",
-      "sha256": "4535435ea9e5bbb5e7f1a74779607e8295fce193613748cc274ece97b775aa44"
+      "sha256": "a9f7de04e4aad9c577199f4c660b8f9232b11db87979129742804840e1fa7bd9"
     }
   ],
   "row_count": 711,
@@ -8290,10 +8290,10 @@
       "note": "programme session block start written on every boat of the session; the classes of one printed block share its start (maintainer 2026-10-19c)"
     }
   ],
-  "start_times_kind": "block+photo+heat",
+  "start_times_kind": "per_boat",
   "time_kind_counts": {
-    "per_boat": 521,
-    "block": 190
+    "per_boat": 711,
+    "block": 0
   },
   "block_times": [
     {
@@ -8411,7 +8411,7 @@
     }
   ],
   "bib_log": "forerunner bibs kept as printed (F1..Fn)",
-  "start_time_note": "Heats (and heat forerunners): printed per-boat scheduled start-list clocks (PWW zip start lists). RU481 (t168u, RULINGS.md at race-desk main a327b07) replaces the RU447 one-clock-per-class times (which had been set from late-field photos) on the K1M semi-final and final of 13 August and the C2M semi-final and final of 14 August. Each boat takes the race's first start plus (its place in the start order − 1) × the interval (2:00 in the semis, 2:30 in the finals). The races are not moved to their last starters' photos. No printed class start was found in the PWW zip; first starts are those the Lab check measured from his photos on #178: K1M semi 10:48, K1M final 13:20, C2M semi 10:35, C2M final 12:36. Start order: there is no Race Analysis page in the zip; order taken as reverse official heat rank (semis) or reverse official semi-final rank (finals) from the PWW result PDFs (sha256 of the zip 67b46288…1a68). C2M final boats bib 13 and bib 16 (tied 3rd in the semi at 104.51) left unchanged: the book does not fix places 7 and 8. Other classes in the blocks stay on the programme block starts.",
+  "start_time_note": "Heats (and heat forerunners): printed per-boat scheduled start-list clocks (PWW zip start lists). RU481 (t168u, RULINGS.md at race-desk main a327b07) replaces the RU447 one-clock-per-class times (which had been set from late-field photos) on the K1M semi-final and final of 13 August and the C2M semi-final and final of 14 August. Each boat takes the race's first start plus (its place in the start order − 1) × the interval (2:00 in the semis, 2:30 in the finals). The races are not moved to their last starters' photos. No printed class start was found in the PWW zip; first starts are those the Lab check measured from his photos on #178: K1M semi 10:48, K1M final 13:20, C2M semi 10:35, C2M final 12:36. Start order: there is no Race Analysis page in the zip; order taken as reverse official heat rank (semis) or reverse official semi-final rank (finals) from the PWW result PDFs (sha256 of the zip 67b46288…1a68). C2M final boats bib 13 and bib 16 (tied 3rd in the semi at 104.51) left unchanged: the book does not fix places 7 and 8. Other classes in the blocks stay on the programme block starts. Later (2026-12-29): the ten semifinals and finals of 13-14 August take each boat's printed start, by bib, from the live.results.cz SS_* and SF_* start lists recorded in per_boat_times (RU481, RU329, RU447). Those printed clocks supersede the earlier block, photo and derived times wherever the lists print the boat.",
   "corrections_log": [
     {
       "row": 82,
@@ -8752,50 +8752,178 @@
       }
     ]
   },
-  "heat_times": [
+  "heat_times": [],
+  "per_boat_times": [
     {
-      "unit": "MC1 Semifinal 1",
+      "unit": "C1M Semifinal",
       "date": "2011-08-13",
-      "heat_time": "09:00:00",
-      "source": "his photos",
-      "first_photo": "20110813-00910_Prague.jpg",
-      "photos": [
-        "20110813-00910_Prague.jpg"
-      ],
-      "ruling": "Order 17 (RU447, RU411, RU412, RU490, RU361, RU379)"
+      "race_number": 522,
+      "rows": 30,
+      "timed": 30,
+      "first": "09:00:00",
+      "last": "09:58:00",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SS_C1M.PDF",
+      "sha256": "f8b6621b7b48901fef20f39998f66fea0804009eb3c33ca06561654476fb0c75",
+      "printed_list": "SEMIFINAL START LIST, C1 MEN, Sat 13 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "12.08.1988 / 13:20:56",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
     },
     {
-      "unit": "WC1 Semifinal 1",
+      "unit": "C1W Semifinal",
       "date": "2011-08-13",
-      "heat_time": "10:09:00",
-      "source": "his photos",
-      "first_photo": "20110813-01022_Prague.jpg",
-      "photos": [
-        "20110813-01022_Prague.jpg"
-      ],
-      "ruling": "Order 17 (RU447, RU411, RU412, RU490, RU361, RU379)"
+      "race_number": 523,
+      "rows": 20,
+      "timed": 20,
+      "first": "10:04:00",
+      "last": "10:42:00",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SS_C1W.PDF",
+      "sha256": "f41f7e5296e8920e858375c6155796bf9f101bf1d94f02683a04f05ba9cba6bd",
+      "printed_list": "SEMIFINAL START LIST, C1 WOMEN, Sat 13 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "12.08.1988 / 13:44:15",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
     },
     {
-      "unit": "WC1 Final 1",
+      "unit": "K1M Semifinal",
       "date": "2011-08-13",
-      "heat_time": "13:05:00",
-      "source": "his photos",
-      "first_photo": "20110813-01200_Prague.jpg",
-      "photos": [
-        "20110813-01200_Prague.jpg"
-      ],
-      "ruling": "Order 17 (RU447, RU411, RU412, RU490, RU361, RU379)"
+      "race_number": 524,
+      "rows": 40,
+      "timed": 40,
+      "first": "10:48:00",
+      "last": "12:06:00",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SS_K1M.PDF",
+      "sha256": "a94167d5f7ad0564218937d6154790874791ac03fe290c74fddd9e78b0ca51e1",
+      "printed_list": "SEMIFINAL START LIST, K1 MEN, Sat 13 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "12.08.1988 / 20:13:11",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
     },
     {
-      "unit": "WK1 Semifinal 1",
+      "unit": "C1M Final",
+      "date": "2011-08-13",
+      "race_number": 525,
+      "rows": 10,
+      "timed": 10,
+      "first": "12:20:00",
+      "last": "12:42:30",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SF_C1M.PDF",
+      "sha256": "77c0f1fc90986ef3dd718f98cd728961c11105921526e99ceb7d5250db160697",
+      "printed_list": "FINAL START LIST, C1 MEN, Sat 13 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "13.08.1988 / 10:26:07",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
+    },
+    {
+      "unit": "C1W Final",
+      "date": "2011-08-13",
+      "race_number": 526,
+      "rows": 10,
+      "timed": 10,
+      "first": "12:50:00",
+      "last": "13:12:30",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SF_C1W.PDF",
+      "sha256": "3d9428aa2e9da443e33be79f6c660df21ba8048eaecd1267de1c8a5219976cf5",
+      "printed_list": "FINAL START LIST, C1 WOMEN, Sat 13 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "13.08.1988 / 11:06:14",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
+    },
+    {
+      "unit": "K1M Final",
+      "date": "2011-08-13",
+      "race_number": 527,
+      "rows": 10,
+      "timed": 10,
+      "first": "13:20:00",
+      "last": "13:42:30",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SF_K1M.PDF",
+      "sha256": "7911414a859624a8e0bab93300668c0fd30c1efa2544cd03ea52b8f0e04c2e21",
+      "printed_list": "FINAL START LIST, K1 MEN, Sat 13 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "13.08.1988 / 13:49:38",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
+    },
+    {
+      "unit": "K1W Semifinal",
       "date": "2011-08-14",
-      "heat_time": "09:30:00",
-      "source": "his photos",
-      "first_photo": "20110814-01523_Prague.jpg",
-      "photos": [
-        "20110814-01523_Prague.jpg"
-      ],
-      "ruling": "Order 17 (RU447, RU411, RU412, RU490, RU361, RU379)"
+      "race_number": 529,
+      "rows": 30,
+      "timed": 30,
+      "first": "09:30:00",
+      "last": "10:28:00",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SS_K1W.PDF",
+      "sha256": "c322b9b0b1925728a769370e20e7214682d201654df27414f8dd5f2a4ba9c931",
+      "printed_list": "SEMIFINAL START LIST, K1 WOMEN, Sun 14 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "12.08.1988 / 19:42:03",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
+    },
+    {
+      "unit": "C2M Semifinal",
+      "date": "2011-08-14",
+      "race_number": 528,
+      "rows": 20,
+      "timed": 20,
+      "first": "10:34:00",
+      "last": "11:12:00",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SS_C2M.PDF",
+      "sha256": "59a0354185c28503e5f1d0dfa90d0e07b2bb31a00f15bd711063576b5ed81212",
+      "printed_list": "SEMIFINAL START LIST, C2 MEN, Sun 14 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "12.08.1988 / 14:06:40",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
+    },
+    {
+      "unit": "K1W Final",
+      "date": "2011-08-14",
+      "race_number": 530,
+      "rows": 10,
+      "timed": 10,
+      "first": "12:05:00",
+      "last": "12:27:30",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SF_K1W.PDF",
+      "sha256": "5f4e62a1665e2455c345f1a8d7b8afbc3572d107d7a57775c0e7ea9d1d146845",
+      "printed_list": "SEMIFINAL START LIST, K1 WOMEN, Sun 14 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "14.08.1988 / 10:40:44",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447",
+      "note": "The SF_K1W file is headed 'SEMIFINAL START LIST', but it holds the ten finalists, 12:05:00-12:27:30 at 2:30 intervals, matching the programme's 14 Aug final block for K1W; the 30-boat semifinal is SS_K1W at 09:30:00-10:28:00."
+    },
+    {
+      "unit": "C2M Final",
+      "date": "2011-08-14",
+      "race_number": 531,
+      "rows": 10,
+      "timed": 10,
+      "first": "12:35:00",
+      "last": "12:57:30",
+      "source": "https://live.results.cz/data/2011/2011ICFCSWC/pdf/SF_C2M.PDF",
+      "sha256": "ae5792e39fd55621a689663eef96fe7d5e691b56f3c631723bdaf3e352b8f769",
+      "printed_list": "FINAL START LIST, C2 MEN, Sun 14 Aug 2011, Start Time 1st Run per bib",
+      "list_printed": "14.08.1988 / 11:35:59",
+      "joined_by": "Bib boat; Gender, Event, Phase and Start date",
+      "unmatched_bibs": [],
+      "list_only_bibs": [],
+      "ruling": "RU481, RU329, RU447"
     }
   ]
 }
