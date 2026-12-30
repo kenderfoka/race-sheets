@@ -10,7 +10,7 @@
   "dates": "2010-05-07/2010-05-09",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-12-30T17:47:02Z",
+  "generated_at_utc": "2026-12-30T18:43:52Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "2010 ICF Canoe Sprint World Cup + paracanoe races, Vichy (7-9 May 2010), one results book. START_TIME from the book's DAILY RESULTS SUMMARY pages (scheduled H:MM -> HH:MM:00). TEAM = NOC without the printed boat suffix (FRA1 -> FRA). Para classes pre-2015 spelling 'K1 (LTA)'; 'C1 VA' as printed (MAINTAINER_ANSWERS_2026-10-19 Q54). Results pages for races 28 and 54-61 are not in the book (Q55). Races 28 and 54-61 built from the DAILY RESULTS SUMMARY (MAINTAINER_ANSWERS_2026-10-19b Q66b): rank, nation, result and start time as printed; no lanes, crew seats empty (summary_rows_log).",
@@ -28697,12 +28697,11 @@
       "results_row": 1248,
       "seat": "ICF_ID1",
       "source_printed_name": "Tim HORNSBY",
-      "action": "bound_by_name_unconfirmed",
-      "source": "pww+bence",
+      "action": "no_icf_id",
+      "source": "daily_results_summary",
       "team": "USA",
-      "new_id": "42358",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Rule 3 (variant/compound unique): bound 42358 (Timothy HORNSBY), also_ids=[]",
-      "printed_form": "Tim HORNSBY"
+      "evidence": "MAINTAINER_ANSWERS_2026-10-23 damaged-print rule -> no_icf_id: no name printed for this seat in the source; seat empty",
+      "detail": "MAINTAINER_ANSWERS_2026-10-23 damaged-print rule -> no_icf_id: no name printed for this seat in the source; seat empty; 42358 is held for the maintainer's word on the printed name (finding-8e2496ad80), per the check message 20261230T184055Z-check on pulls/258"
     },
     {
       "results_row": 1249,
@@ -29073,12 +29072,12 @@
     {
       "kind": "xlsx",
       "name": "Vichy_2010_WC_Results.xlsx",
-      "sha256": "1747ca06a56e6d2c27f50dcd7b35d1372a683085684424ff29cc8d7cac972322",
-      "bytes": 89274
+      "sha256": "ba98f8b6c1ea351cc7b83ac29335654f4385b1624e6f52df301d0df4e86cad93",
+      "bytes": 89269
     }
   ],
   "output_xlsx": "Vichy_2010_WC_Results.xlsx",
-  "output_xlsx_sha256": "1747ca06a56e6d2c27f50dcd7b35d1372a683085684424ff29cc8d7cac972322",
+  "output_xlsx_sha256": "ba98f8b6c1ea351cc7b83ac29335654f4385b1624e6f52df301d0df4e86cad93",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -29147,7 +29146,7 @@
       }
     }
   },
-  "updated_at": "2026-12-30T17:47:02Z",
+  "updated_at": "2026-12-30T18:43:52Z",
   "races_not_printed": [],
   "held_question": null,
   "appended_rows_log": [
