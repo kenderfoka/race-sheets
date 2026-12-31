@@ -10,8 +10,8 @@
   "dates": "2011-05-27/2011-05-29",
   "discipline": "sprint",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-12-31T19:20:53Z",
-  "grade": "FAIL",
+  "generated_at_utc": "2026-12-31T20:13:32Z",
+  "grade": "USABLE",
   "gaps": [
     "ranks_missing"
   ],
@@ -36016,14 +36016,14 @@
     {
       "kind": "xlsx",
       "name": "Duisburg_2011_WC_Results.xlsx",
-      "sha256": "b537f85cb73cf35df91954d236596c322b45a5056962f4e1f144f8383285de0b",
-      "bytes": 104181
+      "sha256": "fe387de3a65d3df7424af8cf81c555478280cf4a2df7bc3de54c8853de8a0e80",
+      "bytes": 104178
     }
   ],
   "output_xlsx": "Duisburg_2011_WC_Results.xlsx",
-  "output_xlsx_sha256": "b537f85cb73cf35df91954d236596c322b45a5056962f4e1f144f8383285de0b",
+  "output_xlsx_sha256": "fe387de3a65d3df7424af8cf81c555478280cf4a2df7bc3de54c8853de8a0e80",
   "checks": {
-    "start-times": "fail: race 72 men's K1 1000 m final B has no printed start time; START_TIME left empty on rows 589-590",
+    "start-times": "pass",
     "phases": "pass",
     "crews": "pass",
     "OBS": "pass",
@@ -36039,7 +36039,7 @@
   },
   "check_diff_summaries": {
     "phases": "sheet_audit C on 2011 ICF Canoe Sprint World Cup Duisburg results book (IMAS Timesystem), ICF results archive (https://cdn.paddleworldwide.com/media/2011_icf_canoe_sprint_world_cup_3_-_duisburg_germany_-_full_results.pdf)",
-    "start-times": "START_TIME = race start printed in 2011 ICF Canoe Sprint World Cup Duisburg results book (IMAS Timesystem), ICF results archive (https://cdn.paddleworldwide.com/media/2011_icf_canoe_sprint_world_cup_3_-_duisburg_germany_-_full_results.pdf); sheet_audit A/B/D",
+    "start-times": "START_TIME = race start printed in 2011 ICF Canoe Sprint World Cup Duisburg results book (IMAS Timesystem), ICF results archive (https://cdn.paddleworldwide.com/media/2011_icf_canoe_sprint_world_cup_3_-_duisburg_germany_-_full_results.pdf); sheet_audit A/B/D; race 72 (rows 589-590) START_TIME 10:46:00 set from his photos, not printed (heat_times, RU447/RU411/RU412)",
     "crews": "crew size vs class on 2011 ICF Canoe Sprint World Cup Duisburg results book (IMAS Timesystem), ICF results archive (https://cdn.paddleworldwide.com/media/2011_icf_canoe_sprint_world_cup_3_-_duisburg_germany_-_full_results.pdf)",
     "OBS": "DNS/DNF/DSQ verbatim from 2011 ICF Canoe Sprint World Cup Duisburg results book (IMAS Timesystem), ICF results archive (https://cdn.paddleworldwide.com/media/2011_icf_canoe_sprint_world_cup_3_-_duisburg_germany_-_full_results.pdf)",
     "RANK vs official results": "RANK = rank column of 2011 ICF Canoe Sprint World Cup Duisburg results book (IMAS Timesystem), ICF results archive (https://cdn.paddleworldwide.com/media/2011_icf_canoe_sprint_world_cup_3_-_duisburg_germany_-_full_results.pdf) (rank_oracle)",
@@ -36090,7 +36090,7 @@
       }
     }
   },
-  "updated_at": "2026-12-31T19:20:53Z",
+  "updated_at": "2026-12-31T20:13:32Z",
   "appended_rows_log": [
     {
       "at": "2026-10-19T15:05:00+02:00",
@@ -38304,6 +38304,14 @@
       "new": null,
       "rule": "PADDLETAGGER_CONTRACT.md Grades: reason_code is present only on FAIL; grade is USABLE (gap ranks_missing), so the field is removed (race-sheets#184 history check finding-4770b44883); correction of the log, no seat change",
       "logged_at_utc": "2026-11-30T21:17:23Z"
+    },
+    {
+      "kind": "log",
+      "field": "reason_code",
+      "previous": "SCHEDULE_MISSING",
+      "new": null,
+      "rule": "PADDLETAGGER_CONTRACT.md Grades: reason_code only on FAIL; race 72 now timed from his photos (RU447/RU411/RU412), so no race lacks START_TIME; grade USABLE (gap ranks_missing)",
+      "logged_at_utc": "2026-12-31T20:13:32Z"
     }
   ],
   "added_rows_log": [
@@ -38398,7 +38406,7 @@
       },
       "final_b": {
         "race": 72,
-        "note": "The results book has no page for race 72 and no other official list of this B final. Added only the boats shown by photos. Rank and result empty. No printed start time, so START_TIME empty.",
+        "note": "The results book has no page for race 72 and no other official list of this B final. Added only the boats shown by photos. Rank and result empty. No printed start time; START_TIME 10:46:00 set from his photos (heat_times), history check message pulls/317/messages/20261231T200315Z-check.md.",
         "rows": [
           589,
           590
@@ -38430,5 +38438,26 @@
       }
     }
   ],
-  "reason_code": "SCHEDULE_MISSING"
+  "heat_times": [
+    {
+      "race": "72",
+      "unit": "M SENIOR K1 1000 final B",
+      "date": "2011-05-28",
+      "heat_time": "10:46:00",
+      "source": "his photos",
+      "first_photo": "20110528-00602_Duisburg.jpg",
+      "photos": [
+        "20110528-00602_Duisburg.jpg",
+        "20110528-00603_Duisburg.jpg",
+        "20110528-00606_Duisburg.jpg"
+      ],
+      "ruling": "RU447, RU411, RU412 (history check message pulls/317/messages/20261231T200315Z-check.md, findings round 1)",
+      "rows": "589-590",
+      "was": null,
+      "order": "orders/316/issue.md",
+      "first_photo_time": "10:49:05",
+      "printed_clock": "none: the results book has no page for race 72 and no other official list prints it",
+      "method": "start no later than the first photo (RU412), on the day's 7-minute finals grid (73 09:15, 74 09:22, 75 09:29; 78 10:32, 79 10:39, 80 11:00, 81 11:07): 10:46 is the last free slot before 10:49:05 (10:53 is after it). Photo lag on the same morning's printed starts: 73 +3:19, 75 +3:42, 78 +3:41, 79 +3:47, 80 +3:09; race 72 at 10:46 gives +3:05 to +3:17. No photos of 28 May before 09:18, so the book's race-number order (between 71 08:40 and 73 09:15) cannot be tested by photos."
+    }
+  ]
 }
