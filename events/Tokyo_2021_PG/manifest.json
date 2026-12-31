@@ -12,11 +12,9 @@
  "dates": "2021-09-02/2021-09-04",
  "discipline": "sprint",
  "start_times": "scheduled",
- "generated_at_utc": "2026-11-11T06:10:33Z",
- "grade": "USABLE",
- "gaps": [
-  "icf_ids_incomplete"
- ],
+ "generated_at_utc": "2026-12-31T13:24:31Z",
+ "grade": "PERFECT",
+ "gaps": [],
  "note": "ICF Olympic OVR results book prints each race Start Time to the minute (ICF results archive per-race clocks are scheduled per VENDOR_MAP; written HH:MM:00). Event bibs are not ICF ids (BIB_BOAT empty). No ICF ids printed: seats bound by name, nation and gender under the Olympic Games rule (bound_by_name, no profile check). Tokyo 2020 Paralympics: PWW profiles do not list this competition (checked 2026-11-11 on bound athletes' profiles, which list 2016 PARALYMPIC GAMES but no 2020/2021 Paralympic Games), so seats are bound by name, nation and gender and logged bound_by_name_unconfirmed as Paris_2024_PG was under Q45 (extension to Tokyo asked on the PR). TEAM written as printed for RPC (Russian Paralympic Committee, 8 athletes) and RPT (Refugee Paralympic Team, 1 athlete): neither is in the contract team map; their 25 seats are emptied (gap icf_ids_incomplete) with name-only candidates logged, question on the PR.",
  "race_numbers_missing": [],
  "issues": [],
@@ -2118,21 +2116,51 @@
    "results_row": 6,
    "seat": "ICF_ID1",
    "source_printed_name": "Pavel GROMOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Pavel GROMOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56560 Pavel GROMOV RUS 1977-04-05 (dup 160161 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56560",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Pavel GROMOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56560 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Pavel GROMOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56560 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 6,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Pavel GROMOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Pavel GROMOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56560 Pavel GROMOV RUS 1977-04-05 (dup 160161 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 7,
    "seat": "ICF_ID1",
    "source_printed_name": "Anas AL KHALIFA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPT",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "106462",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 7,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Anas AL KHALIFA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+    "team": "RPT",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 8,
@@ -2208,11 +2236,26 @@
    "results_row": 15,
    "seat": "ICF_ID1",
    "source_printed_name": "Mariia NIKIFOROVA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Mariia NIKIFOROVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 69194 Mariia NIKIFOROVA RUS 1986-11-01; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "69194",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Mariia NIKIFOROVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 69194 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Mariia NIKIFOROVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 69194 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 15,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Mariia NIKIFOROVA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Mariia NIKIFOROVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 69194 Mariia NIKIFOROVA RUS 1986-11-01; seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 16,
@@ -2508,11 +2551,26 @@
    "results_row": 45,
    "seat": "ICF_ID1",
    "source_printed_name": "Leonid KRYLOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Leonid KRYLOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56556 Leonid KRYLOV RUS 1980-02-02 (dup 160160 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56556",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Leonid KRYLOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56556 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Leonid KRYLOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56556 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 45,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Leonid KRYLOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Leonid KRYLOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56556 Leonid KRYLOV RUS 1980-02-02 (dup 160160 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 46,
@@ -2608,11 +2666,26 @@
    "results_row": 55,
    "seat": "ICF_ID1",
    "source_printed_name": "Alexandra DUPIK",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Alexandra DUPIK'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47396 Alexandra DUPIK RUS 1986-10-05 (dup 160157 Aleksandra DUPIK AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47396",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Alexandra DUPIK on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47396 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Alexandra DUPIK on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47396 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 55,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Alexandra DUPIK",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Alexandra DUPIK'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47396 Alexandra DUPIK RUS 1986-10-05 (dup 160157 Aleksandra DUPIK AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 56,
@@ -2788,11 +2861,26 @@
    "results_row": 73,
    "seat": "ICF_ID1",
    "source_printed_name": "Nadezda ANDREEVA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Nadezda ANDREEVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56561 Nadezda ANDREEVA RUS 1978-11-01 (dup 160158 Nadezhda ANDREEVA AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56561",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Nadezda ANDREEVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56561 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Nadezda ANDREEVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56561 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 73,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Nadezda ANDREEVA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Nadezda ANDREEVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56561 Nadezda ANDREEVA RUS 1978-11-01 (dup 160158 Nadezhda ANDREEVA AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 74,
@@ -2838,11 +2926,26 @@
    "results_row": 78,
    "seat": "ICF_ID1",
    "source_printed_name": "Igor KOROBEYNIKOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Igor KOROBEYNIKOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47395 Igor KOROBEYNIKOV RUS 1978-07-27 (dup 160122 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47395",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Igor KOROBEYNIKOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47395 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Igor KOROBEYNIKOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47395 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 78,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Igor KOROBEYNIKOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Igor KOROBEYNIKOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47395 Igor KOROBEYNIKOV RUS 1978-07-27 (dup 160122 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 79,
@@ -2868,11 +2971,26 @@
    "results_row": 81,
    "seat": "ICF_ID1",
    "source_printed_name": "Anas AL KHALIFA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPT",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "106462",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 81,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Anas AL KHALIFA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+    "team": "RPT",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 82,
@@ -3118,11 +3236,26 @@
    "results_row": 106,
    "seat": "ICF_ID1",
    "source_printed_name": "Egor FIRSOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Egor FIRSOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47387 Egor FIRSOV RUS 1989-01-23; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47387",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Egor FIRSOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47387 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Egor FIRSOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47387 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 106,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Egor FIRSOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Egor FIRSOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47387 Egor FIRSOV RUS 1989-01-23; seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 107,
@@ -3168,11 +3301,26 @@
    "results_row": 111,
    "seat": "ICF_ID1",
    "source_printed_name": "Pavel GROMOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Pavel GROMOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56560 Pavel GROMOV RUS 1977-04-05 (dup 160161 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56560",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Pavel GROMOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56560 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Pavel GROMOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56560 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 111,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Pavel GROMOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Pavel GROMOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56560 Pavel GROMOV RUS 1977-04-05 (dup 160161 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 112,
@@ -3248,21 +3396,51 @@
    "results_row": 119,
    "seat": "ICF_ID1",
    "source_printed_name": "Anas AL KHALIFA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPT",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "106462",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 119,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Anas AL KHALIFA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+    "team": "RPT",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 120,
    "seat": "ICF_ID1",
    "source_printed_name": "Mariia NIKIFOROVA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Mariia NIKIFOROVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 69194 Mariia NIKIFOROVA RUS 1986-11-01; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "69194",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Mariia NIKIFOROVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 69194 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Mariia NIKIFOROVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 69194 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 120,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Mariia NIKIFOROVA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Mariia NIKIFOROVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 69194 Mariia NIKIFOROVA RUS 1986-11-01; seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 121,
@@ -3578,11 +3756,26 @@
    "results_row": 152,
    "seat": "ICF_ID1",
    "source_printed_name": "Anas AL KHALIFA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPT",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "106462",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 152,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Anas AL KHALIFA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+    "team": "RPT",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 153,
@@ -3648,11 +3841,26 @@
    "results_row": 159,
    "seat": "ICF_ID1",
    "source_printed_name": "Pavel GROMOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Pavel GROMOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56560 Pavel GROMOV RUS 1977-04-05 (dup 160161 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56560",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Pavel GROMOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56560 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Pavel GROMOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56560 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 159,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Pavel GROMOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Pavel GROMOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56560 Pavel GROMOV RUS 1977-04-05 (dup 160161 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 160,
@@ -3728,11 +3936,26 @@
    "results_row": 167,
    "seat": "ICF_ID1",
    "source_printed_name": "Mariia NIKIFOROVA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Mariia NIKIFOROVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 69194 Mariia NIKIFOROVA RUS 1986-11-01; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "69194",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Mariia NIKIFOROVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 69194 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Mariia NIKIFOROVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 69194 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 167,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Mariia NIKIFOROVA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Mariia NIKIFOROVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 69194 Mariia NIKIFOROVA RUS 1986-11-01; seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 168,
@@ -3978,11 +4201,26 @@
    "results_row": 192,
    "seat": "ICF_ID1",
    "source_printed_name": "Leonid KRYLOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Leonid KRYLOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56556 Leonid KRYLOV RUS 1980-02-02 (dup 160160 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56556",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Leonid KRYLOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56556 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Leonid KRYLOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56556 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 192,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Leonid KRYLOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Leonid KRYLOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56556 Leonid KRYLOV RUS 1980-02-02 (dup 160160 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 193,
@@ -4108,11 +4346,26 @@
    "results_row": 205,
    "seat": "ICF_ID1",
    "source_printed_name": "Alexandra DUPIK",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Alexandra DUPIK'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47396 Alexandra DUPIK RUS 1986-10-05 (dup 160157 Aleksandra DUPIK AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47396",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Alexandra DUPIK on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47396 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Alexandra DUPIK on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47396 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 205,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Alexandra DUPIK",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Alexandra DUPIK'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47396 Alexandra DUPIK RUS 1986-10-05 (dup 160157 Aleksandra DUPIK AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 206,
@@ -4198,11 +4451,26 @@
    "results_row": 214,
    "seat": "ICF_ID1",
    "source_printed_name": "Nadezda ANDREEVA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Nadezda ANDREEVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56561 Nadezda ANDREEVA RUS 1978-11-01 (dup 160158 Nadezhda ANDREEVA AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56561",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Nadezda ANDREEVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56561 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Nadezda ANDREEVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56561 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 214,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Nadezda ANDREEVA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Nadezda ANDREEVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56561 Nadezda ANDREEVA RUS 1978-11-01 (dup 160158 Nadezhda ANDREEVA AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 215,
@@ -4298,11 +4566,26 @@
    "results_row": 224,
    "seat": "ICF_ID1",
    "source_printed_name": "Igor KOROBEYNIKOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Igor KOROBEYNIKOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47395 Igor KOROBEYNIKOV RUS 1978-07-27 (dup 160122 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47395",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Igor KOROBEYNIKOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47395 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Igor KOROBEYNIKOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47395 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 224,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Igor KOROBEYNIKOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Igor KOROBEYNIKOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47395 Igor KOROBEYNIKOV RUS 1978-07-27 (dup 160122 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 225,
@@ -4328,11 +4611,26 @@
    "results_row": 227,
    "seat": "ICF_ID1",
    "source_printed_name": "Anas AL KHALIFA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPT",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "106462",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Anas AL KHALIFA on this row, printed team RPT. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 106462 as ordered. TEAM written EOR as Tokyo_2021_OG writes the refugee team EOR; printed code RPT kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 227,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Anas AL KHALIFA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Anas AL KHALIFA'; printed team RPT is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPT, so the nation check cannot pass; name-only candidate: 106462 Anas AL KHALIFA nationality SYR, federation GER, 1993-04-06; seat left empty pending ruling (PR question)",
+    "team": "RPT",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 228,
@@ -4448,11 +4746,26 @@
    "results_row": 239,
    "seat": "ICF_ID1",
    "source_printed_name": "Egor FIRSOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Egor FIRSOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47387 Egor FIRSOV RUS 1989-01-23; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47387",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Egor FIRSOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47387 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Egor FIRSOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47387 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 239,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Egor FIRSOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Egor FIRSOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47387 Egor FIRSOV RUS 1989-01-23; seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 240,
@@ -4568,11 +4881,26 @@
    "results_row": 251,
    "seat": "ICF_ID1",
    "source_printed_name": "Alexandra DUPIK",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Alexandra DUPIK'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47396 Alexandra DUPIK RUS 1986-10-05 (dup 160157 Aleksandra DUPIK AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47396",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Alexandra DUPIK on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47396 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Alexandra DUPIK on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47396 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 251,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Alexandra DUPIK",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Alexandra DUPIK'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47396 Alexandra DUPIK RUS 1986-10-05 (dup 160157 Aleksandra DUPIK AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 252,
@@ -4698,11 +5026,26 @@
    "results_row": 264,
    "seat": "ICF_ID1",
    "source_printed_name": "Nadezda ANDREEVA",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Nadezda ANDREEVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56561 Nadezda ANDREEVA RUS 1978-11-01 (dup 160158 Nadezhda ANDREEVA AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "56561",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Nadezda ANDREEVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56561 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Nadezda ANDREEVA on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 56561 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 264,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Nadezda ANDREEVA",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Nadezda ANDREEVA'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 56561 Nadezda ANDREEVA RUS 1978-11-01 (dup 160158 Nadezhda ANDREEVA AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 265,
@@ -4758,11 +5101,26 @@
    "results_row": 270,
    "seat": "ICF_ID1",
    "source_printed_name": "Igor KOROBEYNIKOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Igor KOROBEYNIKOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47395 Igor KOROBEYNIKOV RUS 1978-07-27 (dup 160122 AIN, same DOB); seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47395",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Igor KOROBEYNIKOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47395 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Igor KOROBEYNIKOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47395 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 270,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Igor KOROBEYNIKOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Igor KOROBEYNIKOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47395 Igor KOROBEYNIKOV RUS 1978-07-27 (dup 160122 AIN, same DOB); seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 271,
@@ -4898,11 +5256,26 @@
    "results_row": 284,
    "seat": "ICF_ID1",
    "source_printed_name": "Egor FIRSOV",
-   "action": "emptied",
-   "source": "pww+bence",
-   "evidence": "printed_name='Egor FIRSOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47387 Egor FIRSOV RUS 1989-01-23; seat left empty pending ruling (PR question)",
+   "action": "corrected",
+   "source": "ruling",
+   "ruling": "Order 43",
    "team": "RPC",
-   "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete"
+   "new_id": "47387",
+   "basis": "ordered",
+   "detail": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Egor FIRSOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47387 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "evidence": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327; extend false). The official results book sources/n27/Tokyo_2021_PG.pdf sha256 649683b1a5d3bd45359ca130fe1fd41e3b682bad8c34608e950cef5319ac8ebc prints Egor FIRSOV on this row, printed team RPC. The id is the one the other sheets of 2013 to 2024 give the same printed name. Bound ICF_ID1 47387 as ordered. TEAM written RUS as Tokyo_2021_OG writes the ROC athletes RUS; printed code RPC kept in rpc_rpt_log.",
+   "superseded": {
+    "results_row": 284,
+    "seat": "ICF_ID1",
+    "source_printed_name": "Egor FIRSOV",
+    "action": "emptied",
+    "source": "pww+bence",
+    "evidence": "printed_name='Egor FIRSOV'; printed team RPC is not in the contract team map (map_team covers AIN-A/RCF/ROC->RUS, AIN-B->BLR, OLD_NOC); no ICF profile carries RPC, so the nation check cannot pass; name-only candidate: 47387 Egor FIRSOV RUS 1989-01-23; seat left empty pending ruling (PR question)",
+    "team": "RPC",
+    "detail": "real athlete seat whose id cannot be confirmed (nation check cannot pass for printed team not in the contract team map); contract line 168: emptied, gap icf_ids_incomplete",
+    "superseded_by": "Order 43 (orders/277)",
+    "superseded_at_utc": "2026-12-31T13:24:31Z"
+   }
   },
   {
    "results_row": 285,
@@ -5028,7 +5401,7 @@
   },
   "PERSONS": {
    "name": "PERSONS",
-   "rows": 83
+   "rows": 91
   }
  },
  "domain": "flatwater_sprint",
@@ -5038,12 +5411,12 @@
   {
    "kind": "xlsx",
    "name": "Tokyo_2021_PG_Results.xlsx",
-   "sha256": "a3680bcb6dcaee52879e98c015c72c7e1c76b83d7cfbf2cdaeeef9edcb406114",
-   "bytes": 28915
+   "sha256": "693365552ac1cd8d35930061d53e9b90ab843d1de963e37d1a1afdc5121a4bec",
+   "bytes": 29323
   }
  ],
  "output_xlsx": "Tokyo_2021_PG_Results.xlsx",
- "output_xlsx_sha256": "a3680bcb6dcaee52879e98c015c72c7e1c76b83d7cfbf2cdaeeef9edcb406114",
+ "output_xlsx_sha256": "693365552ac1cd8d35930061d53e9b90ab843d1de963e37d1a1afdc5121a4bec",
  "checks": {
   "start-times": "pass",
   "phases": "pass",
@@ -5077,14 +5450,155 @@
   "emptied": 0,
   "refused": []
  },
- "updated_at": "2026-11-11T06:10:33Z",
+ "updated_at": "2026-12-31T13:24:31Z",
  "rpc_rpt_log": {
   "rows": 25,
   "teams": {
    "RPC": 7,
    "RPT": 1
   },
-  "status": "awaiting ruling"
+  "status": "ruled",
+  "previous": {
+   "rows": 25,
+   "teams": {
+    "RPC": 7,
+    "RPT": 1
+   },
+   "status": "awaiting ruling"
+  },
+  "ruling": "Order 43 (sheets-exchange orders/277): TEAM of the 25 rows, RPC to RUS and RPT to EOR, as Tokyo_2021_OG writes the ROC athletes RUS and the refugee team EOR; keep the printed code in the manifest.",
+  "written": {
+   "RPC": "RUS",
+   "RPT": "EOR"
+  },
+  "printed_codes": [
+   {
+    "results_row": 6,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 7,
+    "printed": "RPT",
+    "written": "EOR"
+   },
+   {
+    "results_row": 15,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 45,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 55,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 73,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 78,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 81,
+    "printed": "RPT",
+    "written": "EOR"
+   },
+   {
+    "results_row": 106,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 111,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 119,
+    "printed": "RPT",
+    "written": "EOR"
+   },
+   {
+    "results_row": 120,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 152,
+    "printed": "RPT",
+    "written": "EOR"
+   },
+   {
+    "results_row": 159,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 167,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 192,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 205,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 214,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 224,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 227,
+    "printed": "RPT",
+    "written": "EOR"
+   },
+   {
+    "results_row": 239,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 251,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 264,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 270,
+    "printed": "RPC",
+    "written": "RUS"
+   },
+   {
+    "results_row": 284,
+    "printed": "RPC",
+    "written": "RUS"
+   }
+  ],
+  "at_utc": "2026-12-31T13:24:31Z"
  },
  "printed_field_counts": {
   "source": "Tokyo 2020 Paralympics paracanoe results book v1 (Results pages, 'Start Time … Race N'): boat lines counted per race independently of the parser (races 27 and 38 recounted by hand for the false-start-warning lane mark '*'), equal to the sheet (293)",
@@ -5140,5 +5654,213 @@
    "22": 5,
    "29": 8
   }
- }
+ },
+ "ruled_binds": [
+  {
+   "rule": "Order 43 (sheets-exchange orders/277; rulings RU346, RU449, RU484, RU567, RU327). Bind each listed empty RPC/RPT seat where the printed row agrees, with the id the other sheets of 2013 to 2024 give the same printed name. extend false. Write TEAM RPC to RUS and RPT to EOR on the 25 rows, as Tokyo_2021_OG writes the ROC athletes RUS and the refugee team EOR; keep the printed code in the manifest.",
+   "at_utc": "2026-12-31T13:24:31Z",
+   "seats": [
+    {
+     "results_row": 6,
+     "seat": "ICF_ID1",
+     "printed": "Pavel GROMOV",
+     "id": "56560",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 7,
+     "seat": "ICF_ID1",
+     "printed": "Anas AL KHALIFA",
+     "id": "106462",
+     "printed_team": "RPT",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 15,
+     "seat": "ICF_ID1",
+     "printed": "Mariia NIKIFOROVA",
+     "id": "69194",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 45,
+     "seat": "ICF_ID1",
+     "printed": "Leonid KRYLOV",
+     "id": "56556",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 55,
+     "seat": "ICF_ID1",
+     "printed": "Alexandra DUPIK",
+     "id": "47396",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 73,
+     "seat": "ICF_ID1",
+     "printed": "Nadezda ANDREEVA",
+     "id": "56561",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 78,
+     "seat": "ICF_ID1",
+     "printed": "Igor KOROBEYNIKOV",
+     "id": "47395",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 81,
+     "seat": "ICF_ID1",
+     "printed": "Anas AL KHALIFA",
+     "id": "106462",
+     "printed_team": "RPT",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 106,
+     "seat": "ICF_ID1",
+     "printed": "Egor FIRSOV",
+     "id": "47387",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 111,
+     "seat": "ICF_ID1",
+     "printed": "Pavel GROMOV",
+     "id": "56560",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 119,
+     "seat": "ICF_ID1",
+     "printed": "Anas AL KHALIFA",
+     "id": "106462",
+     "printed_team": "RPT",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 120,
+     "seat": "ICF_ID1",
+     "printed": "Mariia NIKIFOROVA",
+     "id": "69194",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 152,
+     "seat": "ICF_ID1",
+     "printed": "Anas AL KHALIFA",
+     "id": "106462",
+     "printed_team": "RPT",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 159,
+     "seat": "ICF_ID1",
+     "printed": "Pavel GROMOV",
+     "id": "56560",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 167,
+     "seat": "ICF_ID1",
+     "printed": "Mariia NIKIFOROVA",
+     "id": "69194",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 192,
+     "seat": "ICF_ID1",
+     "printed": "Leonid KRYLOV",
+     "id": "56556",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 205,
+     "seat": "ICF_ID1",
+     "printed": "Alexandra DUPIK",
+     "id": "47396",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 214,
+     "seat": "ICF_ID1",
+     "printed": "Nadezda ANDREEVA",
+     "id": "56561",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 224,
+     "seat": "ICF_ID1",
+     "printed": "Igor KOROBEYNIKOV",
+     "id": "47395",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 227,
+     "seat": "ICF_ID1",
+     "printed": "Anas AL KHALIFA",
+     "id": "106462",
+     "printed_team": "RPT",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 239,
+     "seat": "ICF_ID1",
+     "printed": "Egor FIRSOV",
+     "id": "47387",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 251,
+     "seat": "ICF_ID1",
+     "printed": "Alexandra DUPIK",
+     "id": "47396",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 264,
+     "seat": "ICF_ID1",
+     "printed": "Nadezda ANDREEVA",
+     "id": "56561",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 270,
+     "seat": "ICF_ID1",
+     "printed": "Igor KOROBEYNIKOV",
+     "id": "47395",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    },
+    {
+     "results_row": 284,
+     "seat": "ICF_ID1",
+     "printed": "Egor FIRSOV",
+     "id": "47387",
+     "printed_team": "RPC",
+     "basis": "ordered"
+    }
+   ]
+  }
+ ]
 }
