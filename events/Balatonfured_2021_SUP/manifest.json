@@ -11,8 +11,8 @@
  "gaps": [
   "icf_ids_incomplete"
  ],
- "generated_at_utc": "2026-12-31T16:12:02Z",
- "updated_at": "2026-12-31T16:12:02Z",
+ "generated_at_utc": "2026-12-31T18:35:06Z",
+ "updated_at": "2026-12-31T18:35:06Z",
  "sheet": "Balatonfured_2021_SUP_Results.xlsx",
  "format": "sup_RESULTS_PERSONS",
  "domain": "flatwater_sup",
@@ -1848,7 +1848,7 @@
   {
    "kind": "xlsx",
    "name": "Balatonfured_2021_SUP_Results.xlsx",
-   "sha256": "ef2fcc7a695053c8c1c465e722d8c2124df7ad04258df3c347c4d09b4ae204a5"
+   "sha256": "8af5bb8340316a9e06f4263121504f07b3d03a5ba25ccf0e4ec89f35c669f961"
   }
  ],
  "sheets": {
@@ -23161,6 +23161,101 @@
   {
    "path": "Balton2021-Results Day 4 Technical.pdf",
    "sha256": "c3e3c67a0a508984703774dfac0b19f3cf13b4cbc995f13526a2772623b8c2d7"
+  }
+ ],
+ "checks": {
+  "start-times": "pass",
+  "crews": "pass",
+  "OBS": "pass",
+  "RANK vs official results": "74 rows: the results books print a number in the place column beside DNS/DNF/DSQ and the sheet leaves RANK empty (OBS and RANK_ORDER kept): row 22 (race 2003, bib 353, printed 7, DSQ) in the Day 1 Technical book, and 73 rows of races 3001-3008 and 4001-4002 in the Long distance and Inflatable books (e.g. row 519, bib 317, printed 82, DSQ; row 520, bib 207, printed 83, DNF). Every other RANK equals the books.",
+  "PERSONS vs ICF": "pass",
+  "repairs": "2 of 1579 bound seats: rows 257 and 363 (bib 380, GER, born 2001), printed 'Hannah LENI' in the Day 1 Sprint book, bound to 105905, profile 'Hannah KRAH'; the same bib prints 'Hannah KRAH' in the Day 2 Sprint and Sprint Day 3 books. No ruling covers this seat. The other 1577 pass the contract name check.",
+  "fixtures": "pass"
+ },
+ "checks_diff_summary": {
+  "start-times": "START_DATE and START_TIME of all 2008 rows / 209 races compared with the race header clocks of the eight results books (MemoSoft prints, drafts/Balatonfured_2021_SUP): 0 differences.",
+  "crews": "Bib and TEAM of each row compared with the boats each results book prints for that race, both ways: 0 differences.",
+  "OBS": "DNS 65, DNF 42, DSQ 13 compared with the words the results books print: 0 differences.",
+  "RANK vs official results": "RANK compared with the place column of the eight results books.",
+  "PERSONS vs ICF": "318 PERSONS names compared with paddleworldwide.com/athlete/<id> profile names fetched 2026-12-31 (all 318 HTTP 200): 318 pass.",
+  "repairs": "printed names in id_checks (1579 bound seats) against paddleworldwide.com profile names fetched 2026-12-31; 25 seats pass on small spelling distances (bibs printed George FRAGOS, Andrey KRAITOR, Dmirty PETROV, Bem TUSCHE).",
+  "fixtures": "PADDLETAGGER_CONTRACT appendix fixture table has no Balatonfured 2021 row."
+ },
+ "nation_change_log": [
+  {
+   "id": "102928",
+   "name": "PUYO Titouan",
+   "printed": "FNC",
+   "database": "FRA",
+   "results_rows": [
+    97,
+    218,
+    264,
+    383,
+    438,
+    1052,
+    1305,
+    1827,
+    2005
+   ]
+  },
+  {
+   "id": "115691",
+   "name": "GARIOUD Noic",
+   "printed": "FNC",
+   "database": "FRA",
+   "results_rows": [
+    105,
+    172,
+    272,
+    419,
+    439,
+    1069,
+    1299,
+    1803,
+    2002
+   ]
+  },
+  {
+   "id": "115593",
+   "name": "COLMAS Clement",
+   "printed": "FNC",
+   "database": "FRA",
+   "results_rows": [
+    114,
+    207,
+    443,
+    1822,
+    1995
+   ]
+  },
+  {
+   "id": "106404",
+   "name": "BUILLARD Niuhiti",
+   "printed": "FPL",
+   "database": "TAH",
+   "results_rows": [
+    127,
+    334,
+    528
+   ]
+  },
+  {
+   "id": "47335",
+   "name": "KRAITOR Andrii",
+   "printed": "RUS",
+   "database": "BUL",
+   "results_rows": [
+    136,
+    193,
+    304,
+    391,
+    1070,
+    1291,
+    1307,
+    1829,
+    1998
+   ]
   }
  ]
 }
