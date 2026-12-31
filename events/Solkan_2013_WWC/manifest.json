@@ -8,18 +8,17 @@
   "start_times_kind": "per_boat+heat",
   "dates": "2013-06-14/2013-06-15",
   "sheet": "Solkan_2013_WWC_start.xlsx",
-  "grade": "FAIL",
+  "grade": "USABLE",
   "gaps": [
     "icf_ids_incomplete"
   ],
-  "reason_code": "SCHEDULE_MISSING",
-  "generated_at_utc": "2026-12-28T12:47:46Z",
-  "updated_at": "2026-12-28T12:47:46Z",
+  "generated_at_utc": "2026-12-29T16:40:50Z",
+  "updated_at": "2026-12-29T16:40:50Z",
   "files": [
     {
       "kind": "xlsx",
       "name": "Solkan_2013_WWC_start.xlsx",
-      "sha256": "7459a200c429f973037e659bf35c028010d1ebc7212f8bbd4de4013919fd582a"
+      "sha256": "9456cbddcdf370fbf24abcb303a2c1a178514de0ba1936e46201f6ce3f4c4c36"
     }
   ],
   "row_count": 355,
@@ -177,6 +176,32 @@
       "report_created": "SAT 15 JUN 2013 13:09",
       "note": "RU407: the heat list's one printed Start Time written on every run-2 boat (heat-times rule); run 1 untimed",
       "rows": 11
+    },
+    {
+      "unit": "C2M Heats run 1",
+      "date": "2013-06-14",
+      "heat_time": "10:19:00",
+      "source": "his photos",
+      "first_photo": "20130614-00002_Solkan.jpg",
+      "photos": [
+        "20130614-00002_Solkan.jpg"
+      ],
+      "ruling": "Order 21 and Order 25 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": 23,
+      "note": "RU447: no printed clock found; start from his photos written on every boat of the list"
+    },
+    {
+      "unit": "K1W Heats run 1",
+      "date": "2013-06-14",
+      "heat_time": "10:41:00",
+      "source": "his photos",
+      "first_photo": "20130614-00009_Solkan.jpg",
+      "photos": [
+        "20130614-00009_Solkan.jpg"
+      ],
+      "ruling": "Order 21 and Order 25 (RU447, RU411, RU412, RU490, RU361, RU379)",
+      "rows": 32,
+      "note": "RU447: no printed clock found; start from his photos written on every boat of the list"
     }
   ],
   "untimed_units": [
@@ -185,14 +210,16 @@
       "date": "2013-06-14",
       "printed": "Kajakaški center Solkan                                          HEATS - 1ST AND 2ND RUN                                                14 Jun 2013 Start Time: 13:00",
       "report_created": "FRI 14 JUN 2013 13:21",
-      "reason": "RU407: the one printed \"Start Time\" is run 2's start; run 1 stays untimed"
+      "reason": "RU407: the one printed \"Start Time\" is run 2's start; run 1 stays untimed",
+      "retimed": "Order 21 and Order 25 (RU447, RU411, RU412, RU490, RU361, RU379): 10:19:00 from his photos (see heat_times); entry kept as #174 logged it"
     },
     {
       "unit": "K1W Heats run 1",
       "date": "2013-06-14",
       "printed": "Kajakaški center Solkan                                          HEATS - 1ST AND 2ND RUN                                                14 Jun 2013 Start Time: 13:27",
       "report_created": "FRI 14 JUN 2013 13:59",
-      "reason": "RU407: the one printed \"Start Time\" is run 2's start; run 1 stays untimed"
+      "reason": "RU407: the one printed \"Start Time\" is run 2's start; run 1 stays untimed",
+      "retimed": "Order 21 and Order 25 (RU447, RU411, RU412, RU490, RU361, RU379): 10:41:00 from his photos (see heat_times); entry kept as #174 logged it"
     },
     {
       "unit": "K1M Heats run 1",
@@ -211,9 +238,8 @@
   ],
   "start_time_note": "RU474–RU476 (t168u, RULINGS.md at race-desk main a327b07), 15 June only. Run 2: K1 men's and C1 men's lists start at the results' printed heat times 13:15 and 14:18, each boat keeping its place and spacing (+15 min on the Saturday start list's clocks). C1 women's run 2 stays at the printed 13:00 (RU407). Run 1: re-timed from his photos (RU412 / RU475), C1 women first (from 10:08), then K1 men (from 10:20), then C1 men (from 11:22), each list keeping its order and spacing. His photo cache was not on this Lab's box, so the ruling's approximate starts 10:08, 10:20 and 11:22 were used exactly. Photos named in the ruling (not opened here): C1 women 10:10–10:18 including 20130615-00256_Solkan.jpg at 10:16:13; K1 men 10:22–11:19; C1 men 11:24–11:43. RU476: ROZMARIC David (CRO), K1 men results bib 82, row 134 run 1 timed from 20130615-00290_Solkan.jpg (10:47:02); row 254 run 2 at the same place in the run-2 order (between BENJAK and BRENNAN; 13:15:00 + (10:47:02 − 10:20:00) = 13:42:02). Rows not moved (no race-number change). Friday 14 June unchanged. Start-list source: start lista sobota.pdf (sha256 b8bedb7e…f43d6d); results printed heat times: WCSolkan13-SIngleSprint.pdf (sha256 49a7862e…5e6bbe73).",
   "time_kind_counts": {
-    "none": 57,
-    "heat": 125,
-    "per_boat": 173
+    "heat": 180,
+    "per_boat": 175
   },
   "actual_starts": {
     "started_or_unit_actual": 0,
@@ -222,7 +248,7 @@
   "rank_source": "WCSolkan13-SIngleSprint.pdf (finals), as printed; the team sprint of 16 June is left out (RU407, RU335/RU350)",
   "unranked_finals": [],
   "untimed_rows": {
-    "count": 57
+    "count": 0
   },
   "name_format_log": [
     "Names as printed in the results lists (FAMILY GIVEN, capitals); the Saturday start list prints the same people with its Family/Given column headings the wrong way round, not used for names"
