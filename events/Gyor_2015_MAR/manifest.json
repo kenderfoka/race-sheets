@@ -10,7 +10,7 @@
   "dates": "2015-09-11/2015-09-13",
   "discipline": "marathon",
   "start_times": "scheduled",
-  "generated_at_utc": "2026-12-31T05:44:24Z",
+  "generated_at_utc": "2026-12-31T06:43:17Z",
   "grade": "PERFECT",
   "gaps": [],
   "note": "Szeged organiser results book (ICF-hosted PDF; surname/given/country-name columns; country names mapped to NOC codes, map in country_name_map) prints the scheduled race start to the minute (written HH:MM:00); no actual start clock on any finite source. No ICF ids printed: seats name-bound (bind_seat + PWW profile rule). OQ/para races in the same book are kept (one key).",
@@ -2401,11 +2401,27 @@
       "results_row": 6,
       "seat": "ICF_ID1",
       "source_printed_name": "Anna Sletsjøe",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Anna Sletsjøe (NOR, W)",
+      "action": "corrected",
+      "source": "name_map",
+      "ruling": "RU241",
       "team": "NOR",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Anna Sletsjøe (NOR, W)"
+      "new_id": "53544",
+      "basis": "name_file",
+      "name_file_keyword": "sletsjoe anna",
+      "detail": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 1, 2015.09.11 09:00, K-1 Women Junior 18.3 km, A Döntő. Under bib 73 it prints Sletsjøe Anna, rank 5, 1:30:27.105; the sheet row agrees on lane, rank and time, and TEAM NOR, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'sletsjoe anna' -> 53544 (SLETSJOE Anna, ruling RU241); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/53544 fetched 2026-12-31: Anna Margrete SLETSJOEE, NORWAY (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 53544.",
+      "evidence": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 1, 2015.09.11 09:00, K-1 Women Junior 18.3 km, A Döntő. Under bib 73 it prints Sletsjøe Anna, rank 5, 1:30:27.105; the sheet row agrees on lane, rank and time, and TEAM NOR, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'sletsjoe anna' -> 53544 (SLETSJOE Anna, ruling RU241); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/53544 fetched 2026-12-31: Anna Margrete SLETSJOEE, NORWAY (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 53544.",
+      "superseded": {
+        "results_row": 6,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Anna Sletsjøe",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Anna Sletsjøe (NOR, W)",
+        "team": "NOR",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Anna Sletsjøe (NOR, W)",
+        "superseded_by": "check message 20261231T064053Z-check item 1 (Order 33 extended)",
+        "superseded_at_utc": "2026-12-31T06:43:17Z"
+      }
     },
     {
       "results_row": 7,
@@ -2817,11 +2833,27 @@
       "results_row": 44,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenna Ward",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+      "action": "corrected",
+      "source": "name_map",
+      "ruling": "RU353",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)"
+      "new_id": "48413",
+      "basis": "name_file",
+      "name_file_keyword": "ward jenna",
+      "detail": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 4, 2015.09.11 11:30, K-1 Women U23 22.2 km, A Döntő. Under bib 168 it prints Ward Jenna, rank 3, 1:39:56.210; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'ward jenna' -> 48413 (WARD Jenna, ruling RU353); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/48413 fetched 2026-12-31: Jenna NISBET, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 48413.",
+      "evidence": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 4, 2015.09.11 11:30, K-1 Women U23 22.2 km, A Döntő. Under bib 168 it prints Ward Jenna, rank 3, 1:39:56.210; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'ward jenna' -> 48413 (WARD Jenna, ruling RU353); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/48413 fetched 2026-12-31: Jenna NISBET, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 48413.",
+      "superseded": {
+        "results_row": 44,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenna Ward",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "superseded_by": "check message 20261231T064053Z-check item 1 (Order 33 extended)",
+        "superseded_at_utc": "2026-12-31T06:43:17Z"
+      }
     },
     {
       "results_row": 45,
@@ -4469,11 +4501,27 @@
       "results_row": 189,
       "seat": "ICF_ID1",
       "source_printed_name": "Nicole Russell",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Nicole Russell (RSA, W)",
+      "action": "corrected",
+      "source": "name_map",
+      "ruling": "RU354",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Nicole Russell (RSA, W)"
+      "new_id": "58228",
+      "basis": "name_file",
+      "name_file_keyword": "russell nicole",
+      "detail": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 10, 2015.09.12 11:30, K-1 Women Senior 26.1 km, A Döntő. Under bib 472 it prints Russell Nicole, rank 15, 2:12:09.562; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'russell nicole' -> 58228 (RUSSELL Nicole, ruling RU354); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/58228 fetched 2026-12-31: Nicole BIRKETT, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 58228.",
+      "evidence": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 10, 2015.09.12 11:30, K-1 Women Senior 26.1 km, A Döntő. Under bib 472 it prints Russell Nicole, rank 15, 2:12:09.562; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'russell nicole' -> 58228 (RUSSELL Nicole, ruling RU354); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/58228 fetched 2026-12-31: Nicole BIRKETT, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 58228.",
+      "superseded": {
+        "results_row": 189,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Nicole Russell",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Nicole Russell (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Nicole Russell (RSA, W)",
+        "superseded_by": "check message 20261231T064053Z-check item 1 (Order 33 extended)",
+        "superseded_at_utc": "2026-12-31T06:43:17Z"
+      }
     },
     {
       "results_row": 190,
@@ -5859,11 +5907,27 @@
       "results_row": 287,
       "seat": "ICF_ID1",
       "source_printed_name": "Jenna Ward",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+      "action": "corrected",
+      "source": "name_map",
+      "ruling": "RU353",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)"
+      "new_id": "48413",
+      "basis": "name_file",
+      "name_file_keyword": "ward jenna",
+      "detail": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 15, 2015.09.13 11:30, K-2 Women Senior 26.1 km, A Döntő. Under bib 612 it prints Ward Jenna, rank 5, 1:53:38.885; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'ward jenna' -> 48413 (WARD Jenna, ruling RU353); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/48413 fetched 2026-12-31: Jenna NISBET, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 48413.",
+      "evidence": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 15, 2015.09.13 11:30, K-2 Women Senior 26.1 km, A Döntő. Under bib 612 it prints Ward Jenna, rank 5, 1:53:38.885; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'ward jenna' -> 48413 (WARD Jenna, ruling RU353); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/48413 fetched 2026-12-31: Jenna NISBET, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 48413.",
+      "superseded": {
+        "results_row": 287,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Jenna Ward",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Jenna Ward (RSA, W)",
+        "superseded_by": "check message 20261231T064053Z-check item 1 (Order 33 extended)",
+        "superseded_at_utc": "2026-12-31T06:43:17Z"
+      }
     },
     {
       "results_row": 287,
@@ -5939,11 +6003,27 @@
       "results_row": 291,
       "seat": "ICF_ID1",
       "source_printed_name": "Hayley Arthur",
-      "action": "no_icf_id",
-      "source": "pww+bence",
-      "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Hayley Arthur (RSA, W)",
+      "action": "corrected",
+      "source": "name_map",
+      "ruling": "RU355",
       "team": "RSA",
-      "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Hayley Arthur (RSA, W)"
+      "new_id": "83390",
+      "basis": "name_file",
+      "name_file_keyword": "arthur hayley",
+      "detail": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 15, 2015.09.13 11:30, K-2 Women Senior 26.1 km, A Döntő. Under bib 609 it prints Arthur Hayley, rank 9, 1:55:54.304; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'arthur hayley' -> 83390 (ARTHUR Hayley, ruling RU355); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/83390 fetched 2026-12-31: Hayley NIXON, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 83390.",
+      "evidence": "Check message 20261231T064053Z-check (2026123106405310), item 1, extending Order 33 under RU314 and RU346. The Hungarian federation protocol https://results.kajakkenusport.hu/jegyzokonyv?versenyid=16777323 (PDF sha256 672aeb9d9eec0fae99d5a4d61b242c1cad9329d386423fef3e72a0e6dd66122e) prints race 15, 2015.09.13 11:30, K-2 Women Senior 26.1 km, A Döntő. Under bib 609 it prints Arthur Hayley, rank 9, 1:55:54.304; the sheet row agrees on lane, rank and time, and TEAM RSA, gender W. The maintainer's name file (race-desk legacy/paddletagger/names.json at 07a8046) holds keyword 'arthur hayley' -> 83390 (ARTHUR Hayley, ruling RU355); the name file decides (RU346). PWW profile paddleworldwide.com/athlete/83390 fetched 2026-12-31: Hayley NIXON, SOUTH AFRICA (HTTP 200), nation and gender agree; the profile carries a later name form. Bound ICF_ID1 83390.",
+      "superseded": {
+        "results_row": 291,
+        "seat": "ICF_ID1",
+        "source_printed_name": "Hayley Arthur",
+        "action": "no_icf_id",
+        "source": "pww+bence",
+        "evidence": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Hayley Arthur (RSA, W)",
+        "team": "RSA",
+        "detail": "MAINTAINER_ANSWERS_2026-10-23 Kind F (no_icf_id): 0 matching records in ICF/PWW for Hayley Arthur (RSA, W)",
+        "superseded_by": "check message 20261231T064053Z-check item 1 (Order 33 extended)",
+        "superseded_at_utc": "2026-12-31T06:43:17Z"
+      }
     },
     {
       "results_row": 291,
@@ -6955,7 +7035,7 @@
     },
     "PERSONS": {
       "name": "PERSONS",
-      "rows": 363
+      "rows": 367
     }
   },
   "country_name_map": {
@@ -7092,12 +7172,12 @@
     {
       "kind": "xlsx",
       "name": "Gyor_2015_MAR_Results.xlsx",
-      "sha256": "77f7f0c58c3524431f911ac243a91d3ff7849bb0b58c402bde542513fca66799",
-      "bytes": 42769
+      "sha256": "9a9a44d07278b3fdb50082f4d1bd1e576439b183849df440d98e82b3b4afe7ef",
+      "bytes": 42917
     }
   ],
   "output_xlsx": "Gyor_2015_MAR_Results.xlsx",
-  "output_xlsx_sha256": "77f7f0c58c3524431f911ac243a91d3ff7849bb0b58c402bde542513fca66799",
+  "output_xlsx_sha256": "9a9a44d07278b3fdb50082f4d1bd1e576439b183849df440d98e82b3b4afe7ef",
   "checks": {
     "start-times": "pass",
     "phases": "pass",
@@ -7160,8 +7240,59 @@
     "no_icf_id_t59": 15,
     "same_meeting_unified_t59": 0
   },
-  "updated_at": "2026-12-31T05:44:24Z",
-  "name_change_log": [],
+  "updated_at": "2026-12-31T06:43:17Z",
+  "name_change_log": [
+    {
+      "results_row": 6,
+      "seat": "ICF_ID1",
+      "printed": "Anna Sletsjøe",
+      "icf_id": "53544",
+      "profile_name": "Anna Margrete SLETSJOEE",
+      "rule": "name_change",
+      "evidence": "RU346 (check message 20261231T064053Z-check item 1, extending Order 33): names.json keyword 'sletsjoe anna' (RU241) is 53544; the profile carries a later name form; seat bound from the name file",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 44,
+      "seat": "ICF_ID1",
+      "printed": "Jenna Ward",
+      "icf_id": "48413",
+      "profile_name": "Jenna NISBET",
+      "rule": "name_change",
+      "evidence": "RU346 (check message 20261231T064053Z-check item 1, extending Order 33): names.json keyword 'ward jenna' (RU353) is 48413; the profile carries a later name form; seat bound from the name file",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 189,
+      "seat": "ICF_ID1",
+      "printed": "Nicole Russell",
+      "icf_id": "58228",
+      "profile_name": "Nicole BIRKETT",
+      "rule": "name_change",
+      "evidence": "RU346 (check message 20261231T064053Z-check item 1, extending Order 33): names.json keyword 'russell nicole' (RU354) is 58228; the profile carries a later name form; seat bound from the name file",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 287,
+      "seat": "ICF_ID1",
+      "printed": "Jenna Ward",
+      "icf_id": "48413",
+      "profile_name": "Jenna NISBET",
+      "rule": "name_change",
+      "evidence": "RU346 (check message 20261231T064053Z-check item 1, extending Order 33): names.json keyword 'ward jenna' (RU353) is 48413; the profile carries a later name form; seat bound from the name file",
+      "was": "no_icf_id"
+    },
+    {
+      "results_row": 291,
+      "seat": "ICF_ID1",
+      "printed": "Hayley Arthur",
+      "icf_id": "83390",
+      "profile_name": "Hayley NIXON",
+      "rule": "name_change",
+      "evidence": "RU346 (check message 20261231T064053Z-check item 1, extending Order 33): names.json keyword 'arthur hayley' (RU355) is 83390; the profile carries a later name form; seat bound from the name file",
+      "was": "no_icf_id"
+    }
+  ],
   "nation_change_log": [],
   "corrections_log": [
     {
@@ -7297,6 +7428,57 @@
           "printed": "Jyar Abdessamad",
           "id": "83818",
           "basis": "ordered"
+        }
+      ]
+    },
+    {
+      "rule": "Order 33 extended by check message 20261231T064053Z-check (2026123106405310), item 1: bind the five empty seats whose printed name the maintainer's name file holds, where the printed row agrees (RU314, RU346), each quoting its name-file keyword and ruling. Rows 236, 256 and 315 stay empty.",
+      "at_utc": "2026-12-31T06:43:17Z",
+      "seats": [
+        {
+          "results_row": 6,
+          "seat": "ICF_ID1",
+          "printed": "Sletsjøe Anna",
+          "id": "53544",
+          "basis": "name_file",
+          "keyword": "sletsjoe anna",
+          "ruling": "RU241"
+        },
+        {
+          "results_row": 44,
+          "seat": "ICF_ID1",
+          "printed": "Ward Jenna",
+          "id": "48413",
+          "basis": "name_file",
+          "keyword": "ward jenna",
+          "ruling": "RU353"
+        },
+        {
+          "results_row": 189,
+          "seat": "ICF_ID1",
+          "printed": "Russell Nicole",
+          "id": "58228",
+          "basis": "name_file",
+          "keyword": "russell nicole",
+          "ruling": "RU354"
+        },
+        {
+          "results_row": 287,
+          "seat": "ICF_ID1",
+          "printed": "Ward Jenna",
+          "id": "48413",
+          "basis": "name_file",
+          "keyword": "ward jenna",
+          "ruling": "RU353"
+        },
+        {
+          "results_row": 291,
+          "seat": "ICF_ID1",
+          "printed": "Arthur Hayley",
+          "id": "83390",
+          "basis": "name_file",
+          "keyword": "arthur hayley",
+          "ruling": "RU355"
         }
       ]
     }
