@@ -11,8 +11,8 @@
  "gaps": [
   "icf_ids_incomplete"
  ],
- "generated_at_utc": "2026-12-31T18:35:06Z",
- "updated_at": "2026-12-31T18:35:06Z",
+ "generated_at_utc": "2027-01-01T13:29:48Z",
+ "updated_at": "2027-01-01T13:29:48Z",
  "sheet": "Balatonfured_2021_SUP_Results.xlsx",
  "format": "sup_RESULTS_PERSONS",
  "domain": "flatwater_sup",
@@ -4672,7 +4672,7 @@
    "source": "Balaton2021-Results Day 1 Sprint.pdf",
    "action": "bound_by_name_unconfirmed",
    "new_id": "105905",
-   "detail": "exact name, country, gender"
+   "detail": "printed 'Hannah LENI' (Day 1 Sprint book); bib 380, GER, Open Women, born 2001 printed 'Hannah KRAH' in the Day 2 Sprint and Sprint Day 3 books; one athlete under RU584 (bib is the athlete's number for the weekend); 105905 kept"
   },
   {
    "results_row": 258,
@@ -5832,7 +5832,7 @@
    "source": "Balaton2021-Results Day 1 Sprint.pdf",
    "action": "bound_by_name_unconfirmed",
    "new_id": "105905",
-   "detail": "exact name, country, gender"
+   "detail": "printed 'Hannah LENI' (Day 1 Sprint book); bib 380, GER, Open Women, born 2001 printed 'Hannah KRAH' in the Day 2 Sprint and Sprint Day 3 books; one athlete under RU584 (bib is the athlete's number for the weekend); 105905 kept"
   },
   {
    "results_row": 364,
@@ -23167,18 +23167,18 @@
   "start-times": "pass",
   "crews": "pass",
   "OBS": "pass",
-  "RANK vs official results": "74 rows: the results books print a number in the place column beside DNS/DNF/DSQ and the sheet leaves RANK empty (OBS and RANK_ORDER kept): row 22 (race 2003, bib 353, printed 7, DSQ) in the Day 1 Technical book, and 73 rows of races 3001-3008 and 4001-4002 in the Long distance and Inflatable books (e.g. row 519, bib 317, printed 82, DSQ; row 520, bib 207, printed 83, DNF). Every other RANK equals the books.",
+  "RANK vs official results": "pass",
   "PERSONS vs ICF": "pass",
-  "repairs": "2 of 1579 bound seats: rows 257 and 363 (bib 380, GER, born 2001), printed 'Hannah LENI' in the Day 1 Sprint book, bound to 105905, profile 'Hannah KRAH'; the same bib prints 'Hannah KRAH' in the Day 2 Sprint and Sprint Day 3 books. No ruling covers this seat. The other 1577 pass the contract name check.",
+  "repairs": "pass",
   "fixtures": "pass"
  },
  "checks_diff_summary": {
   "start-times": "START_DATE and START_TIME of all 2008 rows / 209 races compared with the race header clocks of the eight results books (MemoSoft prints, drafts/Balatonfured_2021_SUP): 0 differences.",
   "crews": "Bib and TEAM of each row compared with the boats each results book prints for that race, both ways: 0 differences.",
   "OBS": "DNS 65, DNF 42, DSQ 13 compared with the words the results books print: 0 differences.",
-  "RANK vs official results": "RANK compared with the place column of the eight results books.",
+  "RANK vs official results": "RANK compared with the place column of the eight results books: every rank equals the books except 74 DNS/DNF/DSQ rows (row 22, race 2003; 73 rows of races 3001-3008 and 4001-4002) where the books print a place number beside the non-finish and RANK is empty. Settled under RU66 (below the podium a sheet's ranks are not checked): all 120 non-finisher rows sit in races with at least 3 ranked boats, so none is on a podium. RANK left as it is; OBS and RANK_ORDER kept.",
   "PERSONS vs ICF": "318 PERSONS names compared with paddleworldwide.com/athlete/<id> profile names fetched 2026-12-31 (all 318 HTTP 200): 318 pass.",
-  "repairs": "printed names in id_checks (1579 bound seats) against paddleworldwide.com profile names fetched 2026-12-31; 25 seats pass on small spelling distances (bibs printed George FRAGOS, Andrey KRAITOR, Dmirty PETROV, Bem TUSCHE).",
+  "repairs": "printed names in id_checks (1579 bound seats) against paddleworldwide.com profile names fetched 2026-12-31; 1577 pass the contract name check, 25 of them on small spelling distances (bibs printed George FRAGOS, Andrey KRAITOR, Dmirty PETROV, Bem TUSCHE). Rows 257 and 363 (bib 380, printed 'Hannah LENI' in the Day 1 Sprint book) settled under RU584 (a bib is one athlete's number for the whole competition weekend): the Day 2 Sprint and Sprint Day 3 books print bib 380 as 'Hannah KRAH', and all four prints give GER, Open Women 200 m, born 2001; one athlete, 105905 kept, printed names kept in id_checks.",
   "fixtures": "PADDLETAGGER_CONTRACT appendix fixture table has no Balatonfured 2021 row."
  },
  "nation_change_log": [
@@ -23256,6 +23256,28 @@
     1829,
     1998
    ]
+  }
+ ],
+ "bib_bind_log": [
+  {
+   "bib": "380",
+   "team": "GER",
+   "category": "Open Women",
+   "born": "2001",
+   "id": "105905",
+   "results_rows": [
+    257,
+    363
+   ],
+   "printed": "Hannah LENI",
+   "printed_elsewhere": "Hannah KRAH",
+   "sources": [
+    "Balaton2021-Results Day 1 Sprint.pdf",
+    "Balaton2021-Results Day 2 Sprint.pdf",
+    "Balaton2021-Results Sprint Day 3.pdf"
+   ],
+   "rule": "RU584",
+   "note": "same bib, country, gender and category on every print: one athlete; printed names kept in id_checks"
   }
  ]
 }
