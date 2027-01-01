@@ -11,16 +11,16 @@
  "gaps": [
   "icf_ids_incomplete"
  ],
- "generated_at_utc": "2026-11-16T21:36:20Z",
- "updated_at": "2026-11-16T21:36:20Z",
+ "generated_at_utc": "2027-01-01T13:27:15Z",
+ "updated_at": "2027-01-01T13:27:15Z",
  "files": [
   {
    "kind": "xlsx",
    "name": "Ivrea_2017_WC_start.xlsx",
-   "sha256": "c9bb30cfd65ae0ef76703c66d80274417fd5f3ebdea9d59b868fdd177f31401b"
+   "sha256": "60fe56e973f9b9065478366e693c53a5ef553168e51722d3c80bb360ebd6e760"
   }
  ],
- "row_count": 630,
+ "row_count": 633,
  "source": {
   "archive": "https://123result.blob.core.windows.net/canoe?restype=container&comp=list&prefix=CS_2017/201201/995/",
   "encoding": "123result Start List / Results PDFs",
@@ -65,7 +65,10 @@
    "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1WC_XF_3%40Cross%20Finals%20Bracket.pdf",
    "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1WC_XS_3%40Cross%20Finals%20Bracket.pdf",
    "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1WC_XT_31%40Results.pdf",
-   "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1WC_XT_31%40Start%20List.pdf"
+   "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1WC_XT_31%40Start%20List.pdf",
+   "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/C1M_NHT1_1%40Results.pdf",
+   "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1M_NHT1_1%40Results.pdf",
+   "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1W_NHT1_1%40Results.pdf"
   ],
   "note": "no SIWIDATA archive for this meeting; printed per-boat start clocks are scheduled; no listed source prints actual starts"
  },
@@ -6894,10 +6897,40 @@
    "action": "same_meeting",
    "new_id": "35102",
    "detail": "bound to the id this sheet already carries for the same Name + Team"
+  },
+  {
+   "row": 632,
+   "seat": "ICF_ID1",
+   "printed_name": "SAVSEK Benjamin",
+   "source": "123result Start List PDF (CS_2017/201201/995/); no archive id; name+nation+gender bind + paddleworldwide.com/athlete/<id>",
+   "published_id": "",
+   "action": "kept",
+   "new_id": "36218",
+   "detail": "id named by Order 88; equals the same boat's semifinal row 573 (kept 36218)"
+  },
+  {
+   "row": 633,
+   "seat": "ICF_ID1",
+   "printed_name": "OSCHMAUTZ Felix",
+   "source": "123result Start List PDF (CS_2017/201201/995/); no archive id; name+nation+gender bind + paddleworldwide.com/athlete/<id>",
+   "published_id": "",
+   "action": "kept",
+   "new_id": "51856",
+   "detail": "id named by Order 88; equals the same boat's semifinal row 468 (kept 51856)"
+  },
+  {
+   "row": 634,
+   "seat": "ICF_ID1",
+   "printed_name": "TERCELJ Eva",
+   "source": "123result Start List PDF (CS_2017/201201/995/); no archive id; name+nation+gender bind + paddleworldwide.com/athlete/<id>",
+   "published_id": "",
+   "action": "kept",
+   "new_id": "36263",
+   "detail": "id named by Order 88; equals the same boat's semifinal row 535 (kept 36263)"
   }
  ],
  "id_summary": {
-  "kept": 546,
+  "kept": 549,
   "no_icf_id": 54,
   "emptied": 8,
   "forerunner": 23,
@@ -7048,5 +7081,70 @@
   "entries_added_for_unnamed_seats": 0,
   "forerunner_gender_set": [],
   "name_cells_written": []
- }
+ },
+ "added_rows": [
+  {
+   "row": 632,
+   "race_number": null,
+   "race": "M C1 Heats run 1",
+   "date": "2017-09-01",
+   "start": "16:02:00",
+   "team": "SLO",
+   "bib": 2,
+   "name": "SAVSEK Benjamin",
+   "icf_id1": "36218",
+   "rank": "3",
+   "penalties": "0",
+   "result": "94.41",
+   "difference": "+0.86",
+   "start_source": "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/C1M_NHT1_1%40Start%20List.pdf (start order 49, printed over the page-1 footer; pdftotext -raw line 67)",
+   "result_source": "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/C1M_NHT1_1%40Results.pdf",
+   "team_bib_ids_from_semifinal_row": 573,
+   "ruling": "Order 88 (sheets-exchange orders/338), Question 62, the maintainer, 2027-01-01T00:49Z: Yes, add them all (Recommended); Race number left empty as ordered",
+   "concluded": false,
+   "at": "2027-01-01T13:27:15Z"
+  },
+  {
+   "row": 633,
+   "race_number": null,
+   "race": "M K1 Heats run 1",
+   "date": "2017-09-01",
+   "start": "10:52:00",
+   "team": "AUT",
+   "bib": 24,
+   "name": "OSCHMAUTZ Felix",
+   "icf_id1": "51856",
+   "rank": "12",
+   "penalties": "0",
+   "result": "90.12",
+   "difference": "+2.29",
+   "start_source": "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1M_NHT1_1%40Start%20List.pdf (start order 49, printed over the page-1 footer; pdftotext -raw line 67)",
+   "result_source": "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1M_NHT1_1%40Results.pdf",
+   "team_bib_ids_from_semifinal_row": 468,
+   "ruling": "Order 88 (sheets-exchange orders/338), Question 62, the maintainer, 2027-01-01T00:49Z: Yes, add them all (Recommended); Race number left empty as ordered",
+   "concluded": false,
+   "at": "2027-01-01T13:27:15Z"
+  },
+  {
+   "row": 634,
+   "race_number": null,
+   "race": "W K1 Heats run 1",
+   "date": "2017-09-01",
+   "start": "15:03:00",
+   "team": "SLO",
+   "bib": 5,
+   "name": "TERCELJ Eva",
+   "icf_id1": "36263",
+   "rank": "11",
+   "penalties": "0",
+   "result": "105.72",
+   "difference": "+14.05",
+   "start_source": "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1W_NHT1_1%40Start%20List.pdf (start order 49, printed over the page-1 footer; pdftotext -raw line 67)",
+   "result_source": "https://123result.blob.core.windows.net/canoe/CS_2017/201201/995/K1W_NHT1_1%40Results.pdf",
+   "team_bib_ids_from_semifinal_row": 535,
+   "ruling": "Order 88 (sheets-exchange orders/338), Question 62, the maintainer, 2027-01-01T00:49Z: Yes, add them all (Recommended); Race number left empty as ordered",
+   "concluded": false,
+   "at": "2027-01-01T13:27:15Z"
+  }
+ ]
 }
